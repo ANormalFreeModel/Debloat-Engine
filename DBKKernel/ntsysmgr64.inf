@@ -1,0 +1,67 @@
+;
+; ntsysmgr64.inf
+;
+
+[Version]
+Signature="$WINDOWS NT$"
+Class=System
+ClassGuid={4d36e97d-e325-11ce-bfc1-08002be10318}
+Provider=%ManufacturerName%
+CatalogFile=ntsysmgr64.cat
+DriverVer=
+
+[DestinationDirs]
+DefaultDestDir = 12
+ntsysmgr64_Device_CoInstaller_CopyFiles = 11
+
+[SourceDisksNames]
+1 = %DiskName%,,,""
+
+[SourceDisksFiles]
+ntsysmgr64.sys  = 1,,
+WdfCoInstaller$KMDFCOINSTALLERVERSION$.dll=1
+
+[Manufacturer]
+%ManufacturerName%=Standard,NT$ARCH$
+
+[Standard.NT$ARCH$]
+%ntsysmgr64.DeviceDesc%=ntsysmgr64_Device, Root\ntsysmgr64
+
+[ntsysmgr64_Device.NT]
+CopyFiles=Drivers_Dir
+
+[Drivers_Dir]
+ntsysmgr64.sys
+
+[ntsysmgr64_Device.NT.Services]
+AddService = ntsysmgr64,%SPSVCINST_ASSOCSERVICE%, ntsysmgr64_Service_Inst
+
+[ntsysmgr64_Service_Inst]
+DisplayName    = %ntsysmgr64.SVCDESC%
+ServiceType    = 1
+StartType      = 3
+ErrorControl   = 1
+ServiceBinary  = %12%\ntsysmgr64.sys
+
+[ntsysmgr64_Device.NT.CoInstallers]
+AddReg=ntsysmgr64_Device_CoInstaller_AddReg
+CopyFiles=ntsysmgr64_Device_CoInstaller_CopyFiles
+
+[ntsysmgr64_Device_CoInstaller_AddReg]
+HKR,,CoInstallers32,0x00010000, "WdfCoInstaller$KMDFCOINSTALLERVERSION$.dll,WdfCoInstaller"
+
+[ntsysmgr64_Device_CoInstaller_CopyFiles]
+WdfCoInstaller$KMDFCOINSTALLERVERSION$.dll
+
+[ntsysmgr64_Device.NT.Wdf]
+KmdfService =  ntsysmgr64, ntsysmgr64_wdfsect
+[ntsysmgr64_wdfsect]
+KmdfLibraryVersion = $KMDFVERSION$
+
+[Strings]
+SPSVCINST_ASSOCSERVICE= 0x00000002
+ManufacturerName="Microsoft Corporation"
+ClassName="System"
+DiskName = "System Manager Installation Disk"
+ntsysmgr64.DeviceDesc = "NT System Manager"
+ntsysmgr64.SVCDESC = "NT System Manager Service"

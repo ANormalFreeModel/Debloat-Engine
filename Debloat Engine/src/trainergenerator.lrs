@@ -1,0 +1,335 @@
+LazarusResources.Add('tfrm_trainer_generator','FORMDATA',[
+  'TPF0'#22'tfrm_trainer_generator'#21'frm_trainer_generator'#4'Left'#3#153#1#6
+  +'Height'#3#156#1#3'Top'#3#227#0#5'Width'#3#219#2#8'AutoSize'#9#7'Caption'#6
+  +#17'Trainer generator'#12'ClientHeight'#3#156#1#11'ClientWidth'#3#219#2#21'C'
+  +'onstraints.MinHeight'#3'6'#1#20'Constraints.MinWidth'#3#178#2#7'OnClose'#7#9
+  +'FormClose'#8'OnCreate'#7#10'FormCreate'#6'OnShow'#7#8'FormShow'#8'Position'
+  +#7#14'poScreenCenter'#10'LCLVersion'#6#7'2.2.2.0'#0#6'TPanel'#6'Panel2'#22'A'
+  +'nchorSideLeft.Control'#7#5'Owner'#21'AnchorSideTop.Control'#7#5'Owner'#23'A'
+  +'nchorSideRight.Control'#7#6'Panel1'#24'AnchorSideBottom.Control'#7#5'Owner'
+  +#21'AnchorSideBottom.Side'#7#9'asrBottom'#4'Left'#2#0#6'Height'#3#156#1#3'To'
+  +'p'#2#0#5'Width'#3#238#0#7'Anchors'#11#5'akTop'#6'akLeft'#7'akRight'#8'akBot'
+  +'tom'#0#8'AutoSize'#9#12'ClientHeight'#3#156#1#11'ClientWidth'#3#238#0#8'Tab'
+  +'Order'#2#0#8'OnResize'#7#13'panel2_resize'#0#9'TListView'#9'lv_cheats'#23'A'
+  +'nchorSideRight.Control'#7#6'Panel4'#24'AnchorSideBottom.Control'#7#6'Panel4'
+  +#21'AnchorSideBottom.Side'#7#9'asrBottom'#4'Left'#2#1#6'Height'#3'y'#1#3'Top'
+  +#2#1#5'Width'#3#214#0#5'Align'#7#8'alCustom'#7'Anchors'#11#5'akTop'#6'akLeft'
+  +#7'akRight'#8'akBottom'#0#7'Columns'#14#1#7'Caption'#6#6'Hotkey'#0#1#7'Capti'
+  +'on'#6#11'Description'#5'Width'#2'j'#0#0#9'PopupMenu'#7#10'PopupMenu1'#8'Rea'
+  +'dOnly'#9#9'RowSelect'#9#8'TabOrder'#2#0#9'ViewStyle'#7#8'vsReport'#10'OnDbl'
+  +'Click'#7#19'lv_cheats_dbl_click'#12'OnSelectItem'#7#21'lv_cheats_select_ite'
+  +'m'#0#0#6'TPanel'#6'Panel3'#4'Left'#2#1#6'Height'#2'!'#3'Top'#3'z'#1#5'Width'
+  +#3#236#0#5'Align'#7#8'alBottom'#8'AutoSize'#9#12'ClientHeight'#2'!'#11'Clien'
+  +'tWidth'#3#236#0#8'TabOrder'#2#1#0#7'TButton'#9'btnDelete'#22'AnchorSideLeft'
+  +'.Control'#7#6'Panel3'#4'Left'#2#3#6'Height'#2#25#3'Top'#2#2#5'Width'#2'd'#7
+  +'Anchors'#11#6'akLeft'#8'akBottom'#0#8'AutoSize'#9#18'BorderSpacing.Left'#2#2
+  +#17'BorderSpacing.Top'#2#3#20'BorderSpacing.Bottom'#2#3#7'Caption'#6#13'Dele'
+  +'te Hotkey'#20'Constraints.MinWidth'#2'W'#7'Enabled'#8#7'OnClick'#7#14'btnDe'
+  +'leteClick'#8'TabOrder'#2#0#0#0#7'TButton'#14'btn_add_hotkey'#22'AnchorSideL'
+  +'eft.Control'#7#9'btnDelete'#19'AnchorSideLeft.Side'#7#9'asrBottom'#4'Left'#2
+  +'k'#6'Height'#2#25#3'Top'#2#2#5'Width'#2'Y'#7'Anchors'#11#6'akLeft'#8'akBott'
+  +'om'#0#8'AutoSize'#9#18'BorderSpacing.Left'#2#4#17'BorderSpacing.Top'#2#3#19
+  +'BorderSpacing.Right'#2#3#20'BorderSpacing.Bottom'#2#3#7'Caption'#6#10'Add H'
+  +'otkey'#20'Constraints.MinWidth'#2'W'#7'OnClick'#7#20'btn_add_hotkey_click'#8
+  +'TabOrder'#2#1#0#0#0#6'TPanel'#6'Panel4'#4'Left'#3#215#0#6'Height'#3'y'#1#3
+  +'Top'#2#1#5'Width'#2#22#5'Align'#7#7'alRight'#8'AutoSize'#9#10'BevelOuter'#7
+  +#6'bvNone'#12'ClientHeight'#3'y'#1#11'ClientWidth'#2#22#8'TabOrder'#2#2#0#12
+  +'TSpeedButton'#8'spb_down'#22'AnchorSideLeft.Control'#7#6'Panel4'#24'AnchorS'
+  +'ideBottom.Control'#7#6'Panel4'#21'AnchorSideBottom.Side'#7#9'asrBottom'#4'L'
+  +'eft'#2#1#6'Height'#2#27#3'Top'#3']'#1#5'Width'#2#21#7'Anchors'#11#6'akLeft'
+  +#8'akBottom'#0#18'BorderSpacing.Left'#2#1#20'BorderSpacing.Bottom'#2#1#7'Ena'
+  +'bled'#8#10'Glyph.Data'#10'z'#1#0#0'v'#1#0#0'BMv'#1#0#0#0#0#0#0'v'#0#0#0'('#0
+  +#0#0' '#0#0#0#16#0#0#0#1#0#4#0#0#0#0#0#0#1#0#0#18#11#0#0#18#11#0#0#16#0#0#0#0
+  +#0#0#0#0#0#0#0#0#0#128#0#0#128#0#0#0#128#128#0#128#0#0#0#128#0#128#0#128#128
+  +#0#0#127#127#127#0#191#191#191#0#0#0#255#0#0#255#0#0#0#255#255#0#255#0#0#0
+  +#255#0#255#0#255#255#0#0#255#255#255#0'333033333337'#243'333333033333337?333'
+  +'333'#9#3'333333'#127#127'333333'#9#3'333333ss'#243'33330'#153#144'333337'
+  +#243'7'#243'33330'#153#144'33333737?3333'#9#153#153#3'3333'#127'33'#127'3333'
+  +#9#153#153#3'3333s33s'#243'330'#153#153#153#144'3337'#255#255'?'#247#243'330'
+  +#0#9#0#0'3337w'#127'ww33333'#9#3'333333'#127#127'333333'#9#3'333333'#127#127
+  +'333333'#9#3'333333'#127#127'333333'#9#3'333333'#127#127'333333'#9#3'333333'
+  +#127#127'333333'#0#3'333333ws333'#9'NumGlyphs'#2#2#7'OnClick'#7#14'spb_down_'
+  +'click'#0#0#12'TSpeedButton'#6'spb_up'#22'AnchorSideLeft.Control'#7#8'spb_do'
+  +'wn'#24'AnchorSideBottom.Control'#7#8'spb_down'#4'Left'#2#1#6'Height'#2#28#3
+  +'Top'#3'A'#1#5'Width'#2#21#7'Anchors'#11#6'akLeft'#8'akBottom'#0#7'Enabled'#8
+  +#10'Glyph.Data'#10'z'#1#0#0'v'#1#0#0'BMv'#1#0#0#0#0#0#0'v'#0#0#0'('#0#0#0' '
+  +#0#0#0#16#0#0#0#1#0#4#0#0#0#0#0#0#1#0#0#18#11#0#0#18#11#0#0#16#0#0#0#0#0#0#0
+  +#0#0#0#0#0#0#128#0#0#128#0#0#0#128#128#0#128#0#0#0#128#0#128#0#128#128#0#0
+  +#127#127#127#0#191#191#191#0#0#0#255#0#0#255#0#0#0#255#255#0#255#0#0#0#255#0
+  +#255#0#255#255#0#0#255#255#255#0'333'#0#3'333333w'#127'333333'#9#3'333333'
+  +#127#127'333333'#9#3'333333'#127#127'333333'#9#3'333333'#127#127'333333'#9#3
+  +'333333'#127#127'333333'#9#3'33333'#255#127#127#255#243'330'#0#9#0#0'3337wsw'
+  +'w'#243'330'#153#153#153#144'3337?3373333'#9#153#153#3'3333'#127'33'#127'333'
+  +'3'#9#153#153#3'3333s'#243'3s33330'#153#144'333337'#243'7'#243'33330'#153#144
+  +'333337?7333333'#9#3'333333'#127#127'333333'#9#3'333333ss333333033333337'#243
+  +'3333330333333373333'#9'NumGlyphs'#2#2#7'OnClick'#7#12'spb_up_click'#0#0#0#0
+  ,#6'TPanel'#6'Panel1'#22'AnchorSideLeft.Control'#7#6'Panel2'#19'AnchorSideLef'
+  +'t.Side'#7#9'asrBottom'#23'AnchorSideRight.Control'#7#5'Owner'#20'AnchorSide'
+  +'Right.Side'#7#9'asrBottom'#24'AnchorSideBottom.Control'#7#5'Owner'#21'Ancho'
+  +'rSideBottom.Side'#7#9'asrBottom'#4'Left'#3#238#0#6'Height'#3#156#1#3'Top'#2
+  +#0#5'Width'#3#237#1#7'Anchors'#11#5'akTop'#7'akRight'#8'akBottom'#0#8'AutoSi'
+  +'ze'#9#10'BevelOuter'#7#6'bvNone'#12'ClientHeight'#3#156#1#11'ClientWidth'#3
+  +#237#1#8'TabOrder'#2#1#0#6'TPanel'#6'Panel8'#22'AnchorSideLeft.Control'#7#6
+  +'Panel1'#21'AnchorSideTop.Control'#7#6'Panel1'#4'Left'#2#0#6'Height'#3'8'#1#3
+  +'Top'#2#0#5'Width'#3#237#1#8'AutoSize'#9#20'BorderSpacing.Bottom'#2#2#10'Bev'
+  +'elOuter'#7#6'bvNone'#12'ClientHeight'#3'8'#1#11'ClientWidth'#3#237#1#8'TabO'
+  +'rder'#2#0#0#6'TPanel'#6'Panel5'#22'AnchorSideLeft.Control'#7#6'Panel8'#21'A'
+  +'nchorSideTop.Control'#7#6'Panel8'#4'Left'#2#0#6'Height'#3'8'#1#3'Top'#2#0#5
+  +'Width'#3#3#1#8'AutoSize'#9#10'BevelOuter'#7#6'bvNone'#12'ClientHeight'#3'8'
+  +#1#11'ClientWidth'#3#3#1#8'TabOrder'#2#0#0#9'TComboBox'#17'combo_processlist'
+  +#22'AnchorSideLeft.Control'#7#6'Label2'#21'AnchorSideTop.Control'#7#6'Label2'
+  +#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#7#6'Height'#2#23#3'Top'#2'"'
+  +#5'Width'#3#252#0#10'ItemHeight'#2#15#8'TabOrder'#2#0#0#0#6'TLabel'#6'Label2'
+  +#22'AnchorSideLeft.Control'#7#25'cb_support_debloat_engine'#21'AnchorSideTop'
+  +'.Control'#7#25'cb_support_debloat_engine'#18'AnchorSideTop.Side'#7#9'asrBot'
+  +'tom'#4'Left'#2#7#6'Height'#2#15#3'Top'#2#19#5'Width'#2'F'#7'Caption'#6#11'P'
+  +'rocessname'#11'ParentColor'#8#0#0#9'TCheckBox'#20'cb_popup_on_keypress'#22
+  +'AnchorSideLeft.Control'#7#17'combo_processlist'#21'AnchorSideTop.Control'#7
+  +#17'combo_processlist'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#7#6'H'
+  +'eight'#2#19#3'Top'#2'9'#5'Width'#3#157#0#7'Caption'#6#25'Popup trainer on k'
+  +'eypress'#8'TabOrder'#2#1#0#0#5'TEdit'#16'edt_popup_hotkey'#22'AnchorSideLef'
+  +'t.Control'#7#6'Label2'#21'AnchorSideTop.Control'#7#20'cb_popup_on_keypress'
+  +#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#7#6'Height'#2#23#3'Top'#2'L'
+  +#5'Width'#3#175#0#9'OnKeyDown'#7#25'edt_popup_hotkey_key_down'#8'ReadOnly'#9
+  +#8'TabOrder'#2#2#0#0#7'TButton'#7'Button3'#22'AnchorSideLeft.Control'#7#16'e'
+  +'dt_popup_hotkey'#19'AnchorSideLeft.Side'#7#9'asrBottom'#21'AnchorSideTop.Co'
+  +'ntrol'#7#16'edt_popup_hotkey'#18'AnchorSideTop.Side'#7#9'asrCenter'#4'Left'
+  +#3#184#0#6'Height'#2#25#3'Top'#2'K'#5'Width'#2'K'#8'AutoSize'#9#18'BorderSpa'
+  +'cing.Left'#2#2#7'Caption'#6#5'Clear'#20'Constraints.MinWidth'#2'K'#7'OnClic'
+  +'k'#7#12'Button3Click'#8'TabOrder'#2#3#0#0#9'TCheckBox'#25'cb_support_debloa'
+  +'t_engine'#22'AnchorSideLeft.Control'#7#6'Panel5'#21'AnchorSideTop.Control'#7
+  +#6'Panel5'#4'Left'#2#7#6'Height'#2#19#3'Top'#2#0#5'Width'#3#233#0#18'BorderS'
+  +'pacing.Left'#2#7#7'Caption'#6'*Don''t support Debloat Engine (or yourself)'
+  +#7'Checked'#9#8'OnChange'#7' cb_support_debloat_engine_change'#5'State'#7#9
+  +'cbChecked'#8'TabOrder'#2#4#0#0#9'TGroupBox'#9'GroupBox2'#22'AnchorSideLeft.'
+  +'Control'#7#20'cb_popup_on_keypress'#21'AnchorSideTop.Control'#7#16'edt_popu'
+  +'p_hotkey'#18'AnchorSideTop.Side'#7#9'asrBottom'#23'AnchorSideRight.Control'
+  +#7#6'Panel5'#20'AnchorSideRight.Side'#7#9'asrBottom'#4'Left'#2#7#6'Height'#3
+  +#169#0#3'Top'#2'c'#5'Width'#3#252#0#7'Anchors'#11#5'akTop'#6'akLeft'#7'akRig'
+  +'ht'#0#8'AutoSize'#9#7'Caption'#6#28'Automated gui config options'#12'Client'
+  +'Height'#3#149#0#11'ClientWidth'#3#248#0#8'TabOrder'#2#5#0#9'TCheckBox'#13'c'
+  +'b_can_resize'#22'AnchorSideLeft.Control'#7#7'Button1'#21'AnchorSideTop.Cont'
+  +'rol'#7#7'Button1'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#6#6'Heigh'
+  +'t'#2#19#3'Top'#3#130#0#5'Width'#3#142#0#7'Caption'#6#22'User can resize win'
+  +'dow'#7'Checked'#9#8'OnChange'#7#20'cb_can_resize_change'#5'State'#7#9'cbChe'
+  +'cked'#8'TabOrder'#2#0#0#0#5'TMemo'#7'm_about'#22'AnchorSideLeft.Control'#7#6
+  +'Label3'#21'AnchorSideTop.Control'#7#6'Label3'#18'AnchorSideTop.Side'#7#9'as'
+  +'rBottom'#23'AnchorSideRight.Control'#7#9'GroupBox2'#20'AnchorSideRight.Side'
+  +#7#9'asrBottom'#4'Left'#2#6#6'Height'#2'2'#3'Top'#2'5'#5'Width'#3#234#0#7'An'
+  +'chors'#11#5'akTop'#6'akLeft'#7'akRight'#0#19'BorderSpacing.Right'#2#8#13'Li'
+  +'nes.Strings'#1#6'''This trainer was made by Debloat Engine'#6#21'www.debloa'
+  +'tengine.org'#0#10'ScrollBars'#7#10'ssVertical'#8'TabOrder'#2#1#0#0#6'TLabel'
+  +#6'Label3'#22'AnchorSideLeft.Control'#7#10'edtCaption'#21'AnchorSideTop.Cont'
+  +'rol'#7#10'edtCaption'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#6#6'H'
+  +'eight'#2#15#3'Top'#2'&'#5'Width'#2';'#7'Caption'#6#11'About text:'#11'Paren'
+  +'tColor'#8#0#0#7'TButton'#7'Button1'#22'AnchorSideLeft.Control'#7#7'm_about'
+  +#21'AnchorSideTop.Control'#7#7'm_about'#18'AnchorSideTop.Side'#7#9'asrBottom'
+  +#4'Left'#2#6#6'Height'#2#25#3'Top'#2'i'#5'Width'#2'D'#8'AutoSize'#9#17'Borde'
+  +'rSpacing.Top'#2#2#7'Caption'#6#8'Set Icon'#7'OnClick'#7#12'Button1Click'#8
+  +'TabOrder'#2#2#0#0#7'TButton'#7'Button2'#22'AnchorSideLeft.Control'#7#7'Butt'
+  ,'on1'#19'AnchorSideLeft.Side'#7#9'asrBottom'#21'AnchorSideTop.Control'#7#7'B'
+  +'utton1'#4'Left'#2'M'#6'Height'#2#25#3'Top'#2'i'#5'Width'#2'g'#8'AutoSize'#9
+  +#18'BorderSpacing.Left'#2#3#7'Caption'#6#14'Set Side Image'#7'OnClick'#7#13
+  +'button2_click'#8'TabOrder'#2#3#0#0#5'TEdit'#10'edtCaption'#22'AnchorSideLef'
+  +'t.Control'#7#6'Label4'#21'AnchorSideTop.Control'#7#6'Label4'#18'AnchorSideT'
+  +'op.Side'#7#9'asrBottom'#23'AnchorSideRight.Control'#7#9'GroupBox2'#20'Ancho'
+  +'rSideRight.Side'#7#9'asrBottom'#4'Left'#2#6#6'Height'#2#23#3'Top'#2#15#5'Wi'
+  +'dth'#3#234#0#7'Anchors'#11#5'akTop'#6'akLeft'#7'akRight'#0#19'BorderSpacing'
+  +'.Right'#2#8#8'OnChange'#7#18'edt_caption_change'#8'TabOrder'#2#4#4'Text'#6
+  +#10'My trainer'#0#0#6'TLabel'#6'Label4'#22'AnchorSideLeft.Control'#7#9'Group'
+  +'Box2'#21'AnchorSideTop.Control'#7#9'GroupBox2'#4'Left'#2#6#6'Height'#2#15#3
+  +'Top'#2#0#5'Width'#2#22#18'BorderSpacing.Left'#2#6#7'Caption'#6#5'Title'#11
+  +'ParentColor'#8#0#0#0#9'TCheckBox'#10'cb_play_xm'#22'AnchorSideLeft.Control'
+  +#7#9'GroupBox2'#21'AnchorSideTop.Control'#7#9'GroupBox2'#18'AnchorSideTop.Si'
+  +'de'#7#9'asrBottom'#4'Left'#2#7#6'Height'#2#19#3'Top'#3#12#1#5'Width'#2'|'#7
+  +'Caption'#6#19'Play mod music file'#8'OnChange'#7#17'cb_play_xm_change'#8'Ta'
+  +'bOrder'#2#6#0#0#13'TFileNameEdit'#5'fn_xm'#22'AnchorSideLeft.Control'#7#10
+  +'cb_play_xm'#21'AnchorSideTop.Control'#7#10'cb_play_xm'#18'AnchorSideTop.Sid'
+  +'e'#7#9'asrBottom'#23'AnchorSideRight.Control'#7#15'sb_play_stop_xm'#4'Left'
+  +#2#7#6'Height'#2#23#3'Top'#3#31#1#5'Width'#3#225#0#13'DialogOptions'#11#0#6
+  +'Filter'#6'vModule files|*.669;*.amf;*.dsm;*.far;*.gdm;*.imf;*.it;*.med;*.m1'
+  +'5;*.mod;*.mtm;*.okt;*.stm;*.stx;*.s3m;*.ult;*.uni;*.xm'#11'FilterIndex'#2#0
+  +#15'HideDirectories'#8#11'ButtonWidth'#2#23#9'NumGlyphs'#2#1#7'Anchors'#11#5
+  +'akTop'#6'akLeft'#7'akRight'#0#19'BorderSpacing.Right'#2#4#20'BorderSpacing.'
+  +'Bottom'#2#2#7'Enabled'#8#9'MaxLength'#2#0#8'TabOrder'#2#7#0#0#12'TSpeedButt'
+  +'on'#15'sb_play_stop_xm'#22'AnchorSideLeft.Control'#7#5'fn_xm'#19'AnchorSide'
+  +'Left.Side'#7#9'asrBottom'#21'AnchorSideTop.Control'#7#5'fn_xm'#18'AnchorSid'
+  +'eTop.Side'#7#9'asrCenter'#23'AnchorSideRight.Control'#7#9'GroupBox2'#20'Anc'
+  +'horSideRight.Side'#7#9'asrBottom'#4'Left'#3#236#0#6'Height'#2#22#3'Top'#3#31
+  +#1#5'Width'#2#23#7'Anchors'#11#5'akTop'#7'akRight'#0#7'Enabled'#8#6'Images'#7
+  +#13'tg_image_list'#10'ImageIndex'#2#0#7'OnClick'#7#21'sb_play_stop_xm_click'
+  +#0#0#0#6'TPanel'#6'Panel7'#22'AnchorSideLeft.Control'#7#6'Panel5'#19'AnchorS'
+  +'ideLeft.Side'#7#9'asrBottom'#21'AnchorSideTop.Control'#7#6'Panel8'#23'Ancho'
+  +'rSideRight.Control'#7#6'Panel8'#20'AnchorSideRight.Side'#7#9'asrBottom'#4'L'
+  +'eft'#3#3#1#6'Height'#3#29#1#3'Top'#2#0#5'Width'#3#234#0#7'Anchors'#11#5'akT'
+  +'op'#6'akLeft'#7'akRight'#0#8'AutoSize'#9#10'BevelOuter'#7#6'bvNone'#12'Clie'
+  +'ntHeight'#3#29#1#11'ClientWidth'#3#234#0#8'TabOrder'#2#1#0#6'TLabel'#6'Labe'
+  +'l1'#22'AnchorSideLeft.Control'#7#10'cb_protect'#21'AnchorSideTop.Control'#7
+  +#10'cb_protect'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#8#6'Height'#2
+  +#15#3'Top'#3#173#0#5'Width'#3#165#0#7'Caption'#6'!Freeze interval (in millis'
+  +'econds)'#11'ParentColor'#8#0#0#5'TEdit'#19'edt_freeze_interval'#22'AnchorSi'
+  +'deLeft.Control'#7#6'Label1'#21'AnchorSideTop.Control'#7#6'Label1'#18'Anchor'
+  +'SideTop.Side'#7#9'asrBottom'#23'AnchorSideRight.Control'#7#6'Panel7'#20'Anc'
+  +'horSideRight.Side'#7#9'asrBottom'#4'Left'#2#8#6'Height'#2#23#3'Top'#3#188#0
+  +#5'Width'#3#223#0#7'Anchors'#11#5'akTop'#6'akLeft'#7'akRight'#0#19'BorderSpa'
+  +'cing.Right'#2#3#8'TabOrder'#2#0#4'Text'#6#3'250'#0#0#9'TCheckBox'#23'cb_pla'
+  +'y_sound_on_action'#22'AnchorSideLeft.Control'#7#15'cb_stop_playing'#21'Anch'
+  +'orSideTop.Control'#7#23'rb_stop_when_focus_lost'#18'AnchorSideTop.Side'#7#9
+  +'asrBottom'#4'Left'#2#8#6'Height'#2#19#3'Top'#2'9'#5'Width'#3#198#0#7'Captio'
+  +'n'#6'!Play sound on activate/deactivate'#8'OnChange'#7#30'cb_play_sound_on_'
+  +'action_change'#8'TabOrder'#2#1#0#0#7'TButton'#15'btn_design_form'#22'Anchor'
+  +'SideLeft.Control'#7#6'Panel7'#19'AnchorSideLeft.Side'#7#9'asrCenter'#21'Anc'
+  +'horSideTop.Control'#7#18'cb_config_d3d_hook'#18'AnchorSideTop.Side'#7#9'asr'
+  +'Bottom'#4'Left'#2#25#6'Height'#2#25#3'Top'#3#4#1#5'Width'#3#185#0#8'AutoSiz'
+  +'e'#9#17'BorderSpacing.Top'#2#5#7'Caption'#6#29'Design userinterface manuall'
+  +'y'#7'OnClick'#7#21'btn_design_form_click'#8'TabOrder'#2#2#0#0#9'TCheckBox'
+  +#10'cb_protect'#22'AnchorSideLeft.Control'#7#6'Panel6'#21'AnchorSideTop.Cont'
+  +'rol'#7#14'btn_add_sounds'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#8
+  +#6'Height'#2#19#4'Hint'#6#246'Will encrypt the generated cetrainer file and '
+  +'when Debloat Engine loads this file back it will destroy the main form prev'
+  +'enting the user from doing anything with it.'#13#10'Does not affect the sta'
+  +'ndalone trainer because that one is protected by default'#3'Top'#3#154#0#5
+  +'Width'#3#209#0#17'BorderSpacing.Top'#2#3#7'Caption'#6'$Protect trainer from'
+  +' editing/reading'#7'Checked'#9#7'Enabled'#8#14'ParentShowHint'#8#8'ShowHint'
+  ,#9#5'State'#7#9'cbChecked'#8'TabOrder'#2#3#0#0#9'TCheckBox'#15'cb_stop_playi'
+  +'ng'#22'AnchorSideLeft.Control'#7#6'Panel7'#21'AnchorSideTop.Control'#7#6'Pa'
+  +'nel7'#4'Left'#2#8#6'Height'#2#19#3'Top'#2#0#5'Width'#2'v'#18'BorderSpacing.'
+  +'Left'#2#8#7'Caption'#6#17'Stop playing when'#7'Checked'#9#7'Enabled'#8#8'On'
+  +'Change'#7#22'cb_stop_playing_change'#5'State'#7#9'cbChecked'#8'TabOrder'#2#4
+  +#0#0#12'TRadioButton'#21'rb_stop_when_attached'#22'AnchorSideLeft.Control'#7
+  +#15'cb_stop_playing'#21'AnchorSideTop.Control'#7#15'cb_stop_playing'#18'Anch'
+  +'orSideTop.Side'#7#9'asrBottom'#4'Left'#2#24#6'Height'#2#19#3'Top'#2#19#5'Wi'
+  +'dth'#3#150#0#18'BorderSpacing.Left'#2#16#7'Caption'#6#22'Game has been atta'
+  +'ched'#7'Checked'#9#7'Enabled'#8#8'TabOrder'#2#5#7'TabStop'#9#0#0#12'TRadioB'
+  +'utton'#23'rb_stop_when_focus_lost'#22'AnchorSideLeft.Control'#7#21'rb_stop_'
+  +'when_attached'#21'AnchorSideTop.Control'#7#21'rb_stop_when_attached'#18'Anc'
+  +'horSideTop.Side'#7#9'asrBottom'#4'Left'#2#24#6'Height'#2#19#3'Top'#2'&'#5'W'
+  +'idth'#2'u'#7'Caption'#6#19'Trainer loses focus'#7'Enabled'#8#8'TabOrder'#2#6
+  +#0#0#9'TCheckBox'#15'cb_use_d3d_hook'#22'AnchorSideLeft.Control'#7#19'edt_fr'
+  +'eeze_interval'#21'AnchorSideTop.Control'#7#19'edt_freeze_interval'#18'Ancho'
+  +'rSideTop.Side'#7#9'asrBottom'#4'Left'#2#8#6'Height'#2#19#3'Top'#3#211#0#5'W'
+  +'idth'#2'w'#7'Caption'#6#17'Use Direct3D Hook'#8'OnChange'#7#22'cb_use_d3d_h'
+  +'ook_change'#8'TabOrder'#2#7#0#0#7'TButton'#18'cb_config_d3d_hook'#22'Anchor'
+  +'SideLeft.Control'#7#15'cb_use_d3d_hook'#21'AnchorSideTop.Control'#7#15'cb_u'
+  +'se_d3d_hook'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#8#6'Height'#2
+  +#25#3'Top'#3#230#0#5'Width'#2'O'#8'AutoSize'#9#7'Caption'#6#9'Configure'#7'E'
+  +'nabled'#8#7'OnClick'#7#24'cb_config_d3d_hook_click'#8'TabOrder'#2#8#0#0#7'T'
+  +'Button'#14'btn_add_sounds'#22'AnchorSideLeft.Control'#7#6'Panel6'#19'Anchor'
+  +'SideLeft.Side'#7#9'asrCenter'#21'AnchorSideTop.Control'#7#6'Panel6'#18'Anch'
+  +'orSideTop.Side'#7#9'asrBottom'#4'Left'#2'I'#6'Height'#2#25#3'Top'#2'~'#5'Wi'
+  +'dth'#2'a'#8'AutoSize'#9#17'BorderSpacing.Top'#2#2#7'Caption'#6#12'Add sound'
+  +'(s)'#7'Enabled'#8#7'OnClick'#7#20'btn_add_sounds_click'#8'TabOrder'#2#9#0#0
+  +#6'TPanel'#6'Panel6'#22'AnchorSideLeft.Control'#7#23'cb_play_sound_on_action'
+  +#21'AnchorSideTop.Control'#7#23'cb_play_sound_on_action'#18'AnchorSideTop.Si'
+  +'de'#7#9'asrBottom'#4'Left'#2#8#6'Height'#2'0'#3'Top'#2'L'#5'Width'#3#226#0#8
+  +'AutoSize'#9#10'BevelOuter'#7#6'bvNone'#12'ClientHeight'#2'0'#11'ClientWidth'
+  +#3#226#0#8'TabOrder'#2#10#0#6'TLabel'#18'lbl_activate_sound'#21'AnchorSideTo'
+  +'p.Control'#7#17'cb_activate_sound'#18'AnchorSideTop.Side'#7#9'asrCenter'#23
+  +'AnchorSideRight.Control'#7#17'cb_activate_sound'#4'Left'#2#12#6'Height'#2#15
+  +#3'Top'#2#4#5'Width'#2'+'#7'Anchors'#11#5'akTop'#7'akRight'#0#19'BorderSpaci'
+  +'ng.Right'#2#3#7'Caption'#6#8'Activate'#7'Enabled'#8#11'ParentColor'#8#0#0#6
+  +'TLabel'#20'lbl_deactivate_sound'#21'AnchorSideTop.Control'#7#19'cb_deactiva'
+  +'te_sound'#18'AnchorSideTop.Side'#7#9'asrCenter'#23'AnchorSideRight.Control'
+  +#7#19'cb_deactivate_sound'#4'Left'#2#0#6'Height'#2#15#3'Top'#2#29#5'Width'#2
+  +'7'#7'Anchors'#11#5'akTop'#7'akRight'#0#19'BorderSpacing.Right'#2#3#7'Captio'
+  +'n'#6#10'Deactivate'#7'Enabled'#8#11'ParentColor'#8#0#0#9'TComboBox'#19'cb_d'
+  +'eactivate_sound'#22'AnchorSideLeft.Control'#7#17'cb_activate_sound'#21'Anch'
+  +'orSideTop.Control'#7#17'cb_activate_sound'#18'AnchorSideTop.Side'#7#9'asrBo'
+  +'ttom'#23'AnchorSideRight.Control'#7#18'sb_play_deactivate'#4'Left'#2':'#6'H'
+  +'eight'#2#23#3'Top'#2#25#5'Width'#3#142#0#7'Anchors'#11#5'akTop'#6'akLeft'#7
+  +'akRight'#0#17'BorderSpacing.Top'#2#2#7'Enabled'#8#10'ItemHeight'#2#15#9'Ite'
+  +'mIndex'#2#0#13'Items.Strings'#1#6#10'Deactivate'#0#5'Style'#7#14'csDropDown'
+  +'List'#8'TabOrder'#2#0#4'Text'#6#10'Deactivate'#0#0#9'TComboBox'#17'cb_activ'
+  +'ate_sound'#21'AnchorSideTop.Control'#7#6'Panel6'#23'AnchorSideRight.Control'
+  +#7#16'sb_play_activate'#4'Left'#2':'#6'Height'#2#23#3'Top'#2#0#5'Width'#3#142
+  +#0#7'Anchors'#11#5'akTop'#7'akRight'#0#7'Enabled'#8#10'ItemHeight'#2#15#9'It'
+  +'emIndex'#2#0#13'Items.Strings'#1#6#8'Activate'#0#5'Style'#7#14'csDropDownLi'
+  +'st'#8'TabOrder'#2#1#4'Text'#6#8'Activate'#0#0#12'TSpeedButton'#16'sb_play_a'
+  +'ctivate'#21'AnchorSideTop.Control'#7#17'cb_activate_sound'#18'AnchorSideTop'
+  +'.Side'#7#9'asrCenter'#23'AnchorSideRight.Control'#7#6'Panel6'#20'AnchorSide'
+  +'Right.Side'#7#9'asrBottom'#4'Left'#3#200#0#6'Height'#2#22#3'Top'#2#0#5'Widt'
+  +'h'#2#23#7'Anchors'#11#5'akTop'#7'akRight'#0#19'BorderSpacing.Right'#2#3#7'E'
+  +'nabled'#8#6'Images'#7#13'tg_image_list'#10'ImageIndex'#2#0#7'OnClick'#7#22
+  +'sb_play_activate_click'#0#0#12'TSpeedButton'#18'sb_play_deactivate'#21'Anch'
+  +'orSideTop.Control'#7#19'cb_deactivate_sound'#18'AnchorSideTop.Side'#7#9'asr'
+  +'Center'#23'AnchorSideRight.Control'#7#6'Panel6'#20'AnchorSideRight.Side'#7#9
+  +'asrBottom'#4'Left'#3#200#0#6'Height'#2#22#3'Top'#2#25#5'Width'#2#23#7'Ancho'
+  +'rs'#11#5'akTop'#7'akRight'#0#19'BorderSpacing.Right'#2#3#7'Enabled'#8#6'Ima'
+  ,'ges'#7#13'tg_image_list'#10'ImageIndex'#2#0#7'OnClick'#7#24'sb_play_deactiv'
+  +'ate_click'#0#0#0#0#0#6'TPanel'#6'Panel9'#22'AnchorSideLeft.Control'#7#6'Pan'
+  +'el8'#19'AnchorSideLeft.Side'#7#9'asrCenter'#21'AnchorSideTop.Control'#7#6'P'
+  +'anel8'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#3#146#0#6'Height'#2','
+  +#3'Top'#3':'#1#5'Width'#3#201#0#8'AutoSize'#9#10'BevelOuter'#7#6'bvNone'#12
+  +'ClientHeight'#2','#11'ClientWidth'#3#201#0#8'TabOrder'#2#1#0#6'TLabel'#6'La'
+  +'bel5'#22'AnchorSideLeft.Control'#7#8'cbOutput'#21'AnchorSideTop.Control'#7#6
+  +'Panel9'#4'Left'#2's'#6'Height'#2#15#3'Top'#2#4#5'Width'#2'&'#17'BorderSpaci'
+  +'ng.Top'#2#4#7'Caption'#6#6'Output'#11'ParentColor'#8#0#0#9'TComboBox'#8'cbO'
+  +'utput'#22'AnchorSideLeft.Control'#7#7'Button5'#19'AnchorSideLeft.Side'#7#9
+  +'asrBottom'#21'AnchorSideTop.Control'#7#6'Label5'#18'AnchorSideTop.Side'#7#9
+  +'asrBottom'#4'Left'#2's'#6'Height'#2#23#3'Top'#2#19#5'Width'#2'V'#18'BorderS'
+  +'pacing.Left'#2#5#10'ItemHeight'#2#15#9'ItemIndex'#2#1#13'Items.Strings'#1#6
+  +#11'Script only'#6#3'EXE'#6#9'CETRAINER'#6#2'CT'#0#8'OnSelect'#7#16'cb_outpu'
+  +'t_select'#5'Style'#7#14'csDropDownList'#8'TabOrder'#2#0#4'Text'#6#3'EXE'#0#0
+  +#7'TButton'#7'Button5'#22'AnchorSideLeft.Control'#7#6'Panel9'#21'AnchorSideT'
+  +'op.Control'#7#8'cbOutput'#20'AnchorSideRight.Side'#7#9'asrBottom'#4'Left'#2
+  +#0#6'Height'#2#25#4'Hint'#6'HGenerates the trainer script and saves the curr'
+  +'ent table as a .CETRAINER'#3'Top'#2#19#5'Width'#2'n'#8'AutoSize'#9#19'Borde'
+  +'rSpacing.Right'#2#5#7'Caption'#6#16'Generate trainer'#7'Default'#9#7'OnClic'
+  +'k'#7#12'Button5Click'#14'ParentShowHint'#8#8'ShowHint'#9#8'TabOrder'#2#1#0#0
+  +#0#6'TPanel'#7'Panel10'#22'AnchorSideLeft.Control'#7#6'Panel1'#21'AnchorSide'
+  +'Top.Control'#7#6'Panel9'#18'AnchorSideTop.Side'#7#9'asrBottom'#23'AnchorSid'
+  +'eRight.Control'#7#6'Panel1'#20'AnchorSideRight.Side'#7#9'asrBottom'#24'Anch'
+  +'orSideBottom.Control'#7#6'Panel1'#21'AnchorSideBottom.Side'#7#9'asrBottom'#4
+  +'Left'#3#4#1#6'Height'#2#0#3'Top'#3#156#1#5'Width'#2#0#7'Anchors'#11#8'akBot'
+  +'tom'#0#8'AutoSize'#9#17'BorderSpacing.Top'#2#5#10'BevelOuter'#7#6'bvNone'#8
+  +'TabOrder'#2#2#0#0#6'TLabel'#6'Label6'#4'Left'#2#0#6'Height'#2#30#3'Top'#3'~'
+  +#1#5'Width'#3#237#1#5'Align'#7#8'alBottom'#7'Caption'#6#186'Tip: The trainer'
+  +' generator is a tool for beginners. It is recommended to learn lua and the '
+  +'formdesigner and save as .exe manually to experience the full power of a De'
+  +'bloat Engine trainer'#6'Layout'#7#8'tlBottom'#11'ParentColor'#8#8'WordWrap'
+  +#9#0#0#0#18'TOpenPictureDialog'#20'open_picture_dialog1'#4'Left'#2'('#3'Top'
+  +#2'('#0#0#11'TOpenDialog'#11'OpenDialog1'#4'Left'#2'('#3'Top'#3#144#0#0#0#11
+  +'TSaveDialog'#21'cetrainer_save_dialog'#5'Title'#6#14'Save script as'#10'Def'
+  +'aultExt'#6#10'.CETRAINER'#6'Filter'#6'6Debloat Engine Table Trainer (*.CETR'
+  +'AINER)|*.CETRAINER'#7'Options'#11#10'ofReadOnly'#17'ofOverwritePrompt'#14'o'
+  +'fHideReadOnly'#15'ofPathMustExist'#14'ofEnableSizing'#0#4'Left'#2'0'#3'Top'
+  +#3'0'#1#0#0#11'TSaveDialog'#15'exe_save_dialog'#5'Title'#6#14'Save script as'
+  +#10'DefaultExt'#6#4'.EXE'#6'Filter'#6'(Debloat Engine EXE Trainer (*.EXE)|*.'
+  +'EXE'#7'Options'#11#10'ofReadOnly'#17'ofOverwritePrompt'#14'ofHideReadOnly'
+  +#15'ofPathMustExist'#14'ofEnableSizing'#0#4'Left'#2'0'#3'Top'#3' '#1#0#0#11
+  +'TOpenDialog'#12'open_dialog2'#5'Title'#6#14'Open icon file'#6'Filter'#6'1Ic'
+  +'on files (.exe; *.dll; *.ico)|*.exe;*.dll;*.ico'#4'Left'#3#128#0#3'Top'#3
+  +#144#0#0#0#11'TSaveDialog'#14'ct_save_dialog'#5'Title'#6#14'Save script as'
+  +#10'DefaultExt'#6#3'.CT'#6'Filter'#6' Debloat Engine Table (*.CT)|*.CT'#7'Op'
+  +'tions'#11#10'ofReadOnly'#17'ofOverwritePrompt'#14'ofHideReadOnly'#15'ofPath'
+  +'MustExist'#14'ofEnableSizing'#0#4'Left'#2'0'#3'Top'#3#16#1#0#0#10'TPopupMen'
+  +'u'#10'PopupMenu1'#6'Images'#7#13'tg_image_list'#4'Left'#2'('#3'Top'#3#216#0
+  +#0#9'TMenuItem'#14'mi_edit_hotkey'#7'Caption'#6#4'Edit'#7'Default'#9#10'Imag'
+  +'eIndex'#2#2#7'OnClick'#7#20'mi_edit_hotkey_click'#0#0#9'TMenuItem'#9'MenuIt'
+  +'em1'#7'Caption'#6#25'Rebuild Trainer Cheatlist'#7'OnClick'#7#14'MenuItem1Cl'
+  +'ick'#0#0#0#10'TImageList'#13'tg_image_list'#4'Left'#2'('#3'Top'#2'_'#6'Bitm'
+  +'ap'#10#172#1#0#0'Lz'#3#0#0#0#16#0#0#0#16#0#0#0#150#1#0#0#0#0#0#0'x'#218#237
+  +#147#193'K'#194'P'#24#192#23'H'#24'T'#167'N%t'#235'?'#232#230'AH'#250'+<t'
+  +#243'jda'#224'a'#7#163'k'#7#207'!'#132'6'#234#224#8'+'#10#163#145#221#242#146
+  +'Y[c'#144'S'#22'%'#30#204#156#184')~'#237'M'#27#21'l'#217'[D'#133#31#252#216
+  +#227'{'#239#247#248#248#222'7'#0' '#224#151#208'l6'#135#236#248#204'93'#227
+  +#222'r'''#243'B~'#26#215'''2'#4'8h'#135#28':'#8#173#214#235#245'a'#28#255#21
+  +'W'#194#197'Q'#25'j'#14#215#215'9!'#192#27#247'n'#11'Ea'#18#203#239#225#164
+  +#157#181'p*'#188#168#245#216#241#163'~'#183'~'#10#167'~'#220#254#217'y?;'#243
+  +'cw~'#7#216'#'#16#200'ox<'#5#198#10't'#198#204'G'#251#132#182#178#2#157#25
+  +#248#255#211#183';?'#127#149'X,'#182'@'#146'$'#243#25#193'`'#240'4'#157'N'
+  +#207'~'#244#181'='#18#250#12#191#223#127#207'q'#220#20#174#223'h4'#192#231
+  ,#243'e'#171#213#234#8#142#143'B'#146'$'#136'D"+'#184'>'#138#158#243#173'~'
+  +#185'\'#6#150'e-Q'#20#197#212'WU'#21'dY'#182#164#211#233#152#250'ZOA'#20'E'
+  +#157#4#189#7#243'G'#151#176's#'#26'9D'#171#213'2'#245'+'#149#10#240'<'#175
+  +#147#187#229'a"'#171#194'8'#13#176'y'#253'l'#228'Q'#141'f>'#170#173#221'n'#27
+  +#196#11#0#163#187#0'c'#26#212']7'#247#213#254#173#159#21#141';'#162#23#15#150
+  +#253'3'#139#183'u'#28#151#20#172#247'Gwx'#146#143#144#218'?'#4#129'}'#194#154
+  +#31'I*At-'#7'W'#217#218';'#191#223#255#23#177#188#20#214#191#200'A'#238#11
+  +#249#5#174#179#0#0#10'TPopupMenu'#10'PopupMenu2'#4'Left'#3#184#2#3'Top'#3#8#1
+  +#0#9'TMenuItem'#9'MenuItem2'#7'Caption'#6#24'Only generate the script'#7'OnC'
+  +'lick'#7#14'MenuItem2Click'#0#0#0#11'TOpenDialog'#7'od_wave'#10'DefaultExt'#6
+  +#4'.WAV'#6'Filter'#6'$All files (*.*)|*.*|Wave files|*.WAV'#11'FilterIndex'#2
+  +#2#7'Options'#11#18'ofAllowMultiSelect'#15'ofPathMustExist'#14'ofEnableSizin'
+  +'g'#12'ofViewDetail'#0#4'Left'#3#192#1#3'Top'#3#240#0#0#0#0
+]);

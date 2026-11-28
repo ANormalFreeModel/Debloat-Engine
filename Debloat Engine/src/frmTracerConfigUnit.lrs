@@ -1,0 +1,108 @@
+LazarusResources.Add('tfrm_tracer_config','FORMDATA',[
+  'TPF0'#18'tfrm_tracer_config'#17'frm_tracer_config'#4'Left'#3'/'#2#6'Height'#3
+  +#143#1#3'Top'#2'u'#5'Width'#3' '#1#8'AutoSize'#9#11'BorderIcons'#11#0#7'Capt'
+  +'ion'#6#22'Break and Trace config'#12'ClientHeight'#3#143#1#11'ClientWidth'#3
+  +' '#1#19'OnConstrainedResize'#7#23'form_constrained_resize'#8'OnCreate'#7#10
+  +'FormCreate'#6'OnShow'#7#8'FormShow'#8'Position'#7#14'poScreenCenter'#10'LCL'
+  +'Version'#6#7'2.2.2.0'#0#5'TEdit'#13'edt_max_trace'#22'AnchorSideLeft.Contro'
+  +'l'#7#6'Label1'#21'AnchorSideTop.Control'#7#6'Label1'#18'AnchorSideTop.Side'
+  +#7#9'asrBottom'#23'AnchorSideRight.Control'#7#5'Owner'#20'AnchorSideRight.Si'
+  +'de'#7#9'asrBottom'#4'Left'#2#16#6'Height'#2#23#3'Top'#2'D'#5'Width'#3#0#1#7
+  +'Anchors'#11#5'akTop'#6'akLeft'#7'akRight'#0#17'BorderSpacing.Top'#2#1#19'Bo'
+  +'rderSpacing.Right'#2#16#8'TabOrder'#2#0#4'Text'#6#4'1000'#0#0#6'TLabel'#6'L'
+  +'abel1'#22'AnchorSideLeft.Control'#7#5'Owner'#21'AnchorSideTop.Control'#7#22
+  +'cb_deengvm_trigger_cow'#18'AnchorSideTop.Side'#7#9'asrBottom'#23'AnchorSide'
+  +'Right.Control'#7#5'Owner'#20'AnchorSideRight.Side'#7#9'asrBottom'#4'Left'#2
+  +#16#6'Height'#2#15#3'Top'#2'4'#5'Width'#3#0#1#7'Anchors'#11#5'akTop'#6'akLef'
+  +'t'#7'akRight'#0#18'BorderSpacing.Left'#2#16#17'BorderSpacing.Top'#2#8#19'Bo'
+  +'rderSpacing.Right'#2#16#7'Caption'#6#20'Maximal trace count:'#11'ParentColo'
+  +'r'#8#0#0#6'TLabel'#6'Label2'#22'AnchorSideLeft.Control'#7#6'Label1'#21'Anch'
+  +'orSideTop.Control'#7#19'edt_start_condition'#18'AnchorSideTop.Side'#7#9'asr'
+  +'Bottom'#4'Left'#2#16#6'Height'#2#15#3'Top'#3#130#0#5'Width'#3#202#0#7'Capti'
+  +'on'#6'%Stop condition (Optional, LUA format)'#11'ParentColor'#8#0#0#5'TEdit'
+  +#18'edt_stop_condition'#22'AnchorSideLeft.Control'#7#6'Label1'#21'AnchorSide'
+  +'Top.Control'#7#6'Label2'#18'AnchorSideTop.Side'#7#9'asrBottom'#23'AnchorSid'
+  +'eRight.Control'#7#5'Owner'#20'AnchorSideRight.Side'#7#9'asrBottom'#4'Left'#2
+  +#16#6'Height'#2#23#3'Top'#3#146#0#5'Width'#3#0#1#7'Anchors'#11#5'akTop'#6'ak'
+  +'Left'#7'akRight'#0#17'BorderSpacing.Top'#2#1#19'BorderSpacing.Right'#2#16#8
+  +'TabOrder'#2#2#0#0#9'TCheckBox'#24'cb_dereference_addresses'#22'AnchorSideLe'
+  +'ft.Control'#7#6'Label1'#21'AnchorSideTop.Control'#7#18'edt_stop_condition'
+  +#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#16#6'Height'#2#19#3'Top'#3
+  +#169#0#5'Width'#3#213#0#7'Caption'#6'"Dereference Addresses (Slows down)'#7
+  +'Checked'#9#5'State'#7#9'cbChecked'#8'TabOrder'#2#3#0#0#9'TCheckBox'#13'cb_s'
+  +'ave_stack'#22'AnchorSideLeft.Control'#7#6'Label1'#21'AnchorSideTop.Control'
+  +#7#24'cb_dereference_addresses'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'
+  +#2#16#6'Height'#2#19#3'Top'#3#188#0#5'Width'#3#210#0#7'Caption'#6'"Save stac'
+  +'k snapshots (Eats memory)'#8'TabOrder'#2#4#0#0#12'TRadioButton'#18'rb_break'
+  +'_on_access'#22'AnchorSideLeft.Control'#7#6'Label1'#21'AnchorSideTop.Control'
+  +#7#22'cb_skip_system_modules'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2
+  +#16#6'Height'#2#19#3'Top'#3#27#1#5'Width'#2'i'#7'Caption'#6#15'Break on Acce'
+  +'ss'#8'TabOrder'#2#9#7'Visible'#8#0#0#12'TRadioButton'#17'rb_break_on_write'
+  +#22'AnchorSideLeft.Control'#7#18'rb_break_on_access'#19'AnchorSideLeft.Side'
+  +#7#9'asrBottom'#21'AnchorSideTop.Control'#7#22'cb_skip_system_modules'#18'An'
+  +'chorSideTop.Side'#7#9'asrBottom'#4'Left'#2'|'#6'Height'#2#19#3'Top'#3#27#1#5
+  +'Width'#2'a'#18'BorderSpacing.Left'#2#3#7'Caption'#6#14'Break on Write'#7'Ch'
+  +'ecked'#9#8'TabOrder'#2#10#7'TabStop'#9#7'Visible'#8#0#0#9'TCheckBox'#12'cb_'
+  +'step_over'#22'AnchorSideLeft.Control'#7#6'Label1'#21'AnchorSideTop.Control'
+  +#7#13'cb_save_stack'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#16#6'He'
+  +'ight'#2#19#3'Top'#3#207#0#5'Width'#3#183#0#7'Caption'#6' Step over instead '
+  +'of single step'#8'OnChange'#7#19'cb_step_over_change'#8'TabOrder'#2#5#0#0#9
+  +'TCheckBox'#22'cb_skip_system_modules'#22'AnchorSideLeft.Control'#7#6'Label1'
+  +#21'AnchorSideTop.Control'#7#29'cb_stay_inside_initial_module'#18'AnchorSide'
+  +'Top.Side'#7#9'asrBottom'#4'Left'#2#16#6'Height'#2#19#3'Top'#3#8#1#5'Width'#3
+  +#131#0#7'Caption'#6#19'Skip system modules'#8'TabOrder'#2#8#0#0#6'TPanel'#6
+  +'Panel1'#22'AnchorSideLeft.Control'#7#5'Owner'#19'AnchorSideLeft.Side'#7#9'a'
+  +'srCenter'#21'AnchorSideTop.Control'#7#9'GroupBox1'#18'AnchorSideTop.Side'#7
+  +#9'asrBottom'#4'Left'#2'C'#6'Height'#2#30#3'Top'#3'j'#1#5'Width'#3#154#0#8'A'
+  +'utoSize'#9#17'BorderSpacing.Top'#2#2#20'BorderSpacing.Bottom'#2#2#10'BevelO'
+  +'uter'#7#6'bvNone'#12'ClientHeight'#2#30#11'ClientWidth'#3#154#0#8'TabOrder'
+  +#2#12#0#7'TButton'#9'btnCancel'#22'AnchorSideLeft.Control'#7#5'btnOK'#19'Anc'
+  +'horSideLeft.Side'#7#9'asrBottom'#21'AnchorSideTop.Control'#7#5'btnOK'#4'Lef'
+  +'t'#2'O'#6'Height'#2#25#3'Top'#2#5#5'Width'#2'K'#8'AutoSize'#9#18'BorderSpac'
+  +'ing.Left'#2#4#6'Cancel'#9#7'Caption'#6#6'Cancel'#20'Constraints.MinWidth'#2
+  +'K'#11'ModalResult'#2#2#8'TabOrder'#2#1#0#0#7'TButton'#5'btnOK'#22'AnchorSid'
+  +'eLeft.Control'#7#6'Panel1'#21'AnchorSideTop.Control'#7#6'Panel1'#4'Left'#2#0
+  +#6'Height'#2#25#3'Top'#2#5#5'Width'#2'K'#8'AutoSize'#9#17'BorderSpacing.Top'
+  ,#2#5#7'Caption'#6#2'OK'#20'Constraints.MinWidth'#2'K'#7'Default'#9#11'ModalR'
+  +'esult'#2#1#8'TabOrder'#2#0#0#0#0#6'TLabel'#6'Label3'#22'AnchorSideLeft.Cont'
+  +'rol'#7#6'Label1'#21'AnchorSideTop.Control'#7#13'edt_max_trace'#18'AnchorSid'
+  +'eTop.Side'#7#9'asrBottom'#4'Left'#2#16#6'Height'#2#15#3'Top'#2'['#5'Width'#3
+  +#202#0#7'Caption'#6'&Start condition (Optional, LUA format)'#11'ParentColor'
+  +#8#0#0#5'TEdit'#19'edt_start_condition'#22'AnchorSideLeft.Control'#7#6'Label'
+  +'1'#21'AnchorSideTop.Control'#7#6'Label3'#18'AnchorSideTop.Side'#7#9'asrBott'
+  +'om'#23'AnchorSideRight.Control'#7#5'Owner'#20'AnchorSideRight.Side'#7#9'asr'
+  +'Bottom'#4'Left'#2#16#6'Height'#2#23#3'Top'#2'k'#5'Width'#3#0#1#7'Anchors'#11
+  +#5'akTop'#6'akLeft'#7'akRight'#0#17'BorderSpacing.Top'#2#1#19'BorderSpacing.'
+  +'Right'#2#16#8'TabOrder'#2#1#0#0#9'TGroupBox'#9'GroupBox1'#21'AnchorSideTop.'
+  +'Control'#7#18'rb_break_on_access'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'L'
+  +'eft'#2#18#6'Height'#2':'#3'Top'#3'.'#1#5'Width'#3#6#1#8'AutoSize'#9#7'Capti'
+  +'on'#6#17'Breakpoint method'#18'ChildSizing.Layout'#7#29'cclLeftToRightThenT'
+  +'opToBottom'#27'ChildSizing.ControlsPerLine'#2#2#12'ClientHeight'#2'&'#11'Cl'
+  +'ientWidth'#3#2#1#8'TabOrder'#2#11#0#12'TRadioButton'#14'rb_bp_hardware'#4'L'
+  +'eft'#2#0#6'Height'#2#19#3'Top'#2#0#5'Width'#3#132#0#7'Caption'#6#19'Hardwar'
+  +'e Breakpoint'#7'Checked'#9#8'TabOrder'#2#0#7'TabStop'#9#0#0#12'TRadioButton'
+  +#14'rb_bp_software'#4'Left'#3#132#0#6'Height'#2#19#3'Top'#2#0#5'Width'#2'~'#7
+  +'Caption'#6#19'Software breakpoint'#8'TabOrder'#2#1#0#0#12'TRadioButton'#15
+  +'rb_bp_exception'#4'Left'#2#0#6'Height'#2#19#3'Top'#2#19#5'Width'#3#132#0#7
+  +'Caption'#6#20'Exception Breakpoint'#8'TabOrder'#2#2#0#0#12'TRadioButton'#12
+  +'rb_bpdeengvm'#4'Left'#3#132#0#6'Height'#2#19#3'Top'#2#19#5'Width'#2'~'#7'Ca'
+  +'ption'#6#18'DEENGVM Breakpoint'#8'TabOrder'#2#3#0#0#0#9'TCheckBox'#26'cb_de'
+  +'engvm_break_and_trace'#22'AnchorSideLeft.Control'#7#6'Label1'#21'AnchorSide'
+  +'Top.Control'#7#5'Owner'#4'Left'#2#16#6'Height'#2#19#4'Hint'#6'-Let DEENGVM '
+  +'do the break and trace internally'#3'Top'#2#6#5'Width'#3#176#0#17'BorderSpa'
+  +'cing.Top'#2#6#7'Caption'#6#30'DEENGVM Native Break and Trace'#8'OnChange'#7
+  +'!cb_deengvm_break_and_trace_change'#14'ParentShowHint'#8#8'ShowHint'#9#8'Ta'
+  +'bOrder'#2#13#0#0#9'TCheckBox'#22'cb_deengvm_trigger_cow'#22'AnchorSideLeft.'
+  +'Control'#7#6'Label1'#21'AnchorSideTop.Control'#7#26'cb_deengvm_break_and_tr'
+  +'ace'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#16#6'Height'#2#19#3'To'
+  +'p'#2#25#5'Width'#3#136#0#7'Caption'#6#21'Trigger copy-on-write'#8'TabOrder'
+  +#2#14#7'Visible'#8#0#0#9'TCheckBox'#29'cb_stay_inside_initial_module'#22'Anc'
+  +'horSideLeft.Control'#7#12'cb_step_over'#21'AnchorSideTop.Control'#7#16'cb_s'
+  +'tep_over_rep'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#16#6'Height'#2
+  +#19#3'Top'#3#245#0#5'Width'#3#152#0#7'Caption'#6#26'Stay inside initial modu'
+  +'le'#8'TabOrder'#2#7#0#0#9'TCheckBox'#16'cb_step_over_rep'#22'AnchorSideLeft'
+  +'.Control'#7#12'cb_step_over'#21'AnchorSideTop.Control'#7#12'cb_step_over'#18
+  +'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#16#6'Height'#2#19#3'Top'#3#226
+  +#0#5'Width'#3#154#0#7'Caption'#6#26'Step over rep instructions'#7'Checked'#9
+  +#5'State'#7#9'cbChecked'#8'TabOrder'#2#6#0#0#0
+]);

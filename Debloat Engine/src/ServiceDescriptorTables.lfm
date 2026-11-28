@@ -1,0 +1,91 @@
+object frm_service_descriptor_tables: tfrm_service_descriptor_tables
+  Left = 627
+  Height = 343
+  Top = 290
+  Width = 469
+  Caption = 'Service Descriptor Table'
+  ClientHeight = 323
+  ClientWidth = 469
+  Font.Height = -14
+  Font.Name = 'MS Sans Serif'
+  Menu = MainMenu1
+  OnClose = FormClose
+  OnCreate = FormCreate
+  Position = poScreenCenter
+  LCLVersion = '0.9.31'
+  object TreeView1: TTreeView
+    Left = 0
+    Height = 323
+    Top = 0
+    Width = 469
+    Align = alClient
+    DefaultItemHeight = 18
+    HideSelection = False
+    Indent = 19
+    PopupMenu = PopupMenu1
+    RightClickSelect = True
+    TabOrder = 0
+    OnDblClick = tree_view1_dbl_click
+    Options = [tvoAutoItemHeight, tvoKeepCollapsedNodes, tvoRightClickSelect, tvoShowButtons, tvoShowLines, tvoShowRoot, tvoToolTips]
+  end
+  object MainMenu1: TMainMenu
+    left = 8
+    top = 80
+    object File1: TMenuItem
+      Caption = 'File'
+      object Scancallnumbersandnames1: TMenuItem
+        Caption = 'Autoscan names for callnumbers'
+        OnClick = scancallnumbersandnames1_click
+      end
+      object N1: TMenuItem
+        Caption = '-'
+      end
+      object Open1: TMenuItem
+        Caption = 'Load callnumber names'
+        ShortCut = 16463
+        OnClick = open1_click
+      end
+      object Save1: TMenuItem
+        Caption = 'Save callnumber names'
+        ShortCut = 16467
+        OnClick = save1_click
+      end
+    end
+    object cancel_scan1: TMenuItem
+      Caption = 'Cancel Scan'
+      Visible = False
+      OnClick = cancel_scan1_click
+    end
+  end
+  object OpenDialog1: TOpenDialog
+    DefaultExt = '.SDT'
+    Filter = 'SDT (*.sdt)|*.sdt'
+    left = 8
+  end
+  object SaveDialog1: TSaveDialog
+    DefaultExt = '.SDT'
+    Filter = 'SDT (*.sdt)|*.sdt'
+    left = 8
+    top = 40
+  end
+  object find_dialog1: TFindDialog
+    Options = [frDown, frFindNext, frDisableMatchCase, frDisableUpDown, frDisableWholeWord]
+    OnFind = find_dialog1_find
+    left = 8
+    top = 120
+  end
+  object PopupMenu1: TPopupMenu
+    left = 48
+    top = 80
+    object Find1: TMenuItem
+      Caption = 'Find'
+      ShortCut = 16454
+      OnClick = find1_click
+    end
+    object goto_st_daddress1: TMenuItem
+      Caption = 'Go to sdt entry'
+      ShortCut = 16455
+      OnClick = goto_st_daddress1_click
+    end
+  end
+end

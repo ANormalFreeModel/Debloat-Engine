@@ -1,0 +1,21 @@
+LazarusResources.Add('tfrm_sort_pointerlist','FORMDATA',[
+  'TPF0'#21'tfrm_sort_pointerlist'#20'frm_sort_pointerlist'#4'Left'#3#165#2#6'H'
+  +'eight'#2'U'#3'Top'#3#225#0#5'Width'#3'@'#1#8'AutoSize'#9#11'BorderStyle'#7#8
+  +'bsSingle'#7'Caption'#6#7'Sorting'#12'ClientHeight'#2'U'#11'ClientWidth'#3'@'
+  +#1#20'Constraints.MinWidth'#3'@'#1#7'OnClose'#7#9'FormClose'#9'OnDestroy'#7
+  +#11'FormDestroy'#8'Position'#7#14'poScreenCenter'#10'LCLVersion'#6#7'2.0.0.4'
+  +#0#6'TLabel'#6'Label1'#4'Left'#2#0#6'Height'#2#15#3'Top'#2#0#5'Width'#3'@'#1
+  +#5'Align'#7#5'alTop'#9'Alignment'#7#8'taCenter'#7'Caption'#6'(Sorting the po'
+  +'interlist. Please wait....'#11'ParentColor'#8#0#0#7'TButton'#7'Button1'#22
+  +'AnchorSideLeft.Control'#7#5'Owner'#19'AnchorSideLeft.Side'#7#9'asrCenter'#21
+  +'AnchorSideTop.Control'#7#12'ProgressBar1'#18'AnchorSideTop.Side'#7#9'asrBot'
+  +'tom'#4'Left'#3#129#0#6'Height'#2#25#3'Top'#2'5'#5'Width'#2'>'#8'AutoSize'#9
+  +#17'BorderSpacing.Top'#2#3#20'BorderSpacing.Bottom'#2#5#7'Caption'#6#6'Cance'
+  +'l'#7'Default'#9#11'ModalResult'#2#2#7'OnClick'#7#12'Button1Click'#8'TabOrde'
+  +'r'#2#0#0#0#6'TLabel'#13'lbl_time_left'#4'Left'#2#0#6'Height'#2#15#3'Top'#2
+  +#15#5'Width'#3'@'#1#5'Align'#7#5'alTop'#9'Alignment'#7#8'taCenter'#7'Caption'
+  +#6#20'Estimated time left:'#11'ParentColor'#8#0#0#12'TProgressBar'#12'Progre'
+  +'ssBar1'#4'Left'#2#0#6'Height'#2#20#3'Top'#2#30#5'Width'#3'@'#1#5'Align'#7#5
+  +'alTop'#8'TabOrder'#2#1#0#0#6'TTimer'#6'Timer1'#7'OnTimer'#7#11'Timer1Timer'
+  +#4'left'#2#8#3'top'#2' '#0#0#0
+]);

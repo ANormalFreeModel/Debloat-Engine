@@ -1,0 +1,169 @@
+LazarusResources.Add('tfrm_rescan_pointer','FORMDATA',[
+  'TPF0'#19'tfrm_rescan_pointer'#16'frmRescanPointer'#4'Left'#3#160#5#6'Height'
+  +#3'V'#1#3'Top'#3','#2#5'Width'#3'y'#1#8'AutoSize'#9#11'BorderStyle'#7#8'bsDi'
+  +'alog'#7'Caption'#6#18'Rescan pointerlist'#12'ClientHeight'#3'V'#1#11'Client'
+  +'Width'#3'y'#1#8'OnCreate'#7#10'FormCreate'#9'OnDestroy'#7#11'FormDestroy'#6
+  +'OnShow'#7#8'FormShow'#8'Position'#7#14'poScreenCenter'#10'LCLVersion'#6#7'2'
+  +'.0.0.4'#0#6'TPanel'#11'pnl_buttons'#22'AnchorSideLeft.Control'#7#5'Owner'#19
+  +'AnchorSideLeft.Side'#7#9'asrCenter'#21'AnchorSideTop.Control'#7#6'Panel1'#18
+  +'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2'n'#6'Height'#2#25#3'Top'#3'2'#1
+  +#5'Width'#3#157#0#8'AutoSize'#9#17'BorderSpacing.Top'#2#4#20'BorderSpacing.B'
+  +'ottom'#2#4#10'BevelOuter'#7#6'bvNone'#12'ClientHeight'#2#25#11'ClientWidth'
+  +#3#157#0#8'TabOrder'#2#0#0#7'TButton'#7'Button2'#22'AnchorSideLeft.Control'#7
+  +#7'Button1'#19'AnchorSideLeft.Side'#7#9'asrBottom'#21'AnchorSideTop.Control'
+  +#7#7'Button1'#4'Left'#2'R'#6'Height'#2#25#3'Top'#2#0#5'Width'#2'K'#8'AutoSiz'
+  +'e'#9#18'BorderSpacing.Left'#2#7#6'Cancel'#9#7'Caption'#6#6'Cancel'#20'Const'
+  +'raints.MinWidth'#2'K'#11'ModalResult'#2#2#7'OnClick'#7#13'button2_click'#8
+  +'TabOrder'#2#1#0#0#7'TButton'#7'Button1'#22'AnchorSideLeft.Control'#7#11'pnl'
+  +'_buttons'#21'AnchorSideTop.Control'#7#11'pnl_buttons'#4'Left'#2#0#6'Height'
+  +#2#25#3'Top'#2#0#5'Width'#2'K'#8'AutoSize'#9#7'Caption'#6#2'OK'#20'Constrain'
+  +'ts.MinWidth'#2'K'#7'Default'#9#7'OnClick'#7#12'Button1Click'#8'TabOrder'#2#0
+  +#0#0#0#6'TPanel'#6'Panel1'#22'AnchorSideLeft.Control'#7#5'Owner'#21'AnchorSi'
+  +'deTop.Control'#7#5'Owner'#4'Left'#2#0#6'Height'#3'.'#1#3'Top'#2#0#5'Width'#3
+  +'X'#1#8'AutoSize'#9#10'BevelOuter'#7#6'bvNone'#12'ClientHeight'#3'.'#1#11'Cl'
+  +'ientWidth'#3'X'#1#8'TabOrder'#2#1#0#5'TEdit'#11'edt_address'#22'AnchorSideL'
+  +'eft.Control'#7#6'Panel2'#21'AnchorSideTop.Control'#7#6'Panel2'#18'AnchorSid'
+  +'eTop.Side'#7#9'asrBottom'#4'Left'#2#8#6'Height'#2#23#3'Top'#2#20#5'Width'#3
+  +#176#0#19'BorderSpacing.Right'#2#8#8'CharCase'#7#11'ecUppercase'#8'TabOrder'
+  +#2#0#0#0#9'TComboBox'#13'cb_value_type'#22'AnchorSideLeft.Control'#7#11'edt_'
+  +'address'#19'AnchorSideLeft.Side'#7#9'asrBottom'#21'AnchorSideTop.Control'#7
+  +#11'edt_address'#18'AnchorSideTop.Side'#7#9'asrCenter'#4'Left'#3#192#0#6'Hei'
+  +'ght'#2#23#3'Top'#2#20#5'Width'#3#132#0#19'BorderSpacing.Right'#2#8#10'ItemH'
+  +'eight'#2#15#9'ItemIndex'#2#0#13'Items.Strings'#1#6#6'4 Byte'#6#5'Float'#6#6
+  +'Double'#0#5'Style'#7#14'csDropDownList'#8'TabOrder'#2#1#4'Text'#6#6'4 Byte'
+  +#0#0#6'TPanel'#6'Panel2'#22'AnchorSideLeft.Control'#7#6'Panel1'#21'AnchorSid'
+  +'eTop.Control'#7#6'Panel1'#4'Left'#2#8#6'Height'#2#19#3'Top'#2#1#5'Width'#3
+  +#197#0#8'AutoSize'#9#18'BorderSpacing.Left'#2#8#17'BorderSpacing.Top'#2#1#19
+  +'BorderSpacing.Right'#2#4#10'BevelOuter'#7#6'bvNone'#12'ClientHeight'#2#19#11
+  +'ClientWidth'#3#197#0#8'TabOrder'#2#2#0#12'TRadioButton'#15'rb_find_address'
+  +#22'AnchorSideLeft.Control'#7#6'Panel2'#21'AnchorSideTop.Control'#7#6'Panel2'
+  +#4'Left'#2#0#6'Height'#2#19#3'Top'#2#0#5'Width'#2'g'#7'Caption'#6#16'Address'
+  +' to find:'#7'Checked'#9#7'OnClick'#7#21'rb_find_address_click'#8'TabOrder'#2
+  +#0#7'TabStop'#9#0#0#12'TRadioButton'#13'rb_find_value'#22'AnchorSideLeft.Con'
+  +'trol'#7#15'rb_find_address'#19'AnchorSideLeft.Side'#7#9'asrBottom'#21'Ancho'
+  +'rSideTop.Control'#7#6'Panel2'#4'Left'#2'k'#6'Height'#2#19#3'Top'#2#0#5'Widt'
+  +'h'#2'Z'#18'BorderSpacing.Left'#2#4#7'Caption'#6#14'Value to find:'#7'OnClic'
+  +'k'#7#21'rb_find_address_click'#8'TabOrder'#2#1#0#0#0#9'TCheckBox'#8'cb_dela'
+  +'y'#22'AnchorSideLeft.Control'#7#11'edt_address'#21'AnchorSideTop.Control'#7
+  +#9'edt_delay'#18'AnchorSideTop.Side'#7#9'asrCenter'#4'Left'#2#8#6'Height'#2
+  +#19#3'Top'#2'f'#5'Width'#2'h'#7'Caption'#6#16'Delay rescan for'#8'TabOrder'#2
+  +#3#0#0#5'TEdit'#9'edt_delay'#22'AnchorSideLeft.Control'#7#8'cb_delay'#19'Anc'
+  +'horSideLeft.Side'#7#9'asrBottom'#21'AnchorSideTop.Control'#7#24'cb_filter_o'
+  +'ut_accessible'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2's'#6'Height'
+  +#2#23#3'Top'#2'd'#5'Width'#2' '#18'BorderSpacing.Left'#2#3#8'TabOrder'#2#4#4
+  +'Text'#6#1'0'#0#0#6'TLabel'#6'Label1'#22'AnchorSideLeft.Control'#7#9'edt_del'
+  +'ay'#19'AnchorSideLeft.Side'#7#9'asrBottom'#21'AnchorSideTop.Control'#7#9'ed'
+  +'t_delay'#18'AnchorSideTop.Side'#7#9'asrCenter'#4'Left'#3#150#0#6'Height'#2
+  +#15#3'Top'#2'h'#5'Width'#2'+'#18'BorderSpacing.Left'#2#3#7'Caption'#6#7'seco'
+  +'nds'#11'ParentColor'#8#0#0#9'TCheckBox cb_base_pointer_must_be_in_range'#22
+  +'AnchorSideLeft.Control'#7#11'edt_address'#21'AnchorSideTop.Control'#7#19'ed'
+  +'t_rescan_function'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#8#6'Heig'
+  +'ht'#2#19#3'Top'#3#165#0#5'Width'#3#177#0#7'Caption'#6#29'Base pointer must '
+  +'be in range'#8'OnChange'#7'''cb_base_pointer_must_be_in_range_change'#8'Tab'
+  +'Order'#2#5#0#0#5'TEdit'#14'edt_base_start'#22'AnchorSideLeft.Control'#7' cb'
+  +'_base_pointer_must_be_in_range'#21'AnchorSideTop.Control'#7' cb_base_pointe'
+  +'r_must_be_in_range'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#24#6'He'
+  ,'ight'#2#23#3'Top'#3#184#0#5'Width'#2'p'#18'BorderSpacing.Left'#2#16#8'CharC'
+  +'ase'#7#11'ecUppercase'#7'Enabled'#8#8'TabOrder'#2#6#4'Text'#6#16'0000000000'
+  +'000000'#0#0#9'TCheckBox#cb_must_start_with_specific_offsets'#22'AnchorSideL'
+  +'eft.Control'#7#11'edt_address'#21'AnchorSideTop.Control'#7#16'pnl_range_off'
+  +'set'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#8#6'Height'#2#19#3'Top'
+  +#3#8#1#5'Width'#3#137#0#7'Caption'#6#23'Must start with offsets'#8'OnChange'
+  +#7'*cb_must_start_with_specific_offsets_change'#8'TabOrder'#2#7#0#0#5'TEdit'
+  +#12'edt_base_end'#22'AnchorSideLeft.Control'#7#7'lbl_and'#19'AnchorSideLeft.'
+  +'Side'#7#9'asrBottom'#21'AnchorSideTop.Control'#7#7'lbl_and'#18'AnchorSideTo'
+  +'p.Side'#7#9'asrCenter'#4'Left'#3#162#0#6'Height'#2#23#3'Top'#3#184#0#5'Widt'
+  +'h'#2'p'#18'BorderSpacing.Left'#2#3#8'CharCase'#7#11'ecUppercase'#7'Enabled'
+  +#8#8'TabOrder'#2#8#4'Text'#6#16'FFFFFFFFFFFFFFFF'#0#0#6'TLabel'#7'lbl_and'#22
+  +'AnchorSideLeft.Control'#7#14'edt_base_start'#19'AnchorSideLeft.Side'#7#9'as'
+  +'rBottom'#21'AnchorSideTop.Control'#7#14'edt_base_start'#18'AnchorSideTop.Si'
+  +'de'#7#9'asrCenter'#4'Left'#3#139#0#6'Height'#2#15#3'Top'#3#188#0#5'Width'#2
+  +#20#18'BorderSpacing.Left'#2#3#7'Caption'#6#3'and'#7'Enabled'#8#11'ParentCol'
+  +'or'#8#0#0#9'TCheckBox!cb_must_end_with_specific_offsets'#22'AnchorSideLeft.'
+  +'Control'#7#11'edt_address'#21'AnchorSideTop.Control'#7'#cb_must_start_with_'
+  +'specific_offsets'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#8#6'Heigh'
+  +'t'#2#19#3'Top'#3#27#1#5'Width'#3#134#0#7'Caption'#6#21'Must end with offset'
+  +'s'#8'OnChange'#7'(cb_must_end_with_specific_offsets_change'#8'TabOrder'#2#9
+  +#0#0#9'TCheckBox'#9'cb_repeat'#22'AnchorSideLeft.Control'#7#11'edt_address'
+  +#21'AnchorSideTop.Control'#7#9'edt_delay'#18'AnchorSideTop.Side'#7#9'asrBott'
+  +'om'#4'Left'#2#8#6'Height'#2#19#3'Top'#2'{'#5'Width'#3#166#0#7'Caption'#6#27
+  +'Repeat rescan until stopped'#8'TabOrder'#2#10#0#0#9'TCheckBox'#17'cb_no_val'
+  +'ue_check'#22'AnchorSideLeft.Control'#7#11'edt_address'#21'AnchorSideTop.Con'
+  +'trol'#7#23'cb_use_saved_pointermap'#18'AnchorSideTop.Side'#7#9'asrBottom'#4
+  +'Left'#2#8#6'Height'#2#19#3'Top'#2'>'#5'Width'#3#177#0#7'Caption'#6' Only fi'
+  +'lter out invalid pointers'#8'OnChange'#7#24'cb_no_value_check_change'#8'Tab'
+  +'Order'#2#11#0#0#9'TCheckBox'#24'cb_filter_out_accessible'#22'AnchorSideLeft'
+  +'.Control'#7#11'edt_address'#21'AnchorSideTop.Control'#7#17'cb_no_value_chec'
+  +'k'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#8#6'Height'#2#19#3'Top'#2
+  +'Q'#5'Width'#3#195#0#7'Caption'#6'#Only filter out accessible pointers'#8'On'
+  +'Change'#7#31'cb_filter_out_accessible_change'#8'TabOrder'#2#17#0#0#9'TCheck'
+  +'Box'#13'cb_lua_filter'#22'AnchorSideLeft.Control'#7#11'edt_address'#21'Anch'
+  +'orSideTop.Control'#7#19'edt_rescan_function'#18'AnchorSideTop.Side'#7#9'asr'
+  +'Center'#4'Left'#2#8#6'Height'#2#19#4'Hint'#6#246'When checked this will cal'
+  +'l the given function for every pointer being evaluated. Return true if it'''
+  +'s valid, false if not'#13#10'base is the base address (integer)'#13#10'offs'
+  +'et is a table with offsets'#13#10'target is the address the pointer points '
+  +'to. Can be nil'#3'Top'#3#144#0#5'Width'#2'u'#7'Caption'#6#20'Lua filter. fu'
+  +'nction'#8'OnChange'#7#20'cb_lua_filter_change'#14'ParentShowHint'#8#8'ShowH'
+  +'int'#9#8'TabOrder'#2#12#0#0#5'TEdit'#19'edt_rescan_function'#22'AnchorSideL'
+  +'eft.Control'#7#13'cb_lua_filter'#19'AnchorSideLeft.Side'#7#9'asrBottom'#21
+  +'AnchorSideTop.Control'#7#9'cb_repeat'#18'AnchorSideTop.Side'#7#9'asrBottom'
+  +#4'Left'#2#127#6'Height'#2#23#3'Top'#3#142#0#5'Width'#2'H'#18'BorderSpacing.'
+  +'Left'#2#2#7'Enabled'#8#8'TabOrder'#2#13#4'Text'#6#12'RescanFilter'#0#0#6'TL'
+  +'abel'#14'lbl_lua_params'#22'AnchorSideLeft.Control'#7#19'edt_rescan_functio'
+  +'n'#19'AnchorSideLeft.Side'#7#9'asrBottom'#21'AnchorSideTop.Control'#7#19'ed'
+  +'t_rescan_function'#18'AnchorSideTop.Side'#7#9'asrCenter'#4'Left'#3#202#0#6
+  +'Height'#2#15#3'Top'#3#146#0#5'Width'#3#137#0#18'BorderSpacing.Left'#2#3#19
+  +'BorderSpacing.Right'#2#5#7'Caption'#6#28'(base, offsets, target):bool'#11'P'
+  +'arentColor'#8#0#0#9'TCheckBox'#23'cb_use_saved_pointermap'#22'AnchorSideLef'
+  +'t.Control'#7#11'edt_address'#21'AnchorSideTop.Control'#7#11'edt_address'#18
+  +'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#8#6'Height'#2#19#4'Hint'#12'V'
+  +#1#0#0'Normally this should not be used. Saved pointermaps are best suited f'
+  +'or the initial scan.'#13#10'One case where it could be useful is where you '
+  +'have a pointerfile that is too big to send to someone else, but the scandat'
+  +'a file is not. In that case, ask the other person for the scandata and do t'
+  +'he scan on your system against the current pointerfile'#3'Top'#2'+'#5'Width'
+  +#3#137#0#7'Caption'#6#20'Use saved pointermap'#8'OnChange'#7#30'cb_use_saved'
+  +'_pointermap_change'#14'ParentShowHint'#8#8'ShowHint'#9#8'TabOrder'#2#14#0#0
+  +#9'TCheckBox'#29'cb_change_base_pointer_offset'#22'AnchorSideLeft.Control'#7
+  +#11'edt_address'#21'AnchorSideTop.Control'#7#14'edt_base_start'#18'AnchorSid'
+  ,'eTop.Side'#7#9'asrBottom'#4'Left'#2#8#6'Height'#2#19#3'Top'#3#207#0#5'Width'
+  +#3#8#1#7'Caption'#6'.Change base pointer address by specific offset'#8'OnCha'
+  +'nge'#7'$cb_change_base_pointer_offset_change'#8'TabOrder'#2#15#7'Visible'#8
+  +#0#0#6'TPanel'#16'pnl_range_offset'#22'AnchorSideLeft.Control'#7#29'cb_chang'
+  +'e_base_pointer_offset'#21'AnchorSideTop.Control'#7#29'cb_change_base_pointe'
+  +'r_offset'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#8#6'Height'#2'&'#3
+  +'Top'#3#226#0#5'Width'#3#28#1#8'AutoSize'#9#10'BevelOuter'#7#6'bvNone'#12'Cl'
+  +'ientHeight'#2'&'#11'ClientWidth'#3#28#1#7'Enabled'#8#8'TabOrder'#2#16#7'Vis'
+  +'ible'#8#0#6'TPanel'#6'Panel3'#22'AnchorSideLeft.Control'#7#16'pnl_range_off'
+  +'set'#21'AnchorSideTop.Control'#7#16'pnl_range_offset'#4'Left'#2#16#6'Height'
+  +#2#30#3'Top'#2#0#5'Width'#2'p'#8'AutoSize'#9#18'BorderSpacing.Left'#2#16#10
+  +'BevelOuter'#7#6'bvNone'#12'ClientHeight'#2#30#11'ClientWidth'#2'p'#8'TabOrd'
+  +'er'#2#0#0#6'TLabel'#6'Label3'#22'AnchorSideLeft.Control'#7#6'Panel3'#21'Anc'
+  +'horSideTop.Control'#7#6'Panel3'#23'AnchorSideRight.Control'#7#6'Panel3'#20
+  +'AnchorSideRight.Side'#7#9'asrBottom'#4'Left'#2#0#6'Height'#2#15#3'Top'#2#0#5
+  +'Width'#2'p'#7'Anchors'#11#5'akTop'#6'akLeft'#7'akRight'#0#7'Caption'#6#21'O'
+  +'riginal base address'#11'ParentColor'#8#0#0#6'TLabel'#17'lbl_original_base'
+  +#22'AnchorSideLeft.Control'#7#6'Panel3'#21'AnchorSideTop.Control'#7#6'Label3'
+  +#18'AnchorSideTop.Side'#7#9'asrBottom'#23'AnchorSideRight.Control'#7#6'Panel'
+  +'3'#20'AnchorSideRight.Side'#7#9'asrBottom'#4'Left'#2#0#6'Height'#2#15#3'Top'
+  +#2#15#5'Width'#2'p'#9'Alignment'#7#8'taCenter'#7'Anchors'#11#5'akTop'#6'akLe'
+  +'ft'#7'akRight'#0#7'Caption'#6#9'<address>'#11'ParentColor'#8#0#0#0#6'TLabel'
+  +#6'Label2'#22'AnchorSideLeft.Control'#7#6'Panel3'#19'AnchorSideLeft.Side'#7#9
+  +'asrBottom'#21'AnchorSideTop.Control'#7#6'Panel3'#20'AnchorSideRight.Side'#7
+  +#9'asrBottom'#4'Left'#3#136#0#6'Height'#2#15#3'Top'#2#0#5'Width'#2'^'#9'Alig'
+  +'nment'#7#8'taCenter'#18'BorderSpacing.Left'#2#8#7'Caption'#6#16'New base ad'
+  +'dress'#11'ParentColor'#8#0#0#5'TEdit'#12'edt_new_base'#22'AnchorSideLeft.Co'
+  +'ntrol'#7#6'Label2'#21'AnchorSideTop.Control'#7#6'Label2'#18'AnchorSideTop.S'
+  +'ide'#7#9'asrBottom'#23'AnchorSideRight.Control'#7#6'Label2'#20'AnchorSideRi'
+  +'ght.Side'#7#9'asrBottom'#4'Left'#3#136#0#6'Height'#2#23#3'Top'#2#15#5'Width'
+  +#2'p'#8'OnChange'#7#19'edt_new_base_change'#8'TabOrder'#2#1#4'Text'#6#8'1234'
+  +'5678'#0#0#6'TLabel'#10'lbl_offset'#22'AnchorSideLeft.Control'#7#12'edt_new_'
+  +'base'#19'AnchorSideLeft.Side'#7#9'asrBottom'#21'AnchorSideTop.Control'#7#12
+  +'edt_new_base'#18'AnchorSideTop.Side'#7#9'asrCenter'#23'AnchorSideRight.Cont'
+  +'rol'#7#16'pnl_range_offset'#20'AnchorSideRight.Side'#7#9'asrBottom'#4'Left'
+  +#3#248#0#6'Height'#2#15#3'Top'#2#19#5'Width'#2'$'#7'Caption'#6#5'=XXXX'#11'P'
+  +'arentColor'#8#0#0#0#0#11'TOpenDialog'#18'od_load_pointermap'#10'DefaultExt'
+  +#6#9'.scandata'#6'Filter'#6':All files (*.*)|*.*|scandata files (*.scandata)'
+  +'|*.scandata'#11'FilterIndex'#2#2#4'left'#3#4#1#3'top'#2','#0#0#0
+]);

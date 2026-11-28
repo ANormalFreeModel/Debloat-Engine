@@ -1,0 +1,93 @@
+LazarusResources.Add('tfrm_d3d_hook_snapshot_config','FORMDATA',[
+  'TPF0'#29'tfrm_d3d_hook_snapshot_config'#28'frm_d3d_hook_snapshot_config'#4'L'
+  +'eft'#3#215#1#6'Height'#3'C'#1#3'Top'#3#175#0#5'Width'#3#168#1#8'AutoSize'#9
+  +#11'BorderIcons'#11#12'biSystemMenu'#0#11'BorderStyle'#7#8'bsSingle'#7'Capti'
+  +'on'#6#27'D3DHook: Configure snapshot'#12'ClientHeight'#3'C'#1#11'ClientWidt'
+  +'h'#3#168#1#8'OnCreate'#7#10'FormCreate'#8'Position'#7#14'poScreenCenter'#10
+  +'LCLVersion'#6#7'2.0.6.0'#0#14'TDirectoryEdit'#12'dir_snapshot'#22'AnchorSid'
+  +'eLeft.Control'#7#6'Label1'#21'AnchorSideTop.Control'#7#6'Label1'#18'AnchorS'
+  +'ideTop.Side'#7#9'asrBottom'#20'AnchorSideRight.Side'#7#9'asrBottom'#4'Left'
+  +#2#8#6'Height'#2#23#3'Top'#3#175#0#5'Width'#3#152#1#10'ShowHidden'#8#11'Butt'
+  +'onWidth'#2#23#9'NumGlyphs'#2#1#7'Anchors'#11#5'akTop'#6'akLeft'#7'akRight'#0
+  +#9'MaxLength'#2#0#8'TabOrder'#2#2#0#0#6'TLabel'#6'Label1'#22'AnchorSideLeft.'
+  +'Control'#7#18'cb_also_output_png'#21'AnchorSideTop.Control'#7#18'cb_also_ou'
+  +'tput_png'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#8#6'Height'#2#15#3
+  +'Top'#3#160#0#5'Width'#2'S'#17'BorderSpacing.Top'#2#2#7'Caption'#6#15'Snapsh'
+  +'ot folder'#11'ParentColor'#8#0#0#9'TCheckBox'#14'cb_progressive'#21'AnchorS'
+  +'ideTop.Control'#7#6'Panel2'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2
+  +#8#6'Height'#2#19#3'Top'#2''''#5'Width'#3#22#1#7'Caption'#6'/Progressive sna'
+  +'pshots (Do not clear background)'#8'OnChange'#7#21'cb_progressive_change'#8
+  +'TabOrder'#2#0#0#0#9'TCheckBox'#14'cb_clear_depth'#22'AnchorSideLeft.Control'
+  +#7#14'cb_progressive'#21'AnchorSideTop.Control'#7#14'cb_progressive'#18'Anch'
+  +'orSideTop.Side'#7#9'asrBottom'#4'Left'#2#8#6'Height'#2#19#3'Top'#2':'#5'Wid'
+  +'th'#2't'#7'Caption'#6#18'Clear depth buffer'#8'OnChange'#7#21'cb_clear_dept'
+  +'h_change'#8'TabOrder'#2#1#0#0#9'TCheckBox'#18'cb_also_output_png'#22'Anchor'
+  +'SideLeft.Control'#7#17'gb_picture_format'#21'AnchorSideTop.Control'#7#17'gb'
+  +'_picture_format'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#8#6'Height'
+  +#2#19#4'Hint'#6']Use this if you have a more efficient way of rendering .PNG'
+  +'''s to select the snapshot you wish'#3'Top'#3#139#0#5'Width'#3#219#0#17'Bor'
+  +'derSpacing.Top'#2#2#7'Caption'#6'''Also save picture next to snapshot file'
+  +#14'ParentShowHint'#8#8'ShowHint'#9#8'TabOrder'#2#3#0#0#6'TPanel'#6'Panel1'
+  +#22'AnchorSideLeft.Control'#7#5'Owner'#19'AnchorSideLeft.Side'#7#9'asrCenter'
+  +#21'AnchorSideTop.Control'#7#12'dir_snapshot'#18'AnchorSideTop.Side'#7#9'asr'
+  +'Bottom'#4'Left'#3#134#0#6'Height'#2#25#3'Top'#3#206#0#5'Width'#3#156#0#8'Au'
+  +'toSize'#9#20'BorderSpacing.Around'#2#8#10'BevelOuter'#7#6'bvNone'#12'Client'
+  +'Height'#2#25#11'ClientWidth'#3#156#0#8'TabOrder'#2#4#0#7'TButton'#4'mbOk'#22
+  +'AnchorSideLeft.Control'#7#6'Panel1'#21'AnchorSideTop.Control'#7#6'Panel1'#4
+  +'Left'#2#0#6'Height'#2#25#3'Top'#2#0#5'Width'#2'K'#8'AutoSize'#9#7'Caption'#6
+  +#2'OK'#20'Constraints.MinWidth'#2'K'#7'Default'#9#11'ModalResult'#2#1#7'OnCl'
+  +'ick'#7#11'mb_ok_click'#8'TabOrder'#2#0#0#0#7'TButton'#8'mbCancel'#22'Anchor'
+  +'SideLeft.Control'#7#4'mbOk'#19'AnchorSideLeft.Side'#7#9'asrBottom'#21'Ancho'
+  +'rSideTop.Control'#7#6'Panel1'#4'Left'#2'Q'#6'Height'#2#25#3'Top'#2#0#5'Widt'
+  +'h'#2'K'#8'AutoSize'#9#18'BorderSpacing.Left'#2#6#6'Cancel'#9#7'Caption'#6#6
+  +'Cancel'#20'Constraints.MinWidth'#2'K'#11'ModalResult'#2#2#8'TabOrder'#2#1#0
+  +#0#0#6'TPanel'#6'Panel2'#22'AnchorSideLeft.Control'#7#6'Panel3'#19'AnchorSid'
+  +'eLeft.Side'#7#9'asrBottom'#21'AnchorSideTop.Control'#7#5'Owner'#4'Left'#3
+  +#139#0#6'Height'#2''''#3'Top'#2#0#5'Width'#3#144#0#8'AutoSize'#9#18'BorderSp'
+  +'acing.Left'#2#3#10'BevelOuter'#7#6'bvNone'#12'ClientHeight'#2''''#11'Client'
+  +'Width'#3#144#0#8'TabOrder'#2#5#0#6'TLabel'#6'Label2'#22'AnchorSideLeft.Cont'
+  +'rol'#7#6'Panel2'#21'AnchorSideTop.Control'#7#6'Panel2'#4'Left'#2#0#6'Height'
+  +#2#15#3'Top'#2#0#5'Width'#2'['#7'Caption'#6#17'Full snapshot key'#11'ParentC'
+  +'olor'#8#0#0#5'TEdit'#17'edt_full_snapshot'#22'AnchorSideLeft.Control'#7#6'P'
+  +'anel2'#21'AnchorSideTop.Control'#7#6'Label2'#18'AnchorSideTop.Side'#7#9'asr'
+  +'Bottom'#23'AnchorSideRight.Control'#7#23'btn_clear_full_snapshot'#4'Left'#2
+  +#0#6'Height'#2#23#4'Hint'#6'>When this key is pressed all renders that occur'
+  +' will be stored'#3'Top'#2#15#5'Width'#2'P'#9'Alignment'#7#8'taCenter'#9'OnK'
+  +'eyDown'#7#26'edt_full_snapshot_key_down'#14'ParentShowHint'#8#8'ReadOnly'#9
+  +#8'ShowHint'#9#8'TabOrder'#2#0#0#0#7'TButton'#23'btn_clear_full_snapshot'#22
+  +'AnchorSideLeft.Control'#7#17'edt_full_snapshot'#19'AnchorSideLeft.Side'#7#9
+  +'asrBottom'#21'AnchorSideTop.Control'#7#17'edt_full_snapshot'#18'AnchorSideT'
+  +'op.Side'#7#9'asrCenter'#20'AnchorSideRight.Side'#7#9'asrBottom'#4'Left'#2'S'
+  +#6'Height'#2#25#3'Top'#2#14#5'Width'#2'5'#8'AutoSize'#9#18'BorderSpacing.Lef'
+  +'t'#2#3#19'BorderSpacing.Right'#2#8#7'Caption'#6#5'Clear'#7'OnClick'#7#29'bt'
+  +'n_clear_full_snapshot_click'#8'TabOrder'#2#1#0#0#0#6'TPanel'#6'Panel3'#22'A'
+  +'nchorSideLeft.Control'#7#5'Owner'#21'AnchorSideTop.Control'#7#5'Owner'#4'Le'
+  +'ft'#2#0#6'Height'#2''''#3'Top'#2#0#5'Width'#3#136#0#8'AutoSize'#9#10'BevelO'
+  ,'uter'#7#6'bvNone'#12'ClientHeight'#2''''#11'ClientWidth'#3#136#0#8'TabOrder'
+  +#2#6#0#6'TLabel'#6'Label3'#22'AnchorSideLeft.Control'#7#6'Panel3'#21'AnchorS'
+  +'ideTop.Control'#7#6'Panel3'#4'Left'#2#0#6'Height'#2#15#3'Top'#2#0#5'Width'#2
+  +'t'#7'Caption'#6#20'Focused snapshot key'#11'ParentColor'#8#0#0#5'TEdit'#18
+  +'edt_small_snapshot'#22'AnchorSideLeft.Control'#7#6'Panel3'#21'AnchorSideTop'
+  +'.Control'#7#6'Label3'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#0#6'H'
+  +'eight'#2#23#4'Hint'#6'UWhen this key is pressed all renders that occur belo'
+  +'w the mouse cursor will be stored'#3'Top'#2#15#5'Width'#2'P'#9'Alignment'#7
+  +#8'taCenter'#9'OnKeyDown'#7#27'edt_small_snapshot_key_down'#14'ParentShowHin'
+  +'t'#8#8'ReadOnly'#9#8'ShowHint'#9#8'TabOrder'#2#0#0#0#7'TButton'#24'btn_clea'
+  +'r_small_snapshot'#22'AnchorSideLeft.Control'#7#18'edt_small_snapshot'#19'An'
+  +'chorSideLeft.Side'#7#9'asrBottom'#21'AnchorSideTop.Control'#7#18'edt_small_'
+  +'snapshot'#18'AnchorSideTop.Side'#7#9'asrCenter'#4'Left'#2'S'#6'Height'#2#25
+  +#3'Top'#2#14#5'Width'#2'5'#8'AutoSize'#9#18'BorderSpacing.Left'#2#3#7'Captio'
+  +'n'#6#5'Clear'#7'OnClick'#7#30'btn_clear_small_snapshot_click'#8'TabOrder'#2
+  +#1#0#0#0#9'TGroupBox'#17'gb_picture_format'#22'AnchorSideLeft.Control'#7#14
+  +'cb_clear_depth'#21'AnchorSideTop.Control'#7#14'cb_clear_depth'#18'AnchorSid'
+  +'eTop.Side'#7#9'asrBottom'#4'Left'#2#8#6'Height'#2'<'#3'Top'#2'M'#5'Width'#3
+  +#12#1#8'AutoSize'#9#7'Caption'#6#14'Picture Format'#28'ChildSizing.LeftRight'
+  +'Spacing'#2#6#27'ChildSizing.VerticalSpacing'#2#2#18'ChildSizing.Layout'#7#29
+  +'cclLeftToRightThenTopToBottom'#27'ChildSizing.ControlsPerLine'#2#1#12'Clien'
+  +'tHeight'#2'('#11'ClientWidth'#3#8#1#8'TabOrder'#2#7#0#12'TRadioButton'#13'r'
+  +'b_format_png'#4'Left'#2#6#6'Height'#2#19#3'Top'#2#0#5'Width'#3#252#0#7'Capt'
+  +'ion'#6#23'PNG (Slow, small files)'#7'Checked'#9#8'TabOrder'#2#1#7'TabStop'#9
+  +#0#0#12'TRadioButton'#13'rb_format_bmp'#4'Left'#2#6#6'Height'#2#19#3'Top'#2
+  +#21#5'Width'#3#252#0#7'Caption'#6'-BMP (Fast, but requires a gigantic harddi'
+  +'sk) '#8'TabOrder'#2#0#0#0#0#0
+]);

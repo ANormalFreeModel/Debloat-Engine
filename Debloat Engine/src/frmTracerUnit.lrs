@@ -1,0 +1,233 @@
+LazarusResources.Add('tfrm_tracer','FORMDATA',[
+  'TPF0'#11'tfrm_tracer'#10'frm_tracer'#4'Left'#3#230#3#6'Height'#3#23#2#3'Top'
+  +#2'Y'#5'Width'#3#254#1#11'BorderIcons'#11#12'biSystemMenu'#0#7'Caption'#6#6
+  +'Tracer'#12'ClientHeight'#3#3#2#11'ClientWidth'#3#254#1#4'Menu'#7#9'MainMenu'
+  +'1'#7'OnClose'#7#9'FormClose'#8'OnCreate'#7#10'FormCreate'#9'OnDestroy'#7#11
+  +'FormDestroy'#6'OnShow'#7#8'FormShow'#8'Position'#7#14'poScreenCenter'#10'LC'
+  +'LVersion'#6#7'2.2.2.0'#0#9'TSplitter'#9'Splitter1'#4'Left'#3#27#1#6'Height'
+  +#3#3#2#3'Top'#2#0#5'Width'#2#4#5'Align'#7#7'alRight'#12'ResizeAnchor'#7#7'ak'
+  +'Right'#0#0#6'TPanel'#6'Panel1'#4'Left'#3#31#1#6'Height'#3#3#2#3'Top'#2#0#5
+  +'Width'#3#223#0#5'Align'#7#7'alRight'#10'BevelOuter'#7#6'bvNone'#12'ClientHe'
+  +'ight'#3#3#2#11'ClientWidth'#3#223#0#20'Constraints.MinWidth'#2#20#9'Font.Na'
+  +'me'#6#11'Courier New'#10'ParentFont'#8#8'TabOrder'#2#0#7'OnClick'#7#12'pane'
+  +'l1_click'#8'OnResize'#7#13'panel1_resize'#0#7'TButton'#7'Button1'#22'Anchor'
+  +'SideLeft.Control'#7#6'Panel1'#19'AnchorSideLeft.Side'#7#9'asrCenter'#24'Anc'
+  +'horSideBottom.Control'#7#6'Panel1'#21'AnchorSideBottom.Side'#7#9'asrBottom'
+  +#4'Left'#2'J'#6'Height'#2#25#3'Top'#3#231#1#5'Width'#2'K'#7'Anchors'#11#6'ak'
+  +'Left'#8'akBottom'#0#8'AutoSize'#9#20'BorderSpacing.Bottom'#2#3#7'Caption'#6
+  +#5'Close'#20'Constraints.MinWidth'#2'K'#7'OnClick'#7#12'Button1Click'#10'Par'
+  +'entFont'#8#8'TabOrder'#2#0#0#0#6'TPanel'#13'pnl_registers'#22'AnchorSideLef'
+  +'t.Control'#7#6'Panel1'#21'AnchorSideTop.Control'#7#6'Panel4'#18'AnchorSideT'
+  +'op.Side'#7#9'asrBottom'#4'Left'#2#0#6'Height'#3#210#0#4'Hint'#6'ORightclick'
+  +' to copy to clipboard'#13#10'Middleclick to ignore it when comparing traces'
+  +#3'Top'#2'%'#5'Width'#2'x'#8'AutoSize'#9#17'BorderSpacing.Top'#2#4#10'BevelO'
+  +'uter'#7#6'bvNone'#27'ChildSizing.VerticalSpacing'#2#6#18'ChildSizing.Layout'
+  +#7#29'cclLeftToRightThenTopToBottom'#27'ChildSizing.ControlsPerLine'#2#1#12
+  +'ClientHeight'#3#210#0#11'ClientWidth'#2'x'#11'Font.Height'#2#240#9'Font.Nam'
+  +'e'#6#11'Courier New'#10'ParentFont'#8#14'ParentShowHint'#8#8'ShowHint'#9#8
+  +'TabOrder'#2#1#0#6'TLabel'#9'eax_label'#6'Cursor'#7#11'crHandPoint'#4'Left'#2
+  +#0#6'Height'#2#18#3'Top'#2#0#5'Width'#2'x'#8'AutoSize'#8#7'Caption'#6#12'EAX'
+  +' 00000000'#11'ParentColor'#8#10'OnDblClick'#7#19'eax_label_dbl_click'#11'On'
+  +'MouseDown'#7#19'register_mouse_down'#0#0#6'TLabel'#9'eb_xlabel'#3'Tag'#2#1#6
+  +'Cursor'#7#11'crHandPoint'#4'Left'#2#0#6'Height'#2#18#3'Top'#2#24#5'Width'#2
+  +'x'#7'Caption'#6#12'EBX 00000000'#11'ParentColor'#8#10'OnDblClick'#7#19'eax_'
+  +'label_dbl_click'#11'OnMouseDown'#7#19'register_mouse_down'#0#0#6'TLabel'#9
+  +'ec_xlabel'#3'Tag'#2#2#6'Cursor'#7#11'crHandPoint'#4'Left'#2#0#6'Height'#2#18
+  +#3'Top'#2'0'#5'Width'#2'x'#7'Caption'#6#12'ECX 00000000'#11'ParentColor'#8#10
+  +'OnDblClick'#7#19'eax_label_dbl_click'#11'OnMouseDown'#7#19'register_mouse_d'
+  +'own'#0#0#6'TLabel'#9'ed_xlabel'#3'Tag'#2#3#6'Cursor'#7#11'crHandPoint'#4'Le'
+  +'ft'#2#0#6'Height'#2#18#3'Top'#2'H'#5'Width'#2'x'#7'Caption'#6#12'EDX 000000'
+  +'00'#11'ParentColor'#8#10'OnDblClick'#7#19'eax_label_dbl_click'#11'OnMouseDo'
+  +'wn'#7#19'register_mouse_down'#0#0#6'TLabel'#9'es_ilabel'#3'Tag'#2#4#6'Curso'
+  +'r'#7#11'crHandPoint'#4'Left'#2#0#6'Height'#2#18#3'Top'#2'`'#5'Width'#2'x'#7
+  +'Caption'#6#12'ESI 00000000'#11'ParentColor'#8#10'OnDblClick'#7#19'eax_label'
+  +'_dbl_click'#11'OnMouseDown'#7#19'register_mouse_down'#0#0#6'TLabel'#9'ed_il'
+  +'abel'#3'Tag'#2#5#6'Cursor'#7#11'crHandPoint'#4'Left'#2#0#6'Height'#2#18#3'T'
+  +'op'#2'x'#5'Width'#2'x'#7'Caption'#6#12'EDI 00000000'#11'ParentColor'#8#10'O'
+  +'nDblClick'#7#19'eax_label_dbl_click'#11'OnMouseDown'#7#19'register_mouse_do'
+  +'wn'#0#0#6'TLabel'#9'eb_plabel'#3'Tag'#2#6#6'Cursor'#7#11'crHandPoint'#4'Lef'
+  +'t'#2#0#6'Height'#2#18#3'Top'#3#144#0#5'Width'#2'x'#7'Caption'#6#12'EBP 0000'
+  +'0000'#11'ParentColor'#8#10'OnDblClick'#7#19'eax_label_dbl_click'#11'OnMouse'
+  +'Down'#7#19'register_mouse_down'#0#0#6'TLabel'#9'es_plabel'#3'Tag'#2#7#6'Cur'
+  +'sor'#7#11'crHandPoint'#4'Left'#2#0#6'Height'#2#18#3'Top'#3#168#0#5'Width'#2
+  +'x'#7'Caption'#6#12'ESP 00000000'#11'ParentColor'#8#10'OnDblClick'#7#19'eax_'
+  +'label_dbl_click'#11'OnMouseDown'#7#19'register_mouse_down'#0#0#6'TLabel'#9
+  +'ei_plabel'#3'Tag'#2#8#6'Cursor'#7#11'crHandPoint'#4'Left'#2#0#6'Height'#2#18
+  +#3'Top'#3#192#0#5'Width'#2'x'#7'Caption'#6#12'EIP 00000000'#11'ParentColor'#8
+  +#10'OnDblClick'#7#19'eax_label_dbl_click'#11'OnMouseDown'#7#19'register_mous'
+  +'e_down'#0#0#0#6'TPanel'#12'pnl_segments'#22'AnchorSideLeft.Control'#7#13'pn'
+  +'l_registers'#21'AnchorSideTop.Control'#7#13'pnl_registers'#18'AnchorSideTop'
+  +'.Side'#7#9'asrBottom'#4'Left'#2#0#6'Height'#2'x'#3'Top'#3#21#1#5'Width'#2'1'
+  +#8'AutoSize'#9#17'BorderSpacing.Top'#2#30#10'BevelOuter'#7#6'bvNone'#27'Chil'
+  +'dSizing.VerticalSpacing'#2#6#18'ChildSizing.Layout'#7#29'cclLeftToRightThen'
+  +'TopToBottom'#27'ChildSizing.ControlsPerLine'#2#1#12'ClientHeight'#2'x'#11'C'
+  +'lientWidth'#2'1'#9'Font.Name'#6#11'Courier New'#10'ParentFont'#8#8'TabOrder'
+  +#2#2#0#6'TLabel'#8'cs_label'#3'Tag'#2#9#6'Cursor'#7#11'crHandPoint'#4'Left'#2
+  ,#0#6'Height'#2#15#3'Top'#2#0#5'Width'#2'1'#7'Caption'#6#7'CS 0000'#11'Parent'
+  +'Color'#8#0#0#6'TLabel'#8's_slabel'#3'Tag'#2#10#6'Cursor'#7#11'crHandPoint'#4
+  +'Left'#2#0#6'Height'#2#15#3'Top'#2#21#5'Width'#2'1'#7'Caption'#6#7'SS 0000'
+  +#11'ParentColor'#8#0#0#6'TLabel'#8'ds_label'#3'Tag'#2#11#6'Cursor'#7#11'crHa'
+  +'ndPoint'#4'Left'#2#0#6'Height'#2#15#3'Top'#2'*'#5'Width'#2'1'#7'Caption'#6#7
+  +'DS 0000'#11'ParentColor'#8#0#0#6'TLabel'#8'e_slabel'#3'Tag'#2#12#6'Cursor'#7
+  +#11'crHandPoint'#4'Left'#2#0#6'Height'#2#15#3'Top'#2'?'#5'Width'#2'1'#7'Capt'
+  +'ion'#6#7'ES 0000'#11'ParentColor'#8#0#0#6'TLabel'#8'f_slabel'#3'Tag'#2#13#6
+  +'Cursor'#7#11'crHandPoint'#4'Left'#2#0#6'Height'#2#15#3'Top'#2'T'#5'Width'#2
+  +'1'#7'Caption'#6#7'FS 0000'#11'ParentColor'#8#0#0#6'TLabel'#8'g_slabel'#3'Ta'
+  +'g'#2#14#6'Cursor'#7#11'crHandPoint'#4'Left'#2#0#6'Height'#2#15#3'Top'#2'i'#5
+  +'Width'#2'1'#7'Caption'#6#7'GS 0000'#11'ParentColor'#8#0#0#0#6'TPanel'#9'pnl'
+  +'_flags'#22'AnchorSideLeft.Control'#7#13'pnl_registers'#19'AnchorSideLeft.Si'
+  +'de'#7#9'asrBottom'#21'AnchorSideTop.Control'#7#13'pnl_registers'#23'AnchorS'
+  +'ideRight.Control'#7#6'Panel1'#20'AnchorSideRight.Side'#7#9'asrBottom'#4'Lef'
+  +'t'#3#185#0#6'Height'#3#141#0#3'Top'#2'%'#5'Width'#2#28#7'Anchors'#11#5'akTo'
+  +'p'#7'akRight'#0#8'AutoSize'#9#19'BorderSpacing.Right'#2#10#10'BevelOuter'#7
+  +#6'bvNone'#27'ChildSizing.VerticalSpacing'#2#6#18'ChildSizing.Layout'#7#29'c'
+  +'clLeftToRightThenTopToBottom'#27'ChildSizing.ControlsPerLine'#2#1#12'Client'
+  +'Height'#3#141#0#11'ClientWidth'#2#28#9'Font.Name'#6#11'Courier New'#10'Pare'
+  +'ntFont'#8#8'TabOrder'#2#3#0#6'TLabel'#7'cflabel'#4'Left'#2#0#6'Height'#2#15
+  +#3'Top'#2#0#5'Width'#2#28#7'Caption'#6#4'CF 0'#11'ParentColor'#8#0#0#6'TLabe'
+  +'l'#7'pflabel'#4'Left'#2#0#6'Height'#2#15#3'Top'#2#21#5'Width'#2#28#7'Captio'
+  +'n'#6#4'PF 0'#11'ParentColor'#8#0#0#6'TLabel'#7'aflabel'#4'Left'#2#0#6'Heigh'
+  +'t'#2#15#3'Top'#2'*'#5'Width'#2#28#7'Caption'#6#4'AF 0'#11'ParentColor'#8#0#0
+  +#6'TLabel'#7'zflabel'#4'Left'#2#0#6'Height'#2#15#3'Top'#2'?'#5'Width'#2#28#7
+  +'Caption'#6#4'ZF 0'#11'ParentColor'#8#0#0#6'TLabel'#7'sflabel'#4'Left'#2#0#6
+  +'Height'#2#15#3'Top'#2'T'#5'Width'#2#28#7'Caption'#6#4'SF 0'#11'ParentColor'
+  +#8#0#0#6'TLabel'#7'dflabel'#4'Left'#2#0#6'Height'#2#15#3'Top'#2'i'#5'Width'#2
+  +#28#7'Caption'#6#4'DF 0'#11'ParentColor'#8#0#0#6'TLabel'#7'oflabel'#4'Left'#2
+  +#0#6'Height'#2#15#3'Top'#2'~'#5'Width'#2#28#7'Caption'#6#4'OF 0'#11'ParentCo'
+  +'lor'#8#0#0#0#6'TPanel'#6'Panel7'#21'AnchorSideTop.Control'#7#6'Panel1'#18'A'
+  +'nchorSideTop.Side'#7#9'asrCenter'#23'AnchorSideRight.Control'#7#6'Panel1'#20
+  +'AnchorSideRight.Side'#7#9'asrBottom'#4'Left'#3#191#0#6'Height'#2'&'#3'Top'#3
+  +#240#0#5'Width'#2' '#7'Anchors'#11#7'akRight'#0#8'AutoSize'#9#10'BevelOuter'
+  +#7#6'bvNone'#12'ClientHeight'#2'&'#11'ClientWidth'#2' '#9'Font.Name'#6#11'Co'
+  +'urier New'#10'ParentFont'#8#8'TabOrder'#2#4#0#12'TSpeedButton'#14'sb_show_f'
+  +'loats'#22'AnchorSideLeft.Control'#7#6'Panel7'#21'AnchorSideTop.Control'#7#6
+  +'Panel7'#23'AnchorSideRight.Control'#7#6'Panel7'#20'AnchorSideRight.Side'#7#9
+  +'asrBottom'#4'Left'#2#0#6'Height'#2#19#4'Hint'#6#24'Floating point registers'
+  +#3'Top'#2#0#5'Width'#2' '#7'Anchors'#11#5'akTop'#6'akLeft'#7'akRight'#0#8'Au'
+  +'toSize'#9#7'Caption'#6#5'Float'#7'OnClick'#7#20'sb_show_floats_click'#8'Sho'
+  +'wHint'#9#10'ParentFont'#8#14'ParentShowHint'#8#0#0#12'TSpeedButton'#13'sb_s'
+  +'how_stack'#22'AnchorSideLeft.Control'#7#6'Panel7'#21'AnchorSideTop.Control'
+  +#7#14'sb_show_floats'#18'AnchorSideTop.Side'#7#9'asrBottom'#23'AnchorSideRig'
+  +'ht.Control'#7#6'Panel7'#20'AnchorSideRight.Side'#7#9'asrBottom'#4'Left'#2#0
+  +#6'Height'#2#19#4'Hint'#6#5'Stack'#3'Top'#2#19#5'Width'#2' '#7'Anchors'#11#5
+  +'akTop'#6'akLeft'#7'akRight'#0#8'AutoSize'#9#7'Caption'#6#5'Stack'#7'Visible'
+  +#8#7'OnClick'#7#19'sb_show_stack_click'#8'ShowHint'#9#10'ParentFont'#8#14'Pa'
+  +'rentShowHint'#8#0#0#0#6'TPanel'#6'Panel4'#4'Left'#2#0#6'Height'#2'!'#3'Top'
+  +#2#0#5'Width'#3#223#0#5'Align'#7#5'alTop'#8'AutoSize'#9#10'BevelOuter'#7#6'b'
+  +'vNone'#12'ClientHeight'#2'!'#11'ClientWidth'#3#223#0#10'ParentFont'#8#8'Tab'
+  +'Order'#2#5#0#6'TLabel'#15'lbl_instruction'#4'Left'#2#0#6'Height'#2#15#3'Top'
+  +#2#1#5'Width'#2'9'#17'BorderSpacing.Top'#2#1#7'Caption'#6#11'Instruction'#11
+  +'ParentColor'#8#10'ParentFont'#8#0#0#6'TLabel'#13'lbl_addressed'#22'AnchorSi'
+  +'deLeft.Control'#7#15'lbl_instruction'#21'AnchorSideTop.Control'#7#15'lbl_in'
+  +'struction'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#0#6'Height'#2#15
+  +#3'Top'#2#18#5'Width'#2'_'#17'BorderSpacing.Top'#2#2#7'Caption'#6#17'Accesse'
+  +'s Address:'#11'ParentColor'#8#0#0#0#0#6'TPanel'#6'Panel2'#4'Left'#2#0#6'Hei'
+  +'ght'#3#3#2#3'Top'#2#0#5'Width'#3#27#1#5'Align'#7#8'alClient'#8'AutoSize'#9
+  +#10'BevelOuter'#7#6'bvNone'#12'ClientHeight'#3#3#2#11'ClientWidth'#3#27#1#10
+  +'ParentFont'#8#8'TabOrder'#2#2#0#6'TPanel'#10'pnl_search'#4'Left'#2#0#6'Heig'
+  +'ht'#2'0'#3'Top'#3#211#1#5'Width'#3#27#1#5'Align'#7#8'alBottom'#8'AutoSize'#9
+  +#10'BevelOuter'#7#6'bvNone'#12'ClientHeight'#2'0'#11'ClientWidth'#3#27#1#10
+  ,'ParentFont'#8#8'TabOrder'#2#0#7'Visible'#8#0#7'TButton'#15'btn_stop_search'
+  +#22'AnchorSideLeft.Control'#7#10'pnl_search'#19'AnchorSideLeft.Side'#7#9'asr'
+  +'Center'#21'AnchorSideTop.Control'#7#10'pnl_search'#4'Left'#2'a'#6'Height'#2
+  +#25#3'Top'#2#2#5'Width'#2'X'#8'AutoSize'#9#17'BorderSpacing.Top'#2#2#20'Bord'
+  +'erSpacing.Bottom'#2#2#7'Caption'#6#11'Stop Search'#20'Constraints.MinWidth'
+  +#2'K'#7'OnClick'#7#21'btn_stop_search_click'#10'ParentFont'#8#8'TabOrder'#2#0
+  +#0#0#6'TPanel'#6'Panel3'#22'AnchorSideLeft.Control'#7#10'pnl_search'#21'Anch'
+  +'orSideTop.Control'#7#15'btn_stop_search'#18'AnchorSideTop.Side'#7#9'asrBott'
+  +'om'#23'AnchorSideRight.Control'#7#10'pnl_search'#20'AnchorSideRight.Side'#7
+  +#9'asrBottom'#24'AnchorSideBottom.Control'#7#10'pnl_search'#21'AnchorSideBot'
+  +'tom.Side'#7#9'asrBottom'#4'Left'#2#0#6'Height'#2#19#3'Top'#2#29#5'Width'#3
+  +#27#1#7'Anchors'#11#5'akTop'#6'akLeft'#7'akRight'#8'akBottom'#0#8'AutoSize'#9
+  +#10'BevelOuter'#7#6'bvNone'#12'ClientHeight'#2#19#11'ClientWidth'#3#27#1#10
+  +'ParentFont'#8#8'TabOrder'#2#1#0#12'TProgressBar'#12'ProgressBar1'#4'Left'#2
+  +#0#6'Height'#2#19#3'Top'#2#0#5'Width'#3#27#1#5'Align'#7#8'alBottom'#10'Paren'
+  +'tFont'#8#8'TabOrder'#2#0#0#0#0#0#6'TPanel'#10'pnl_tracer'#4'Left'#2#0#6'Hei'
+  +'ght'#3#173#1#3'Top'#2#0#5'Width'#3#27#1#5'Align'#7#8'alClient'#10'BevelOute'
+  +'r'#7#6'bvNone'#12'ClientHeight'#3#173#1#11'ClientWidth'#3#27#1#10'ParentFon'
+  +'t'#8#8'TabOrder'#2#1#0#9'TTreeView'#9'lv_tracer'#4'Left'#2#0#6'Height'#3#173
+  +#1#3'Top'#2#0#5'Width'#3#27#1#5'Align'#7#8'alClient'#13'HideSelection'#8#11
+  +'MultiSelect'#9#16'MultiSelectStyle'#11#13'msShiftSelect'#0#10'ParentFont'#8
+  +#9'PopupMenu'#7#9'pm_tracer'#8'ReadOnly'#9#16'RightClickSelect'#9#8'TabOrder'
+  +#2#0#24'OnAdvancedCustomDrawItem'#7'#lv_tracer_advanced_custom_draw_item'#10
+  +'OnDblClick'#7#19'lv_tracer_dbl_click'#11'OnMouseMove'#7#20'lv_tracer_mouse_'
+  +'move'#18'OnSelectionChanged'#7#15'lv_tracer_click'#7'Options'#11#19'tvoAllo'
+  +'wMultiselect'#17'tvoAutoItemHeight'#21'tvoKeepCollapsedNodes'#11'tvoReadOnl'
+  +'y'#19'tvoRightClickSelect'#14'tvoShowButtons'#12'tvoShowLines'#11'tvoShowRo'
+  +'ot'#11'tvoToolTips'#0#0#0#0#9'TCheckBox'#9'cb_fpuxmm'#4'Left'#2#0#6'Height'
+  +#2#19#3'Top'#3#192#1#5'Width'#3#27#1#5'Align'#7#8'alBottom'#7'Caption'#6#15
+  +'Compare FPU/XMM'#8'OnChange'#7#16'cb_fpuxmm_change'#10'ParentFont'#8#8'TabO'
+  +'rder'#2#2#0#0#9'TCheckBox'#24'cb_ignore_stack_pointers'#4'Left'#2#0#6'Heigh'
+  +'t'#2#19#3'Top'#3#173#1#5'Width'#3#27#1#5'Align'#7#8'alBottom'#7'Caption'#6
+  +#20'Ignore stackpointers'#7'Checked'#9#8'OnChange'#7#31'cb_ignore_stack_poin'
+  +'ters_change'#10'ParentFont'#8#5'State'#7#9'cbChecked'#8'TabOrder'#2#3#0#0#0
+  +#9'TMainMenu'#9'MainMenu1'#6'Images'#7#13'ft_image_list'#4'Left'#2'H'#3'Top'
+  +#2'8'#0#9'TMenuItem'#9'MenuItem1'#7'Caption'#6#4'File'#0#9'TMenuItem'#12'mi_'
+  +'new_trace'#7'Caption'#6#9'New trace'#10'ImageIndex'#2#2#8'ShortCut'#3'N@'#7
+  +'OnClick'#7#18'mi_new_trace_click'#0#0#9'TMenuItem'#15'mi_save_to_disk'#7'Ca'
+  +'ption'#6' Save results to disk as textfile'#8'ShortCut'#4'S'#192#0#0#7'OnCl'
+  +'ick'#7#21'mi_save_to_disk_click'#0#0#9'TMenuItem'#9'MenuItem3'#7'Caption'#6
+  +#1'-'#0#0#9'TMenuItem'#6'miSave'#7'Caption'#6#10'Save trace'#10'ImageIndex'#2
+  +#1#8'ShortCut'#3'S@'#7'OnClick'#7#13'mi_save_click'#0#0#9'TMenuItem'#6'miLoa'
+  +'d'#7'Caption'#6#10'Open trace'#10'ImageIndex'#2#0#8'ShortCut'#3'O@'#7'OnCli'
+  +'ck'#7#11'miLoadClick'#0#0#9'TMenuItem'#25'mi_open_trace_for_compare'#7'Capt'
+  +'ion'#6#25'Open trace for comparison'#7'Enabled'#8#7'Visible'#8#7'OnClick'#7
+  +#31'mi_open_trace_for_compare_click'#0#0#0#9'TMenuItem'#9'MenuItem2'#7'Capti'
+  +'on'#6#6'Search'#0#9'TMenuItem'#9'MenuItem4'#7'Caption'#6#7'Find...'#10'Imag'
+  +'eIndex'#2#3#8'ShortCut'#3'F@'#7'OnClick'#7#14'MenuItem4Click'#0#0#9'TMenuIt'
+  +'em'#14'mi_search_next'#7'Caption'#6#9'Find Next'#8'ShortCut'#2'r'#7'OnClick'
+  +#7#14'MenuItem4Click'#0#0#0#0#11'TSaveDialog'#11'SaveDialog1'#10'DefaultExt'
+  +#6#8'.cetrace'#6'Filter'#6'1CE Trace (*.cetrace)|*.cetrace|All file (*.*)|*.'
+  +'*'#7'Options'#11#17'ofOverwritePrompt'#14'ofEnableSizing'#12'ofViewDetail'#0
+  +#4'Left'#2'H'#3'Top'#2'w'#0#0#10'TPopupMenu'#9'pm_tracer'#4'Left'#2'H'#3'Top'
+  +#3#184#0#0#9'TMenuItem'#9'MenuItem5'#7'Caption'#6#10'Expand all'#7'OnClick'#7
+  +#16'menu_item5_click'#0#0#9'TMenuItem'#9'MenuItem6'#7'Caption'#6#12'Collapse'
+  +' all'#7'OnClick'#7#16'menu_item6_click'#0#0#9'TMenuItem'#18'mi_realign_comp'
+  +'are'#7'Caption'#6#16'Reallign compare'#7'Enabled'#8#7'Visible'#8#7'OnClick'
+  +#7#24'mi_realign_compare_click'#0#0#9'TMenuItem'#2'N1'#7'Caption'#6#1'-'#0#0
+  +#9'TMenuItem'#9'MenuItem7'#7'Caption'#6#11'Change Font'#7'OnClick'#7#16'menu'
+  +'_item7_click'#0#0#0#11'TOpenDialog'#11'OpenDialog1'#10'DefaultExt'#6#8'.cet'
+  +'race'#6'Filter'#6'1CE Trace (*.cetrace)|*.cetrace|All file (*.*)|*.*'#4'Lef'
+  +'t'#2'H'#3'Top'#3#248#0#0#0#10'TImageList'#13'ft_image_list'#4'Left'#3#186#0
+  +#3'Top'#3#185#0#6'Bitmap'#10'U'#3#0#0'Lz'#4#0#0#0#16#0#0#0#16#0#0#0'?'#3#0#0
+  +#0#0#0#0'x'#218#213#150'_HSQ'#24#192#247' '#132'FO'#189#21#25'A'#25'D=Y/'#145
+  ,#143#129#22#4'a'#246'P'#11'|('#212#232#161#135#21#185'5'#24's'#226#18#219#164
+  +#149'('#238#159's:s:'#167#238#143#251#227'v'#219#218#166#206#217'2'#173'!'
+  +#130'9'#221#4'IX'#4#142')'#219#215#206']'#195#169#219#188'w'#152#229#7'?'#14
+  +#220#239#251#157's'#239'9'#247#187'\'#0#160#192'_d'#220'a'#191#170#31'R7'#167
+  +'2'#225#252'XB'#212#215#169'U'#213#139#139#139#144#202#7#203'h'#216#237't'
+  +#148#161#188#197'l'#188#166#213#12#151'">OM] '#226'#F'#13'#'#24#202'S'#135'1'
+  +#223#205'`'#12#16'7l3a'#171#203'UF'#196#183#24#13#187'||'#142#177#185#8'K7'
+  +#218#217#136#185#164#175#172'N'#9'C'#240#206'F'#198#223#201#3#173#13#14#194
+  +'/'#25'v'#193'y'#137'i'#23#23#155'{'#224#174'hh'#23#165'<'#217#143#23#130'vn'
+  +#194#143#194')'#193#16#228#13'.'#145#130#211#217#247#18#249#215'-^8'#162#152
+  +'!'#229#22'H'#221#224#245'L'#22'!'#255#146'DOz'#237#203'M]^'#244#252#247'{'
+  +#181#190#227'oGH'#251#188'>M-'#242'o'#209#217#190'<'#181#159#148'{T<'#6's'
+  +#223#190#158'E'#254#189'Z'#182#174#152#223#235'#C'#5#183'eh'#191#250'S'#210
+  +'A'#129#182'V'#10#188'y'#157'@'#171'o'#5#139#221#190#13#157#201#4#221'J%'#24
+  +#173'j@'#245#227#19'Oid|&'#139#5#20'J<gP'#226'~'#234#28#185#250#201'9'#136
+  +#248'm"'#17#148'WT'#192#136#185#127#155#159#164#189#157#2#2'~'#2#213#192'30a'
+  +#131'i'#209#26#26#211#250#135#29'yw'#1'('#251'O'#144#2'9I'#255#147#183'&~'
+  +#148#211#164'@N'#170#191#180'd'#3#143'GK'#8'T'#187#211#255#215#235#135'B'#19
+  +#16#8#216#9#129'j'#247#211'W'#169#207#0'f+%'#5'r'#144#139'zP*'#149'V'#178'X,'
+  +'l/h4'#154#213'l6_'#217#249#13#137#231'X@0'#170#170#170#130'>'#159#239'd'#174
+  +#254#250#250':P'#169#212#201'P('#148#159#139#143'"'#16#8#0#135#195'y'#158#171
+  +#143#226#143#147#221#215#212'$'#200#213#31#168'LpP'#254#207'e'#128#239#214'-'
+  +'zn''H'#189#134'j2'#249'_'#186#1#218#138#179#131'j2'#249#191#130#0'K'#206'-'
+  +#222#151'''H'#189#134'j'#254#215#253#219#239#243''''#248#254#17#237#223'T'
+  +#144'C'#214'?L'#253'o4'#26#129#203#229'BSS'#19'>'#234#245'zB'#253#31#14#135
+  +#129#201'd'#130'='#254#223#144#26'N'#167#19#24#12#6#190'~'#182#243'khh'#128
+  +#149#149#149#180#247#190#186#186#138#214#205#232'///'#131'P('#204#250#252'2'
+  +#153#12#22#22#22#210#250'*'#149#10#230#231#231#179#250'~'#191#31#20#10'EZ'
+  +#191#171#171#11#130#193'`V'#127'mm'#13'$'#18'IZ'#223#237'v'#227#251#158'-0'
+  +#12#3#135#195#145#214#143#197'b@'#167#211#241'1S'#160'|4'#26#205#184#255#179
+  +#179#179'P__'#15#27#27#27#219#188#205#205'M'#252#252'8uu{'#246#31#218#223#186
+  +'x'#29#143#199#3#185'\'#14'|>'#31#216'l6'#136#197'b8]X'#8#29'b'#17#161#254
+  +#141'D"'#248#187#128#198'd'#24#244':(:'#150#15#180#199#213#130'\'#251#223#162
+  +#211'@a'#30'%'#214'#'#18#222#201#181#255#159'<z'#216'2'#237#153'<'#247#27#24
+  +'}9A'#0#0#11'TFontDialog'#12'font_dialog1'#11'MinFontSize'#2#0#11'MaxFontSiz'
+  +'e'#2#0#4'Left'#3#131#0#3'Top'#2#14#0#0#11'TSaveDialog'#16'save_dialog_text'
+  +#10'DefaultExt'#6#4'.txt'#6'Filter'#6'+Text files (*.txt)|*.txt|All file (*.'
+  +'*)|*.*'#7'Options'#11#17'ofOverwritePrompt'#14'ofEnableSizing'#12'ofViewDet'
+  +'ail'#0#4'Left'#3#152#0#3'Top'#2'w'#0#0#0
+]);

@@ -1,0 +1,22 @@
+Debloat Engine/bin
+Debloat Engine/extras/Tutorial/backup
+Debloat Engine/extras/Tutorial/unitbin
+Debloat Engine/extras/debuggertest/backup
+Debloat Engine/units/dbk32/backup
+Debloat Engine/packages/betterControls/backup
+.DS_Store
+*.lrj
+*.o
+*.ppu
+*.rsj
+*.vcxproj
+*.tlog
+*.vsidx
+*.lpi
+
+Debloat Engine/lib
+Debloat Engine/**/backup/
+Debloat Engine/**/.vs/
+Debloat Engine/**/x64/
+Debloat Engine/**/obj/
+dist/

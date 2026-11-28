@@ -1,0 +1,10 @@
+LazarusResources.Add('tfrm_dot_net_object_list','FORMDATA',[
+  'TPF0'#24'tfrm_dot_net_object_list'#23'frm_dot_net_object_list'#4'Left'#3'a'#1
+  +#6'Height'#3#240#0#3'Top'#2'x'#5'Width'#3'@'#1#7'Caption'#6#16'.Net Object L'
+  +'ist'#12'ClientHeight'#3#240#0#11'ClientWidth'#3'@'#1#8'Position'#7#16'poMai'
+  +'nFormCenter'#10'LCLVersion'#6#7'1.6.4.0'#0#9'TListView'#9'ListView1'#4'Left'
+  +#2#0#6'Height'#3#240#0#3'Top'#2#0#5'Width'#3'@'#1#5'Align'#7#8'alClient'#19
+  +'AutoWidthLastColumn'#9#7'Columns'#14#1#7'Caption'#6#7'Address'#5'Width'#2'd'
+  +#0#1#7'Caption'#6#9'Classname'#5'Width'#3#216#0#0#0#8'TabOrder'#2#0#9'ViewSt'
+  +'yle'#7#8'vsReport'#0#0#0
+]);

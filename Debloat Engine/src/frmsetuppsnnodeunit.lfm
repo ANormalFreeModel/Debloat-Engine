@@ -1,0 +1,510 @@
+object frm_setup_psn_node: tfrm_setup_psn_node
+  Left = 386
+  Height = 431
+  Top = 133
+  Width = 362
+  AutoSize = True
+  BorderIcons = [biSystemMenu]
+  BorderStyle = bsSingle
+  Caption = 'Setup pointerscan network node'
+  ClientHeight = 431
+  ClientWidth = 362
+  OnCreate = FormCreate
+  OnShow = FormShow
+  Position = poScreenCenter
+  LCLVersion = '2.2.2.0'
+  object cb_max_found_results: TCheckBox
+    AnchorSideLeft.Control = cb_connect_to_other_node
+    AnchorSideTop.Control = edt_connect_ip
+    AnchorSideTop.Side = asrBottom
+    Left = 14
+    Height = 19
+    Hint = 'This will terminate all the children and disconnect from the parent after having found at least the given amount of results'#13#10'It''s slightly innacurate as the check is only done every 10 seconds or so'#13#10#13#10'Note: This only has effect when there is at least one parent in the queue. Otherwise it''s not going to disconnect'
+    Top = 285
+    Width = 266
+    BorderSpacing.Top = 3
+    BorderSpacing.Right = 3
+    Caption = 'Stop scans after finding max amount of results'
+    ParentShowHint = False
+    ShowHint = True
+    TabOrder = 0
+  end
+  object edt_max_results_to_find: TEdit
+    AnchorSideLeft.Control = cb_max_found_results
+    AnchorSideTop.Control = cb_max_found_results
+    AnchorSideTop.Side = asrBottom
+    Left = 14
+    Height = 23
+    Top = 304
+    Width = 80
+    TabOrder = 1
+  end
+  object cb_max_time_to_scan: TCheckBox
+    AnchorSideLeft.Control = edt_max_results_to_find
+    AnchorSideTop.Control = edt_max_results_to_find
+    AnchorSideTop.Side = asrBottom
+    Left = 14
+    Height = 19
+    Hint = 'This will terminate all the children and disconnect from the parent after scanning for the given amount of time.'#13#10#13#10'Note: This only has effect when there is at least one parent in the queue. Otherwise it''s not going to disconnect'
+    Top = 327
+    Width = 173
+    Caption = 'Stop scans after specific time'
+    ParentShowHint = False
+    ShowHint = True
+    TabOrder = 2
+  end
+  object edt_max_time_to_scan: TEdit
+    AnchorSideLeft.Control = cb_max_time_to_scan
+    AnchorSideTop.Control = cb_max_time_to_scan
+    AnchorSideTop.Side = asrBottom
+    Left = 14
+    Height = 23
+    Top = 346
+    Width = 80
+    TabOrder = 3
+  end
+  object Label4: TLabel
+    AnchorSideLeft.Control = edt_max_time_to_scan
+    AnchorSideLeft.Side = asrBottom
+    AnchorSideTop.Control = edt_max_time_to_scan
+    AnchorSideTop.Side = asrCenter
+    Left = 97
+    Height = 15
+    Top = 350
+    Width = 44
+    BorderSpacing.Left = 3
+    Caption = 'Seconds'
+    ParentColor = False
+  end
+  object Label3: TLabel
+    AnchorSideLeft.Control = edt_max_results_to_find
+    AnchorSideLeft.Side = asrBottom
+    AnchorSideTop.Control = edt_max_results_to_find
+    AnchorSideTop.Side = asrCenter
+    Left = 97
+    Height = 15
+    Top = 308
+    Width = 107
+    BorderSpacing.Left = 3
+    Caption = 'Found pointer paths'
+    ParentColor = False
+  end
+  object cb_priority: TComboBox
+    AnchorSideLeft.Control = lbl_priority
+    AnchorSideTop.Control = lbl_priority
+    AnchorSideTop.Side = asrBottom
+    Left = 104
+    Height = 23
+    Top = 15
+    Width = 140
+    ItemHeight = 15
+    ItemIndex = 2
+    Items.Strings = (
+      'Idle'
+      'Lowest'
+      'Lower'
+      'Normal'
+      'Higher'
+      'Highest'
+      'TimeCritical'
+    )
+    Style = csDropDownList
+    TabOrder = 4
+    Text = 'Lower'
+  end
+  object lbl_priority: TLabel
+    AnchorSideLeft.Control = Panel2
+    AnchorSideLeft.Side = asrBottom
+    AnchorSideTop.Control = Owner
+    Left = 104
+    Height = 15
+    Top = 0
+    Width = 38
+    BorderSpacing.Left = 10
+    Caption = 'Priority'
+    ParentColor = False
+  end
+  object lbl_public_name: TLabel
+    AnchorSideLeft.Control = Panel2
+    AnchorSideTop.Control = Panel2
+    AnchorSideTop.Side = asrBottom
+    Left = 14
+    Height = 15
+    Top = 38
+    Width = 66
+    Caption = 'Public name'
+    ParentColor = False
+  end
+  object edt_publicname: TEdit
+    AnchorSideLeft.Control = lbl_public_name
+    AnchorSideTop.Control = lbl_public_name
+    AnchorSideTop.Side = asrBottom
+    AnchorSideRight.Control = cb_priority
+    AnchorSideRight.Side = asrBottom
+    Left = 14
+    Height = 23
+    Top = 53
+    Width = 230
+    Anchors = [akTop, akLeft, akRight]
+    TabOrder = 5
+  end
+  object lbl_listen_port: TLabel
+    AnchorSideLeft.Control = edt_publicname
+    AnchorSideTop.Control = edt_publicname
+    AnchorSideTop.Side = asrBottom
+    Left = 14
+    Height = 15
+    Top = 76
+    Width = 56
+    Caption = 'Listen port'
+    ParentColor = False
+  end
+  object edtPort: TEdit
+    AnchorSideLeft.Control = lbl_listen_port
+    AnchorSideTop.Control = lbl_listen_port
+    AnchorSideTop.Side = asrBottom
+    Left = 14
+    Height = 23
+    Top = 91
+    Width = 144
+    TabOrder = 6
+    Text = '52737'
+  end
+  object edt_parent_password: TEdit
+    AnchorSideLeft.Control = lbl_password_parent
+    AnchorSideLeft.Side = asrBottom
+    AnchorSideTop.Control = cb_allow_parents
+    AnchorSideTop.Side = asrBottom
+    Left = 82
+    Height = 23
+    Top = 133
+    Width = 143
+    BorderSpacing.Left = 8
+    EchoMode = emPassword
+    OnChange = edt_connect_password_change
+    PasswordChar = '*'
+    TabOrder = 7
+  end
+  object cb_connect_to_other_node: TCheckBox
+    AnchorSideLeft.Control = cb_allow_children
+    AnchorSideTop.Control = cb_auto_trust_children
+    AnchorSideTop.Side = asrBottom
+    Left = 14
+    Height = 19
+    Hint = 'Connect to another system as it''s parent or child'
+    Top = 225
+    Width = 154
+    BorderSpacing.Top = 8
+    Caption = 'Connect to other node as'
+    OnChange = cb_connect_to_other_node_change
+    ParentShowHint = False
+    ShowHint = True
+    TabOrder = 8
+  end
+  object cb_auto_trust_children: TCheckBox
+    AnchorSideLeft.Control = lbl_password_child
+    AnchorSideTop.Control = edt_child_password
+    AnchorSideTop.Side = asrBottom
+    Left = 24
+    Height = 19
+    Hint = 'Normally when a worker terminates before the scan is done it will send all it''s paths to it''s connected node and then close, but if the system would crash it wouldn''t be able to send it''s queues to the node, causing in a loss of possible paths to examine'#13#10#13#10'When unchecked the owning controller/scanner will only send it one pointerpath queue element at a time and remembers that queue element until the worker reports that it has 0 queue elements, meaning it successfully completed the work item.'#13#10'Also note that under normal circumstaces the node will accept new paths from the worker, but in the case of non stable workers this is not done and the worker has to do all the sub paths it generated itself'#13#10#13#10'In the node screen you will be able to change the state of a worker'
+    Top = 198
+    Width = 280
+    BorderSpacing.Right = 3
+    Caption = 'Automatically trust stability of all new childnodes'
+    Checked = True
+    ParentShowHint = False
+    ShowHint = True
+    State = cbChecked
+    TabOrder = 9
+  end
+  object edt_child_password: TEdit
+    AnchorSideLeft.Control = lbl_password_parent
+    AnchorSideLeft.Side = asrBottom
+    AnchorSideTop.Control = cb_allow_children
+    AnchorSideTop.Side = asrBottom
+    Left = 82
+    Height = 23
+    Top = 175
+    Width = 143
+    BorderSpacing.Left = 8
+    EchoMode = emPassword
+    MaxLength = 16
+    PasswordChar = '*'
+    TabOrder = 10
+  end
+  object cb_allow_children: TCheckBox
+    AnchorSideLeft.Control = cb_allow_parents
+    AnchorSideTop.Control = edt_parent_password
+    AnchorSideTop.Side = asrBottom
+    Left = 14
+    Height = 19
+    Top = 156
+    Width = 190
+    Caption = 'Allow children to connect to me'
+    Checked = True
+    State = cbChecked
+    TabOrder = 11
+  end
+  object edt_connect_port: TEdit
+    AnchorSideLeft.Control = edt_connect_ip
+    AnchorSideLeft.Side = asrBottom
+    AnchorSideTop.Control = edt_connect_ip
+    Left = 174
+    Height = 23
+    Top = 259
+    Width = 69
+    BorderSpacing.Left = 5
+    Enabled = False
+    TabOrder = 12
+    Text = '52737'
+  end
+  object lblPort: TLabel
+    AnchorSideLeft.Control = edt_connect_port
+    AnchorSideTop.Control = cb_connect_to_other_node
+    AnchorSideTop.Side = asrBottom
+    Left = 174
+    Height = 15
+    Top = 244
+    Width = 22
+    Caption = 'Port'
+    Enabled = False
+    ParentColor = False
+  end
+  object edt_connect_password: TEdit
+    AnchorSideLeft.Control = edt_connect_port
+    AnchorSideLeft.Side = asrBottom
+    AnchorSideTop.Control = edt_connect_ip
+    Left = 248
+    Height = 23
+    Top = 259
+    Width = 109
+    BorderSpacing.Left = 5
+    BorderSpacing.Right = 8
+    EchoMode = emPassword
+    Enabled = False
+    OnChange = edt_connect_password_change
+    PasswordChar = '*'
+    TabOrder = 13
+  end
+  object edt_connect_ip: TEdit
+    AnchorSideLeft.Control = lbl_ip
+    AnchorSideTop.Control = lbl_ip
+    AnchorSideTop.Side = asrBottom
+    Left = 24
+    Height = 23
+    Top = 259
+    Width = 145
+    Enabled = False
+    TabOrder = 14
+    Text = '127.0.0.1'
+  end
+  object lbl_ip: TLabel
+    AnchorSideLeft.Control = lbl_password_child
+    AnchorSideTop.Control = cb_connect_to_other_node
+    AnchorSideTop.Side = asrBottom
+    Left = 24
+    Height = 15
+    Top = 244
+    Width = 10
+    Caption = 'IP'
+    Enabled = False
+    ParentColor = False
+  end
+  object cb_allow_parents: TCheckBox
+    AnchorSideLeft.Control = edtPort
+    AnchorSideTop.Control = edtPort
+    AnchorSideTop.Side = asrBottom
+    Left = 14
+    Height = 19
+    Top = 114
+    Width = 186
+    Caption = 'Allow parents to connect to me'
+    Checked = True
+    State = cbChecked
+    TabOrder = 15
+  end
+  object lbl_password_parent: TLabel
+    AnchorSideLeft.Control = cb_allow_parents
+    AnchorSideTop.Control = edt_parent_password
+    AnchorSideTop.Side = asrCenter
+    Left = 24
+    Height = 15
+    Top = 137
+    Width = 50
+    BorderSpacing.Left = 10
+    Caption = 'Password'
+    ParentColor = False
+  end
+  object lbl_password_child: TLabel
+    AnchorSideLeft.Control = lbl_password_parent
+    AnchorSideTop.Control = edt_child_password
+    AnchorSideTop.Side = asrCenter
+    Left = 24
+    Height = 15
+    Top = 179
+    Width = 50
+    Caption = 'Password'
+    ParentColor = False
+  end
+  object lbl_password: TLabel
+    AnchorSideLeft.Control = edt_connect_password
+    AnchorSideTop.Control = cb_connect_to_other_node
+    AnchorSideTop.Side = asrBottom
+    Left = 248
+    Height = 15
+    Top = 244
+    Width = 50
+    Caption = 'Password'
+    Enabled = False
+    ParentColor = False
+  end
+  object rb_connect_as_parent: TRadioButton
+    AnchorSideLeft.Control = cb_connect_to_other_node
+    AnchorSideLeft.Side = asrBottom
+    AnchorSideTop.Control = cb_connect_to_other_node
+    Left = 173
+    Height = 19
+    Top = 225
+    Width = 54
+    BorderSpacing.Left = 5
+    Caption = 'parent'
+    Enabled = False
+    TabOrder = 16
+  end
+  object rb_connect_as_child: TRadioButton
+    AnchorSideLeft.Control = rb_connect_as_parent
+    AnchorSideLeft.Side = asrBottom
+    AnchorSideTop.Control = cb_connect_to_other_node
+    Left = 230
+    Height = 19
+    Top = 225
+    Width = 46
+    BorderSpacing.Left = 3
+    Caption = 'child'
+    Checked = True
+    Enabled = False
+    TabOrder = 17
+    TabStop = True
+  end
+  object Button1: TButton
+    AnchorSideLeft.Control = edt_child_password
+    AnchorSideLeft.Side = asrBottom
+    AnchorSideTop.Control = edt_child_password
+    AnchorSideTop.Side = asrCenter
+    Left = 228
+    Height = 25
+    Top = 174
+    Width = 127
+    AutoSize = True
+    BorderSpacing.Left = 3
+    BorderSpacing.Right = 8
+    Caption = 'Setup trusted IP list'
+    TabOrder = 18
+    Visible = False
+  end
+  object cb_allow_temp_files: TCheckBox
+    AnchorSideLeft.Control = edt_max_time_to_scan
+    AnchorSideTop.Control = edt_max_time_to_scan
+    AnchorSideTop.Side = asrBottom
+    Left = 14
+    Height = 19
+    Hint = 'When checked it will save the scandata files it receives into temporary files on the harddisk'#13#10'If it''s unchecked these files will stay in memory in their original file format as well as their extracted format'#13#10#13#10'This can be useful when on a system with no disk access but lots of RAM'
+    Top = 369
+    Width = 134
+    Caption = 'Allow temp file usage'
+    Checked = True
+    ParentShowHint = False
+    ShowHint = True
+    State = cbChecked
+    TabOrder = 19
+  end
+  object Panel1: TPanel
+    AnchorSideLeft.Control = Owner
+    AnchorSideLeft.Side = asrCenter
+    AnchorSideTop.Control = cb_allow_temp_files
+    AnchorSideTop.Side = asrBottom
+    Left = 103
+    Height = 39
+    Top = 388
+    Width = 157
+    AutoSize = True
+    BevelOuter = bvNone
+    ClientHeight = 39
+    ClientWidth = 157
+    TabOrder = 20
+    object btnOK: TButton
+      AnchorSideLeft.Control = Panel1
+      AnchorSideTop.Control = Panel1
+      AnchorSideBottom.Side = asrBottom
+      Left = 0
+      Height = 25
+      Top = 8
+      Width = 75
+      AutoSize = True
+      BorderSpacing.Top = 8
+      BorderSpacing.Bottom = 6
+      Caption = 'Launch'
+      Constraints.MinWidth = 75
+      Default = True
+      OnClick = btnOKClick
+      TabOrder = 0
+    end
+    object btnCancel: TButton
+      AnchorSideLeft.Control = btnOK
+      AnchorSideLeft.Side = asrBottom
+      AnchorSideTop.Control = btnOK
+      AnchorSideBottom.Side = asrBottom
+      Left = 82
+      Height = 25
+      Top = 8
+      Width = 75
+      AutoSize = True
+      BorderSpacing.Left = 7
+      BorderSpacing.Bottom = 6
+      Cancel = True
+      Caption = 'Cancel'
+      Constraints.MinWidth = 75
+      ModalResult = 2
+      TabOrder = 1
+    end
+  end
+  object Panel2: TPanel
+    AnchorSideLeft.Control = Owner
+    AnchorSideTop.Control = Owner
+    Left = 14
+    Height = 38
+    Top = 0
+    Width = 80
+    AutoSize = True
+    BorderSpacing.Left = 14
+    BevelOuter = bvNone
+    ClientHeight = 38
+    ClientWidth = 80
+    TabOrder = 21
+    object lbl_thread_count: TLabel
+      AnchorSideLeft.Control = Panel2
+      AnchorSideTop.Control = Panel2
+      Left = 0
+      Height = 15
+      Top = 0
+      Width = 67
+      Caption = 'Threadcount'
+      ParentColor = False
+    end
+    object edt_thread_count: TEdit
+      AnchorSideLeft.Control = lbl_thread_count
+      AnchorSideTop.Control = lbl_thread_count
+      AnchorSideTop.Side = asrBottom
+      Left = 0
+      Height = 23
+      Hint = 'The number of threads to scan.'#13#10'Hint: Can be 0'
+      Top = 15
+      Width = 80
+      ParentShowHint = False
+      ShowHint = True
+      TabOrder = 0
+      Text = '0'
+    end
+  end
+end

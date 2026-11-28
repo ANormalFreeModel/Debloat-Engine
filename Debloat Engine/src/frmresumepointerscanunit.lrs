@@ -1,0 +1,137 @@
+LazarusResources.Add('tfrm_resume_pointerscan','FORMDATA',[
+  'TPF0'#23'tfrm_resume_pointerscan'#20'frmResumePointerscan'#4'Left'#3#248#1#6
+  +'Height'#3#140#0#3'Top'#3'_'#1#5'Width'#3#131#2#8'AutoSize'#9#7'Caption'#6#18
+  +'Resume pointerscan'#12'ClientHeight'#3#140#0#11'ClientWidth'#3#131#2#8'OnCr'
+  +'eate'#7#10'FormCreate'#9'OnDestroy'#7#11'FormDestroy'#6'OnShow'#7#8'FormSho'
+  +'w'#8'Position'#7#14'poScreenCenter'#10'LCLVersion'#6#7'2.0.0.4'#0#6'TPanel'
+  +#6'Panel1'#4'Left'#3#137#1#6'Height'#3#140#0#3'Top'#2#0#5'Width'#3#250#0#5'A'
+  +'lign'#7#8'alClient'#10'BevelOuter'#7#6'bvNone'#12'ClientHeight'#3#140#0#11
+  +'ClientWidth'#3#250#0#8'TabOrder'#2#0#8'OnResize'#7#13'panel1_resize'#0#6'TL'
+  +'abel'#6'Label1'#4'Left'#2#0#6'Height'#2#15#3'Top'#2#0#5'Width'#3#250#0#5'Al'
+  +'ign'#7#5'alTop'#7'Caption'#6#18'Rescan pointermaps'#11'ParentColor'#8#0#0#9
+  +'TListView'#9'ListView1'#4'Left'#2#0#6'Height'#2'}'#3'Top'#2#15#5'Width'#3
+  +#250#0#5'Align'#7#8'alClient'#7'Columns'#14#1#7'Caption'#6#8'Filename'#8'Min'
+  +'Width'#2'd'#5'Width'#2'd'#0#1#9'Alignment'#7#8'taCenter'#7'Caption'#6#7'Add'
+  +'ress'#5'Width'#2'P'#0#1#9'Alignment'#7#8'taCenter'#8'AutoSize'#9#7'Caption'
+  +#6#5'Found'#5'Width'#2'1'#0#0#9'PopupMenu'#7#15'pm_rescan_files'#8'ReadOnly'
+  +#9#9'RowSelect'#9#8'TabOrder'#2#0#9'ViewStyle'#7#8'vsReport'#10'OnDblClick'#7
+  +#17'ListView1DblClick'#0#0#0#6'TPanel'#6'Panel2'#4'Left'#2#0#6'Height'#3#140
+  +#0#3'Top'#2#0#5'Width'#3#137#1#5'Align'#7#6'alLeft'#8'AutoSize'#9#10'BevelOu'
+  +'ter'#7#6'bvNone'#12'ClientHeight'#3#140#0#11'ClientWidth'#3#137#1#8'TabOrde'
+  +'r'#2#1#0#9'TCheckBox'#23'cb_distributed_scanning'#22'AnchorSideLeft.Control'
+  +#7#6'Label9'#21'AnchorSideTop.Control'#7#16'edt_thread_count'#18'AnchorSideT'
+  +'op.Side'#7#9'asrBottom'#4'Left'#2#8#6'Height'#2#19#4'Hint'#6'dOpens a port '
+  +'that other systems running the pointerscanner can connect to and help out w'
+  +'ith the scan'#3'Top'#2#26#5'Width'#3#161#0#7'Caption'#6#26'Allow distribute'
+  +'d scanning'#8'OnChange'#7#30'cb_distributed_scanning_change'#14'ParentShowH'
+  +'int'#8#8'ShowHint'#9#8'TabOrder'#2#0#0#0#5'TEdit'#20'edt_distributed_port'
+  +#22'AnchorSideLeft.Control'#7#7'lblPort'#19'AnchorSideLeft.Side'#7#9'asrBott'
+  +'om'#21'AnchorSideTop.Control'#7#23'cb_distributed_scanning'#18'AnchorSideTo'
+  +'p.Side'#7#9'asrBottom'#4'Left'#2'1'#6'Height'#2#23#3'Top'#2'-'#5'Width'#2'g'
+  +#8'TabOrder'#2#1#4'Text'#6#5'52737'#0#0#6'TLabel'#7'lblPort'#22'AnchorSideLe'
+  +'ft.Control'#7#23'cb_distributed_scanning'#21'AnchorSideTop.Control'#7#23'cb'
+  +'_distributed_scanning'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#24#6
+  +'Height'#2#15#3'Top'#2'0'#5'Width'#2#25#18'BorderSpacing.Left'#2#16#17'Borde'
+  +'rSpacing.Top'#2#3#7'Caption'#6#5'Port:'#11'ParentColor'#8#0#0#9'TCheckBox'
+  +#12'cb_broadcast'#22'AnchorSideLeft.Control'#7#7'lblPort'#21'AnchorSideTop.C'
+  +'ontrol'#7#20'edt_distributed_port'#18'AnchorSideTop.Side'#7#9'asrBottom'#4
+  +'Left'#2#24#6'Height'#2#19#4'Hint'#12#10#1#0#0'When checked will send a broa'
+  +'dcast message on the local network which will tell pointer scanner systems '
+  +'to join this scan if they are set to auto join'#13#10#13#10'You can use "Se'
+  +'tup specific IP''s to notify" to notify systems of this scan that are outsi'
+  +'de of the local network'#3'Top'#2'D'#5'Width'#3#192#0#7'Caption'#6'!Broadca'
+  +'st that a scan has started'#7'Enabled'#8#14'ParentShowHint'#8#8'ShowHint'#9
+  +#8'TabOrder'#2#2#0#0#7'TButton'#24'btn_notify_specific_i_ps'#22'AnchorSideLe'
+  +'ft.Control'#7#12'cb_broadcast'#19'AnchorSideLeft.Side'#7#9'asrBottom'#21'An'
+  +'chorSideTop.Control'#7#12'cb_broadcast'#18'AnchorSideTop.Side'#7#9'asrCente'
+  +'r'#4'Left'#3#220#0#6'Height'#2#25#3'Top'#2'A'#5'Width'#3#168#0#8'AutoSize'#9
+  +#18'BorderSpacing.Left'#2#4#19'BorderSpacing.Right'#2#5#7'Caption'#6#29'Setu'
+  +'p specific IP''s to notify'#21'Constraints.MinHeight'#2#25#7'Enabled'#8#7'O'
+  +'nClick'#7#30'btn_notify_specific_i_ps_click'#8'TabOrder'#2#3#0#0#9'TComboBo'
+  +'x'#9'ComboBox1'#22'AnchorSideLeft.Control'#7#16'edt_thread_count'#19'Anchor'
+  +'SideLeft.Side'#7#9'asrBottom'#21'AnchorSideTop.Control'#7#16'edt_thread_cou'
+  +'nt'#18'AnchorSideTop.Side'#7#9'asrCenter'#4'Left'#3#235#0#6'Height'#2#23#3
+  +'Top'#2#3#5'Width'#3#140#0#18'BorderSpacing.Left'#2#4#19'BorderSpacing.Right'
+  +#2#5#10'ItemHeight'#2#15#9'ItemIndex'#2#3#13'Items.Strings'#1#6#4'Idle'#6#6
+  +'Lowest'#6#5'Lower'#6#6'Normal'#6#6'Higher'#6#7'Highest'#6#12'TimeCritical'#0
+  +#5'Style'#7#14'csDropDownList'#8'TabOrder'#2#4#4'Text'#6#6'Normal'#0#0#5'TEd'
+  +'it'#16'edt_thread_count'#22'AnchorSideLeft.Control'#7#6'Label9'#19'AnchorSi'
+  +'deLeft.Side'#7#9'asrBottom'#21'AnchorSideTop.Control'#7#6'Panel2'#20'Anchor'
+  +'SideRight.Side'#7#9'asrBottom'#4'Left'#3#134#0#6'Height'#2#23#3'Top'#2#3#5
+  +'Width'#2'a'#17'BorderSpacing.Top'#2#3#8'TabOrder'#2#5#4'Text'#6#1'2'#0#0#6
+  +'TLabel'#6'Label9'#22'AnchorSideLeft.Control'#7#6'Panel2'#21'AnchorSideTop.C'
+  +'ontrol'#7#16'edt_thread_count'#18'AnchorSideTop.Side'#7#9'asrCenter'#23'Anc'
+  +'horSideRight.Control'#7#16'edt_thread_count'#4'Left'#2#8#6'Height'#2#15#3'T'
+  +'op'#2#7#5'Width'#2'~'#18'BorderSpacing.Left'#2#8#7'Caption'#6#24'Nr of thre'
+  ,'ads scanning: '#11'ParentColor'#8#0#0#6'TPanel'#6'Panel3'#22'AnchorSideLeft'
+  +'.Control'#7#6'Panel2'#19'AnchorSideLeft.Side'#7#9'asrCenter'#21'AnchorSideT'
+  +'op.Control'#7#24'btn_notify_specific_i_ps'#18'AnchorSideTop.Side'#7#9'asrBo'
+  +'ttom'#4'Left'#3#128#0#6'Height'#2#25#3'Top'#2'b'#5'Width'#3#137#0#8'AutoSiz'
+  +'e'#9#17'BorderSpacing.Top'#2#8#20'BorderSpacing.Bottom'#2#8#10'BevelOuter'#7
+  +#6'bvNone'#12'ClientHeight'#2#25#11'ClientWidth'#3#137#0#8'TabOrder'#2#6#0#7
+  +'TButton'#7'Button1'#22'AnchorSideLeft.Control'#7#6'Panel3'#21'AnchorSideTop'
+  +'.Control'#7#6'Panel3'#4'Left'#2#0#6'Height'#2#25#3'Top'#2#0#5'Width'#2'D'#8
+  +'AutoSize'#9#7'Caption'#6#6'Resume'#21'Constraints.MinHeight'#2#25#7'Default'
+  +#9#7'OnClick'#7#12'Button1Click'#8'TabOrder'#2#0#0#0#7'TButton'#7'Button2'#22
+  +'AnchorSideLeft.Control'#7#7'Button1'#19'AnchorSideLeft.Side'#7#9'asrBottom'
+  +#21'AnchorSideTop.Control'#7#7'Button1'#4'Left'#2'K'#6'Height'#2#25#3'Top'#2
+  +#0#5'Width'#2'>'#8'AutoSize'#9#18'BorderSpacing.Left'#2#7#6'Cancel'#9#7'Capt'
+  +'ion'#6#6'Cancel'#21'Constraints.MinHeight'#2#25#11'ModalResult'#2#2#8'TabOr'
+  +'der'#2#1#0#0#0#0#10'TPopupMenu'#15'pm_rescan_files'#6'Images'#7#14'rps_imag'
+  +'e_list'#4'left'#3#192#1#3'top'#2'H'#0#9'TMenuItem'#9'MenuItem1'#7'Caption'#6
+  +#14'Add pointermap'#10'ImageIndex'#2#0#7'OnClick'#7#14'MenuItem1Click'#0#0#0
+  +#11'TOpenDialog'#18'od_load_pointermap'#10'DefaultExt'#6#9'.scandata'#6'Filt'
+  +'er'#6':All files (*.*)|*.*|scandata files (*.scandata)|*.scandata'#11'Filte'
+  +'rIndex'#2#2#7'Options'#11#15'ofFileMustExist'#14'ofEnableSizing'#12'ofViewD'
+  +'etail'#0#4'left'#3'<'#1#3'top'#2'$'#0#0#10'TImageList'#14'rps_image_list'#4
+  +'left'#3#28#2#3'top'#2'E'#6'Bitmap'#10#14#4#0#0'Li'#1#0#0#0#16#0#0#0#16#0#0#0
+  +#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255
+  +#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255
+  +#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0
+  +#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255
+  +#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255
+  +#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0
+  +#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255
+  +#255#255#0#255#244#233#14#255#166'L'#224#255#166'L'#224#255#244#233#14#255
+  +#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255
+  +#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0
+  +#255#255#255#0#255#243#230#16#255#153'3'#255#255#153'3'#255#255#243#230#16
+  +#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255
+  +#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255
+  +#255#0#255#255#255#0#255#243#230#16#255#153'3'#255#255#153'3'#255#255#243#230
+  +#16#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255
+  +#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255
+  +#255#0#255#255#255#0#255#243#230#16#255#153'3'#255#255#153'3'#255#255#243#230
+  +#16#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255
+  +#255#255#0#255#255#255#0#255#255#255#0#255#244#233#14#255#243#230#16#255#243
+  +#230#16#255#243#230#16#255#231#208#31#255#153'3'#255#255#153'3'#255#255#231
+  +#208#31#255#243#230#16#255#243#230#16#255#243#230#16#255#244#233#14#255#255
+  +#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#166'L'#224#255#153'3'
+  +#255#255#153'3'#255#255#153'3'#255#255#153'3'#255#255#153'3'#255#255#153'3'
+  +#255#255#153'3'#255#255#153'3'#255#255#153'3'#255#255#153'3'#255#255#166'L'
+  +#224#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#166'L'#224
+  +#255#153'3'#255#255#153'3'#255#255#153'3'#255#255#153'3'#255#255#153'3'#255
+  +#255#153'3'#255#255#153'3'#255#255#153'3'#255#255#153'3'#255#255#153'3'#255
+  +#255#166'L'#224#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255
+  +#244#233#14#255#243#230#16#255#243#230#16#255#243#230#16#255#231#208#31#255
+  +#153'3'#255#255#153'3'#255#255#231#208#31#255#243#230#16#255#243#230#16#255
+  +#243#230#16#255#244#233#14#255#255#255#0#255#255#255#0#255#255#255#0#255#255
+  +#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#243#230#16
+  +#255#153'3'#255#255#153'3'#255#255#243#230#16#255#255#255#0#255#255#255#0#255
+  +#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255
+  +#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#243#230#16
+  +#255#153'3'#255#255#153'3'#255#255#243#230#16#255#255#255#0#255#255#255#0#255
+  +#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255
+  +#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#243#230#16
+  +#255#153'3'#255#255#153'3'#255#255#243#230#16#255#255#255#0#255#255#255#0#255
+  +#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255
+  +#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#244#233#14
+  +#255#166'L'#224#255#166'L'#224#255#244#233#14#255#255#255#0#255#255#255#0#255
+  ,#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255
+  +#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0
+  +#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255
+  +#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255
+  +#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0
+  +#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#255
+  +#255#255#0#255#255#255#0#255#255#255#0#255#255#255#0#0#0#0
+]);

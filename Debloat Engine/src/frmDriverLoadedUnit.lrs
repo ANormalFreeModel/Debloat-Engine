@@ -1,0 +1,14 @@
+LazarusResources.Add('tfrm_driver_loaded','FORMDATA',[
+  'TPF0'#18'tfrm_driver_loaded'#17'frm_driver_loaded'#4'Left'#3#29#2#6'Height'#2
+  +'<'#3'Top'#3'7'#1#5'Width'#3#164#1#10'AlphaBlend'#9#8'AutoSize'#9#11'BorderS'
+  +'tyle'#7#6'bsNone'#12'ClientHeight'#2'<'#11'ClientWidth'#3#164#1#9'FormStyle'
+  +#7#17'fsSystemStayOnTop'#6'OnShow'#7#8'FormShow'#10'LCLVersion'#6#7'1.6.0.4'
+  +#0#6'TLabel'#6'Label1'#22'AnchorSideLeft.Control'#7#5'Owner'#21'AnchorSideTo'
+  +'p.Control'#7#5'Owner'#4'Left'#2#0#6'Height'#2'7'#3'Top'#2#0#5'Width'#3'l'#1
+  +#7'Caption'#6#12'DBK64 LOADED'#12'Font.CharSet'#7#12'ANSI_CHARSET'#11'Font.H'
+  +'eight'#2#208#9'Font.Name'#6#5'Arial'#10'Font.Pitch'#7#10'fpVariable'#12'Fon'
+  +'t.Quality'#7#7'fqDraft'#11'ParentColor'#8#10'ParentFont'#8#0#0#6'TTimer'#6
+  +'Timer1'#7'Enabled'#8#8'Interval'#2#20#7'OnTimer'#7#11'Timer1Timer'#4'left'#2
+  +'X'#3'top'#2'['#0#0#6'TTimer'#6'Timer2'#8'Interval'#3#250#0#7'OnTimer'#7#12
+  +'timer2_timer'#4'left'#3#152#0#3'top'#2'-'#0#0#0
+]);

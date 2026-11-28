@@ -1,0 +1,26 @@
+LazarusResources.Add('t_call_or_all_dialog','FORMDATA',[
+  'TPF0'#20't_call_or_all_dialog'#15'CallOrAllDialog'#4'Left'#3#211#2#6'Height'
+  +#2'N'#3'Top'#3'w'#1#5'Width'#3'9'#1#8'AutoSize'#9#11'BorderStyle'#7#8'bsDial'
+  +'og'#7'Caption'#6#11'Code Filter'#12'ClientHeight'#2'N'#11'ClientWidth'#3'9'
+  +#1#8'Position'#7#17'poOwnerFormCenter'#10'LCLVersion'#6#7'2.0.6.0'#0#6'TLabe'
+  +'l'#6'Label1'#22'AnchorSideLeft.Control'#7#5'Owner'#21'AnchorSideTop.Control'
+  +#7#5'Owner'#4'Left'#2#10#6'Height'#2#15#3'Top'#2#10#5'Width'#3#15#1#9'Alignm'
+  +'ent'#7#8'taCenter'#18'BorderSpacing.Left'#2#10#17'BorderSpacing.Top'#2#10#19
+  +'BorderSpacing.Right'#2#10#7'Caption'#6'8Load all instructions into the list'
+  +' or just the CALL''s ?'#11'ParentColor'#8#8'WordWrap'#9#0#0#6'TPanel'#6'Pan'
+  +'el1'#22'AnchorSideLeft.Control'#7#6'Label1'#19'AnchorSideLeft.Side'#7#9'asr'
+  +'Center'#21'AnchorSideTop.Control'#7#6'Label1'#18'AnchorSideTop.Side'#7#9'as'
+  +'rBottom'#4'Left'#2'&'#6'Height'#2#25#3'Top'#2#30#5'Width'#3#214#0#8'AutoSiz'
+  +'e'#9#18'BorderSpacing.Left'#2#8#17'BorderSpacing.Top'#2#5#20'BorderSpacing.'
+  +'Bottom'#2#8#10'BevelOuter'#7#6'bvNone'#29'ChildSizing.HorizontalSpacing'#2
+  +#16#29'ChildSizing.EnlargeHorizontal'#7#24'crsHomogenousSpaceResize'#18'Chil'
+  +'dSizing.Layout'#7#29'cclLeftToRightThenTopToBottom'#27'ChildSizing.Controls'
+  +'PerLine'#2#3#12'ClientHeight'#2#25#11'ClientWidth'#3#214#0#8'TabOrder'#2#0#0
+  +#7'TButton'#7'Button1'#4'Left'#2#0#6'Height'#2#25#3'Top'#2#0#5'Width'#2'('#8
+  +'AutoSize'#9#7'Caption'#6#3'All'#11'ModalResult'#2#8#8'TabOrder'#2#0#0#0#7'T'
+  +'Button'#7'Button2'#4'Left'#2'8'#6'Height'#2#25#3'Top'#2#0#5'Width'#2'P'#8'A'
+  +'utoSize'#9#7'Caption'#6#11'Call''s only'#7'Default'#9#11'ModalResult'#2#9#8
+  +'TabOrder'#2#1#0#0#7'TButton'#7'Button3'#4'Left'#3#152#0#6'Height'#2#25#3'To'
+  +'p'#2#0#5'Width'#2'>'#6'Cancel'#9#7'Caption'#6#6'Cancel'#11'ModalResult'#2#2
+  +#8'TabOrder'#2#2#0#0#0#0
+]);

@@ -1,0 +1,34 @@
+LazarusResources.Add('tfrm_struct_pointer_rescan','FORMDATA',[
+  'TPF0'#26'tfrm_struct_pointer_rescan'#25'frm_struct_pointer_rescan'#4'Left'#3
+  +']'#1#6'Height'#3'='#1#3'Top'#3#142#0#5'Width'#3#11#1#7'Caption'#6#6'Rescan'
+  +#12'ClientHeight'#3'='#1#11'ClientWidth'#3#11#1#8'Position'#7#14'poScreenCen'
+  +'ter'#10'LCLVersion'#6#6'0.9.31'#0#12'TRadioButton'#20'rb_must_be_different'
+  +#4'Left'#2#8#6'Height'#2#19#3'Top'#3#232#0#5'Width'#2'o'#7'Caption'#6#17'Mus'
+  +'t be different'#7'Enabled'#8#8'TabOrder'#2#0#0#0#12'TRadioButton'#15'rb_mus'
+  +'t_be_same'#4'Left'#2#8#6'Height'#2#19#3'Top'#3#0#1#5'Width'#2'r'#7'Caption'
+  +#6#16'Must be the same'#8'TabOrder'#2#1#0#0#7'TButton'#7'Button1'#4'Left'#2
+  +'8'#6'Height'#2#25#3'Top'#3' '#1#5'Width'#2'K'#7'Caption'#6#6'Rescan'#7'Defa'
+  +'ult'#9#11'ModalResult'#2#1#8'TabOrder'#2#2#0#0#9'TCheckBox'#17'cb_case_sens'
+  +'itive'#4'Left'#2#8#6'Height'#2#19#3'Top'#3#136#0#5'Width'#2']'#7'Caption'#6
+  +#14'Case sensitive'#8'TabOrder'#2#3#0#0#9'TCheckBox'#16'cb_must_be_start'#4
+  +'Left'#2#8#6'Height'#2#19#3'Top'#3#152#0#5'Width'#3#202#0#7'Caption'#6'#Must'
+  +' start with the provided string'#8'TabOrder'#2#4#0#0#5'TEdit'#11'edt_reg_ex'
+  +'p'#4'Left'#2#8#6'Height'#2#23#3'Top'#3#176#0#5'Width'#3#248#0#8'TabOrder'#2
+  +#5#0#0#12'TRadioButton'#17'rb_diff_dont_care'#4'Left'#2#8#6'Height'#2#19#3'T'
+  +'op'#3#208#0#5'Width'#3#148#0#7'Caption'#6#25'Don''t care for difference'#7
+  +'Checked'#9#7'Enabled'#8#8'TabOrder'#2#6#7'TabStop'#9#0#0#7'TButton'#7'Butto'
+  +'n2'#4'Left'#3#136#0#6'Height'#2#25#3'Top'#3' '#1#5'Width'#2'K'#6'Cancel'#9#7
+  +'Caption'#6#6'Cancel'#11'ModalResult'#2#2#8'TabOrder'#2#7#0#0#9'TCheckBox'#19
+  +'cb_pointer_in_range'#4'Left'#2#8#6'Height'#2#19#3'Top'#2'('#5'Width'#3#150#0
+  +#7'Caption'#6#24'Pointer must be in range'#8'OnChange'#7#26'cb_pointer_in_ra'
+  +'nge_change'#8'TabOrder'#2#8#0#0#5'TEdit'#17'edt_pointer_start'#4'Left'#2#8#6
+  +'Height'#2#23#3'Top'#2'>'#5'Width'#3#155#0#7'Enabled'#8#8'TabOrder'#2#9#0#0#6
+  +'TLabel'#7'lbl_and'#4'Left'#2#9#6'Height'#2#16#3'Top'#2'V'#5'Width'#2#21#7'C'
+  +'aption'#6#3'and'#7'Enabled'#8#11'ParentColor'#8#0#0#5'TEdit'#16'edt_pointer'
+  +'_stop'#4'Left'#2#8#6'Height'#2#23#3'Top'#2'f'#5'Width'#3#155#0#7'Enabled'#8
+  +#8'TabOrder'#2#10#0#0#9'TComboBox'#10'combo_type'#4'Left'#2#8#6'Height'#2#23
+  +#3'Top'#2#8#5'Width'#3#155#0#10'ItemHeight'#2#15#9'ItemIndex'#2#0#13'Items.S'
+  +'trings'#1#6#6'String'#6#6'1 Byte'#6#7'2 Bytes'#6#7'4 Bytes'#6#7'8 Bytes'#6#5
+  +'Float'#6#6'Double'#6#13'Pointer (hex)'#0#8'OnChange'#7#17'combo_type_change'
+  +#5'Style'#7#14'csDropDownList'#8'TabOrder'#2#11#4'Text'#6#6'String'#0#0#0
+]);

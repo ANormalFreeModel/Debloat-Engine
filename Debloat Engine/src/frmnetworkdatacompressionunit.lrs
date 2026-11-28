@@ -1,0 +1,28 @@
+LazarusResources.Add('tfrm_network_data_compression','FORMDATA',[
+  'TPF0'#29'tfrm_network_data_compression'#28'frm_network_data_compression'#4'L'
+  +'eft'#3#167#2#6'Height'#3#235#0#3'Top'#3#228#0#5'Width'#3'F'#1#7'Caption'#6
+  +#17'Compression level'#12'ClientHeight'#3#235#0#11'ClientWidth'#3'F'#1#6'OnS'
+  +'how'#7#8'FormShow'#8'Position'#7#14'poScreenCenter'#10'LCLVersion'#6#7'2.2.'
+  +'2.0'#0#6'TLabel'#6'Label1'#4'Left'#2#0#6'Height'#2'<'#3'Top'#2#0#5'Width'#3
+  +'F'#1#5'Align'#7#5'alTop'#9'Alignment'#7#8'taCenter'#7'Caption'#6#155'Change'
+  +' the compression level you wish to use when transferring/receiving memory.'
+  +#13#10'Pick a good balance between cpu power of the device and network bandw'
+  +'idth'#11'ParentColor'#8#8'WordWrap'#9#0#0#9'TTrackBar'#20'tb_compression_le'
+  +'vel'#22'AnchorSideLeft.Control'#7#6'Label1'#19'AnchorSideLeft.Side'#7#9'asr'
+  +'Center'#21'AnchorSideTop.Control'#7#6'Label1'#18'AnchorSideTop.Side'#7#9'as'
+  +'rBottom'#24'AnchorSideBottom.Control'#7#5'Owner'#21'AnchorSideBottom.Side'#7
+  +#9'asrBottom'#4'Left'#3#150#0#6'Height'#3#175#0#3'Top'#2'<'#5'Width'#2#27#3
+  +'Max'#2#9#8'OnChange'#7#27'tb_compression_level_change'#11'Orientation'#7#10
+  +'trVertical'#8'Position'#2#1#8'Reversed'#9#7'Anchors'#11#5'akTop'#6'akLeft'#8
+  +'akBottom'#0#8'TabOrder'#2#0#0#0#6'TLabel'#8'lbl_none'#22'AnchorSideLeft.Con'
+  +'trol'#7#20'tb_compression_level'#19'AnchorSideLeft.Side'#7#9'asrBottom'#24
+  +'AnchorSideBottom.Control'#7#20'tb_compression_level'#21'AnchorSideBottom.Si'
+  +'de'#7#9'asrBottom'#4'Left'#3#181#0#6'Height'#2#15#3'Top'#3#216#0#5'Width'#2
+  +'Y'#7'Anchors'#11#6'akLeft'#8'akBottom'#0#18'BorderSpacing.Left'#2#4#20'Bord'
+  +'erSpacing.Bottom'#2#4#7'Caption'#6#14'No Compression'#11'ParentColor'#8#0#0
+  +#6'TLabel'#19'lbl_max_compression'#22'AnchorSideLeft.Control'#7#20'tb_compre'
+  +'ssion_level'#19'AnchorSideLeft.Side'#7#9'asrBottom'#21'AnchorSideTop.Contro'
+  +'l'#7#20'tb_compression_level'#4'Left'#3#181#0#6'Height'#2#15#3'Top'#2'@'#5
+  +'Width'#2'`'#18'BorderSpacing.Left'#2#4#17'BorderSpacing.Top'#2#4#7'Caption'
+  +#6#15'Max Compression'#11'ParentColor'#8#0#0#0
+]);

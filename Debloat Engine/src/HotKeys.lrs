@@ -1,0 +1,245 @@
+LazarusResources.Add('t_hot_key_form','FORMDATA',[
+  'TPF0'#14't_hot_key_form'#10'HotKeyForm'#4'Left'#3#15#2#6'Height'#3#220#1#3'T'
+  +'op'#3#193#0#5'Width'#3#216#2#8'AutoSize'#9#11'BorderIcons'#11#0#7'Caption'#6
+  +#17'Set/Change hotkey'#12'ClientHeight'#3#220#1#11'ClientWidth'#3#216#2#13'D'
+  +'esignTimePPI'#2'x'#7'OnClose'#7#9'FormClose'#8'OnCreate'#7#10'FormCreate'#10
+  +'OnShortCut'#7#14'form_short_cut'#6'OnShow'#7#8'FormShow'#8'Position'#7#14'p'
+  +'oScreenCenter'#10'LCLVersion'#6#7'2.2.4.0'#0#9'TListView'#9'ListView1'#4'Le'
+  +'ft'#2#0#6'Height'#3#201#0#3'Top'#2#0#5'Width'#3#216#2#5'Align'#7#8'alClient'
+  +#19'AutoWidthLastColumn'#9#10'Checkboxes'#9#7'Columns'#14#1#7'Caption'#6#6'H'
+  +'otkey'#8'MinWidth'#2#1#5'Width'#3#150#0#0#1#7'Caption'#6#9'On Hotkey'#8'Min'
+  +'Width'#2#1#5'Width'#3#188#0#0#1#7'Caption'#6#5'Value'#8'MinWidth'#2#1#5'Wid'
+  +'th'#2'd'#0#1#7'Caption'#6#11'Description'#5'Width'#3#30#1#0#0#13'HideSelect'
+  +'ion'#8#9'PopupMenu'#7#13'pm_hotkeylist'#8'ReadOnly'#9#9'RowSelect'#9#8'TabO'
+  +'rder'#2#0#9'ViewStyle'#7#8'vsReport'#10'OnDblClick'#7#17'ListView1DblClick'
+  +#13'OnItemChecked'#7#23'list_view1_item_checked'#12'OnSelectItem'#7#19'ListV'
+  +'iew1SelectItem'#0#0#6'TPanel'#6'Panel1'#4'Left'#2#0#6'Height'#3#19#1#3'Top'
+  +#3#201#0#5'Width'#3#216#2#5'Align'#7#8'alBottom'#8'AutoSize'#9#12'ClientHeig'
+  +'ht'#3#19#1#11'ClientWidth'#3#216#2#8'TabOrder'#2#1#0#12'TPageControl'#12'Pa'
+  +'geControl1'#4'Left'#2#1#6'Height'#3#233#0#3'Top'#2#1#5'Width'#3#214#2#10'Ac'
+  +'tivePage'#7#9'TabSheet2'#5'Align'#7#8'alClient'#8'ShowTabs'#8#8'TabIndex'#2
+  +#1#8'TabOrder'#2#0#0#9'TTabSheet'#9'TabSheet1'#7'Caption'#6#9'TabSheet1'#12
+  +'ClientHeight'#3#225#0#11'ClientWidth'#3#206#2#0#7'TButton'#17'btn_create_ho'
+  +'tkey'#22'AnchorSideLeft.Control'#7#9'TabSheet1'#21'AnchorSideTop.Control'#7
+  +#9'TabSheet1'#4'Left'#2#5#6'Height'#2#30#3'Top'#2#2#5'Width'#2'u'#8'AutoSize'
+  +#9#18'BorderSpacing.Left'#2#5#17'BorderSpacing.Top'#2#2#7'Caption'#6#13'Crea'
+  +'te hotkey'#7'OnClick'#7#23'btn_create_hotkey_click'#8'TabOrder'#2#0#0#0#7'T'
+  +'Button'#15'btn_edit_hotkey'#22'AnchorSideLeft.Control'#7#17'btn_create_hotk'
+  +'ey'#19'AnchorSideLeft.Side'#7#9'asrBottom'#21'AnchorSideTop.Control'#7#17'b'
+  +'tn_create_hotkey'#4'Left'#3#131#0#6'Height'#2#30#3'Top'#2#2#5'Width'#2'g'#8
+  +'AutoSize'#9#18'BorderSpacing.Left'#2#9#7'Caption'#6#11'Edit Hotkey'#7'Enabl'
+  +'ed'#8#7'OnClick'#7#21'btn_edit_hotkey_click'#8'TabOrder'#2#1#0#0#0#9'TTabSh'
+  +'eet'#9'TabSheet2'#7'Caption'#6#9'TabSheet2'#12'ClientHeight'#3#225#0#11'Cli'
+  +'entWidth'#3#206#2#0#7'TButton'#8'btnApply'#22'AnchorSideLeft.Control'#7#6'P'
+  +'anel3'#21'AnchorSideTop.Control'#7#6'Panel3'#18'AnchorSideTop.Side'#7#9'asr'
+  +'Bottom'#4'Left'#2#0#6'Height'#2#30#3'Top'#3#193#0#5'Width'#2'^'#8'AutoSize'
+  +#9#17'BorderSpacing.Top'#2#5#20'BorderSpacing.Bottom'#2#2#7'Caption'#6#5'App'
+  +'ly'#20'Constraints.MinWidth'#2'^'#7'OnClick'#7#13'btnApplyClick'#8'TabOrder'
+  +#2#0#0#0#7'TButton'#9'btnCancel'#22'AnchorSideLeft.Control'#7#8'btnApply'#19
+  +'AnchorSideLeft.Side'#7#9'asrBottom'#21'AnchorSideTop.Control'#7#8'btnApply'
+  +#4'Left'#2'`'#6'Height'#2#30#3'Top'#3#193#0#5'Width'#2'^'#8'AutoSize'#9#18'B'
+  +'orderSpacing.Left'#2#2#20'BorderSpacing.Bottom'#2#2#7'Caption'#6#6'Cancel'
+  +#20'Constraints.MinWidth'#2'^'#7'OnClick'#7#16'btn_cancel_click'#8'TabOrder'
+  +#2#1#0#0#6'TPanel'#6'Panel3'#22'AnchorSideLeft.Control'#7#9'TabSheet2'#21'An'
+  +'chorSideTop.Control'#7#9'TabSheet2'#4'Left'#2#0#6'Height'#3#188#0#3'Top'#2#0
+  +#5'Width'#3'g'#1#8'AutoSize'#9#10'BevelOuter'#7#6'bvNone'#12'ClientHeight'#3
+  +#188#0#11'ClientWidth'#3'g'#1#8'TabOrder'#2#2#0#6'TLabel'#6'Label1'#22'Ancho'
+  +'rSideLeft.Control'#7#6'Panel3'#21'AnchorSideTop.Control'#7#6'Panel3'#4'Left'
+  +#2#5#6'Height'#2#20#3'Top'#2#2#5'Width'#3#28#1#18'BorderSpacing.Left'#2#5#17
+  +'BorderSpacing.Top'#2#2#7'Caption'#6'+Type the keys you want to set the hotk'
+  +'ey to'#11'ParentColor'#8#0#0#5'TEdit'#10'edt_hotkey'#22'AnchorSideLeft.Cont'
+  +'rol'#7#6'Label1'#21'AnchorSideTop.Control'#7#6'Label1'#18'AnchorSideTop.Sid'
+  +'e'#7#9'asrBottom'#4'Left'#2#5#6'Height'#2#28#3'Top'#2#24#5'Width'#3'&'#1#17
+  +'BorderSpacing.Top'#2#2#9'OnKeyDown'#7#19'edt_hotkey_key_down'#11'OnMouseDow'
+  +'n'#7#21'edt_hotkey_mouse_down'#8'ReadOnly'#9#8'TabOrder'#2#0#0#0#7'TButton'
+  +#7'Button2'#22'AnchorSideLeft.Control'#7#10'edt_hotkey'#19'AnchorSideLeft.Si'
+  +'de'#7#9'asrBottom'#21'AnchorSideTop.Control'#7#10'edt_hotkey'#24'AnchorSide'
+  +'Bottom.Control'#7#10'edt_hotkey'#21'AnchorSideBottom.Side'#7#9'asrBottom'#4
+  +'Left'#3'+'#1#6'Height'#2#28#3'Top'#2#24#5'Width'#2'<'#7'Anchors'#11#5'akTop'
+  +#6'akLeft'#8'akBottom'#0#8'AutoSize'#9#7'Caption'#6#5'Clear'#7'OnClick'#7#13
+  +'button2_click'#8'TabOrder'#2#1#0#0#9'TComboBox'#18'cb_freezedirection'#22'A'
+  +'nchorSideLeft.Control'#7#6'Label1'#21'AnchorSideTop.Control'#7#10'edt_hotke'
+  +'y'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#5#6'Height'#2#28#3'Top'#2
+  +'6'#5'Width'#3#181#0#17'BorderSpacing.Top'#2#2#10'ItemHeight'#2#20#9'ItemInd'
+  +'ex'#2#0#13'Items.Strings'#1#6#13'Toggle freeze'#6' Toggle freeze and allow '
+  +'increase'#6' Toggle freeze and allow decrease'#6#13'Set value to:'#6#20'Dec'
+  ,'rease value with:'#6#20'Increase value with:'#0#8'OnSelect'#7#25'cb_freezed'
+  +'irection_select'#5'Style'#7#14'csDropDownList'#8'TabOrder'#2#2#4'Text'#6#13
+  +'Toggle freeze'#0#0#5'TEdit'#16'edt_freeze_value'#22'AnchorSideLeft.Control'
+  +#7#6'Label1'#21'AnchorSideTop.Control'#7#18'cb_only_while_down'#18'AnchorSid'
+  +'eTop.Side'#7#9'asrBottom'#23'AnchorSideRight.Control'#7#10'edt_hotkey'#20'A'
+  +'nchorSideRight.Side'#7#9'asrBottom'#4'Left'#2#5#6'Height'#2#28#3'Top'#2'l'#5
+  +'Width'#3'&'#1#7'Anchors'#11#5'akTop'#6'akLeft'#7'akRight'#0#17'BorderSpacin'
+  +'g.Top'#2#2#7'Enabled'#8#8'TabOrder'#2#3#0#0#6'TLabel'#6'Label2'#22'AnchorSi'
+  +'deLeft.Control'#7#6'Label1'#21'AnchorSideTop.Control'#7#16'edt_freeze_value'
+  +#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#5#6'Height'#2#20#3'Top'#3
+  +#138#0#5'Width'#3#148#0#17'BorderSpacing.Top'#2#2#7'Caption'#6#22'Descriptio'
+  +'n (Optional)'#11'ParentColor'#8#0#0#5'TEdit'#14'edtDescription'#22'AnchorSi'
+  +'deLeft.Control'#7#6'Label1'#21'AnchorSideTop.Control'#7#6'Label2'#18'Anchor'
+  +'SideTop.Side'#7#9'asrBottom'#23'AnchorSideRight.Control'#7#10'edt_hotkey'#20
+  +'AnchorSideRight.Side'#7#9'asrBottom'#4'Left'#2#5#6'Height'#2#28#4'Hint'#6'D'
+  +'When autogenerating a trainer this field will be used as description'#3'Top'
+  +#3#160#0#5'Width'#3'&'#1#7'Anchors'#11#5'akTop'#6'akLeft'#7'akRight'#0#17'Bo'
+  +'rderSpacing.Top'#2#2#14'ParentShowHint'#8#8'ShowHint'#9#8'TabOrder'#2#4#0#0
+  +#9'TCheckBox'#18'cb_only_while_down'#22'AnchorSideLeft.Control'#7#18'cb_free'
+  +'zedirection'#21'AnchorSideTop.Control'#7#18'cb_freezedirection'#18'AnchorSi'
+  +'deTop.Side'#7#9'asrBottom'#4'Left'#2#5#6'Height'#2#24#3'Top'#2'R'#5'Width'#3
+  +'_'#1#7'Caption'#6'/Only while hotkey is down/Restore when released'#8'TabOr'
+  +'der'#2#5#0#0#0#6'TLabel'#18'lbl_activate_sound'#22'AnchorSideLeft.Control'#7
+  +#6'Panel3'#19'AnchorSideLeft.Side'#7#9'asrBottom'#21'AnchorSideTop.Control'#7
+  +#6'Panel3'#23'AnchorSideRight.Control'#7#20'lbl_deactivate_sound'#20'AnchorS'
+  +'ideRight.Side'#7#9'asrBottom'#24'AnchorSideBottom.Control'#7#17'cb_activate'
+  +'_sound'#4'Left'#3'q'#1#6'Height'#2#20#3'Top'#2#7#5'Width'#2'b'#7'Anchors'#11
+  +#6'akLeft'#8'akBottom'#0#18'BorderSpacing.Left'#2#10#7'Caption'#6#14'Activat'
+  +'e sound'#7'Enabled'#8#11'ParentColor'#8#0#0#9'TComboBox'#17'cb_activate_sou'
+  +'nd'#22'AnchorSideLeft.Control'#7#18'lbl_activate_sound'#21'AnchorSideTop.Co'
+  +'ntrol'#7#18'lbl_activate_sound'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Lef'
+  +'t'#3'q'#1#6'Height'#2#28#3'Top'#2#29#5'Width'#3#186#0#7'Anchors'#11#6'akLef'
+  +'t'#0#17'BorderSpacing.Top'#2#2#7'Enabled'#8#10'ItemHeight'#2#20#9'ItemIndex'
+  +#2#0#13'Items.Strings'#1#6#8'Activate'#0#8'OnChange'#7#24'cb_activate_sound_'
+  +'change'#9'PopupMenu'#7#12'pm_add_sound'#5'Style'#7#14'csDropDownList'#8'Tab'
+  +'Order'#2#3#4'Text'#6#8'Activate'#0#0#12'TSpeedButton'#16'sb_play_activate'
+  +#22'AnchorSideLeft.Control'#7#17'cb_activate_sound'#19'AnchorSideLeft.Side'#7
+  +#9'asrBottom'#21'AnchorSideTop.Control'#7#17'cb_activate_sound'#18'AnchorSid'
+  +'eTop.Side'#7#9'asrCenter'#4'Left'#3'-'#2#6'Height'#2#28#3'Top'#2#29#5'Width'
+  +#2#29#18'BorderSpacing.Left'#2#2#7'Enabled'#8#10'Glyph.Data'#10':'#4#0#0'6'#4
+  +#0#0'BM6'#4#0#0#0#0#0#0'6'#0#0#0'('#0#0#0#16#0#0#0#16#0#0#0#1#0' '#0#0#0#0#0
+  +#0#4#0#0'd'#0#0#0'd'#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#4's:'#255'!'#130
+  +'O'#255'c'#130'r'#255#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0
+  +#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#4's:'#255'z'#207#164#255','
+  +#140'Z'#255'=vY'#255#174#174#174#255#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0
+  +#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#4's:'#255#130#216#172#255'v'
+  +#214#166#255'<'#157'j'#255'''tL'#255#172#174#173#255#0#0#0#0#0#0#0#0#0#0#0#0
+  +#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#9'w?'#255#131#219
+  +#174#255#31#198'q'#255'r'#222#167#255'K'#178#127#255#23'tE'#255#168#173#170
+  +#255#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0
+  +#4's:'#255#131#220#175#255#17#195'i'#255#26#204's'#255'i'#223#163#255'Z'#194
+  +#141#255#19'vC'#255#158#167#163#255#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0
+  +#0#0#0#0#0#0#0#0#0#0#0#4's:'#255#169#220#193#255#16#189'e'#255#17#193'g'#255
+  +#19#194'i'#255'Y'#211#149#255'g'#201#152#255#22'|G'#255#136#156#146#255#0#0#0
+  +#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#4's:'#255#169#220#193#255
+  +#13#179'^'#255#14#182'`'#255#14#182'`'#255#13#180'_'#255'G'#196#132#255'p'
+  +#202#156#255#29#130'M'#255'g'#140'y'#255#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0
+  +#0#0#0#0#0#0#4's:'#255#169#220#193#255#12#170'X'#255#18#174'^'#255#21#175'`'
+  +#255#22#173'a'#255#19#170']'#255':'#182'w'#255'u'#199#157#255'('#137'W'#255
+  +'N'#131'g'#255#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#4's:'#255#169#220#193
+  +#255'.'#173'k'#255'+'#173'j'#255''''#171'h'#255'"'#169'd'#255#28#165'_'#255
+  +'A'#178'x'#255'x'#198#159#255')'#136'X'#255'g'#140'y'#255#0#0#0#0#0#0#0#0#0#0
+  +#0#0#0#0#0#0#0#0#0#0#4's:'#255#169#220#193#255'6'#173'p'#255'2'#172'm'#255'-'
+  +#170'j'#255'('#168'f'#255'X'#188#137#255'x'#197#157#255#31#128'N'#255#131#154
+  ,#142#255#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#4's:'#255#169#220
+  +#193#255'>'#177'v'#255':'#175's'#255'6'#174'p'#255'o'#197#152#255'q'#191#151
+  +#255#24'{I'#255#166#176#171#255#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0
+  +#0#0#0#0#0#4's:'#255#169#220#193#255'E'#180'{'#255'G'#180'|'#255#130#204#166
+  +#255'g'#182#140#255#23'wE'#255#193#197#195#255#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0
+  +#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#4's:'#255#165#218#191#255'W'#187#135#255
+  +#144#210#176#255'['#171#130#255'#wL'#255#212#213#212#255#0#0#0#0#0#0#0#0#0#0
+  +#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#4's:'#255#169#220#193
+  +#255#155#213#183#255'L'#159's'#255'=}\'#255#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0
+  +#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#4's:'#255#164#217#190
+  +#255'='#147'f'#255'_'#136's'#255#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0
+  +#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#4's:'#255'-'#136'Y'#255
+  +#133#156#144#255#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0
+  +#0#0#0#0#0#0#0#0#0#0#0#0#0#0#7'OnClick'#7#22'sb_play_activate_click'#0#0#6'T'
+  +'Label'#20'lbl_deactivate_sound'#22'AnchorSideLeft.Control'#7#18'lbl_activat'
+  +'e_sound'#21'AnchorSideTop.Control'#7#17'edt_activate_text'#18'AnchorSideTop'
+  +'.Side'#7#9'asrBottom'#4'Left'#3'q'#1#6'Height'#2#20#3'Top'#2'W'#5'Width'#2
+  +'s'#17'BorderSpacing.Top'#2#2#7'Caption'#6#16'Deactivate sound'#7'Enabled'#8
+  +#11'ParentColor'#8#0#0#9'TComboBox'#19'cb_deactivate_sound'#22'AnchorSideLef'
+  +'t.Control'#7#18'lbl_activate_sound'#21'AnchorSideTop.Control'#7#20'lbl_deac'
+  +'tivate_sound'#18'AnchorSideTop.Side'#7#9'asrBottom'#23'AnchorSideRight.Cont'
+  +'rol'#7#17'cb_activate_sound'#20'AnchorSideRight.Side'#7#9'asrBottom'#4'Left'
+  +#3'q'#1#6'Height'#2#28#3'Top'#2'm'#5'Width'#3#186#0#7'Anchors'#11#5'akTop'#6
+  +'akLeft'#7'akRight'#0#17'BorderSpacing.Top'#2#2#7'Enabled'#8#10'ItemHeight'#2
+  +#20#9'ItemIndex'#2#0#13'Items.Strings'#1#6#10'Deactivate'#0#8'OnChange'#7#26
+  +'cb_deactivate_sound_change'#9'PopupMenu'#7#12'pm_add_sound'#5'Style'#7#14'c'
+  +'sDropDownList'#8'TabOrder'#2#4#4'Text'#6#10'Deactivate'#0#0#12'TSpeedButton'
+  +#18'sb_play_deactivate'#22'AnchorSideLeft.Control'#7#17'cb_activate_sound'#19
+  +'AnchorSideLeft.Side'#7#9'asrBottom'#21'AnchorSideTop.Control'#7#19'cb_deact'
+  +'ivate_sound'#18'AnchorSideTop.Side'#7#9'asrCenter'#4'Left'#3'-'#2#6'Height'
+  +#2#28#3'Top'#2'm'#5'Width'#2#29#18'BorderSpacing.Left'#2#2#7'Enabled'#8#10'G'
+  +'lyph.Data'#10':'#4#0#0'6'#4#0#0'BM6'#4#0#0#0#0#0#0'6'#0#0#0'('#0#0#0#16#0#0
+  +#0#16#0#0#0#1#0' '#0#0#0#0#0#0#4#0#0'd'#0#0#0'd'#0#0#0#0#0#0#0#0#0#0#0#0#0#0
+  +#0#0#0#0#0#4's:'#255'!'#130'O'#255'c'#130'r'#255#0#0#0#0#0#0#0#0#0#0#0#0#0#0
+  +#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0
+  +#4's:'#255'z'#207#164#255','#140'Z'#255'=vY'#255#174#174#174#255#0#0#0#0#0#0
+  +#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0
+  +#4's:'#255#130#216#172#255'v'#214#166#255'<'#157'j'#255'''tL'#255#172#174#173
+  +#255#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0
+  +#0#0#0#0#9'w?'#255#131#219#174#255#31#198'q'#255'r'#222#167#255'K'#178#127
+  +#255#23'tE'#255#168#173#170#255#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0
+  +#0#0#0#0#0#0#0#0#0#0#0#0#0#4's:'#255#131#220#175#255#17#195'i'#255#26#204's'
+  +#255'i'#223#163#255'Z'#194#141#255#19'vC'#255#158#167#163#255#0#0#0#0#0#0#0#0
+  +#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#4's:'#255#169#220#193#255#16
+  +#189'e'#255#17#193'g'#255#19#194'i'#255'Y'#211#149#255'g'#201#152#255#22'|G'
+  +#255#136#156#146#255#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0
+  +#4's:'#255#169#220#193#255#13#179'^'#255#14#182'`'#255#14#182'`'#255#13#180
+  +'_'#255'G'#196#132#255'p'#202#156#255#29#130'M'#255'g'#140'y'#255#0#0#0#0#0#0
+  +#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#4's:'#255#169#220#193#255#12#170'X'#255
+  +#18#174'^'#255#21#175'`'#255#22#173'a'#255#19#170']'#255':'#182'w'#255'u'#199
+  +#157#255'('#137'W'#255'N'#131'g'#255#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0
+  +#4's:'#255#169#220#193#255'.'#173'k'#255'+'#173'j'#255''''#171'h'#255'"'#169
+  +'d'#255#28#165'_'#255'A'#178'x'#255'x'#198#159#255')'#136'X'#255'g'#140'y'
+  +#255#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#4's:'#255#169#220#193#255'6'#173
+  +'p'#255'2'#172'm'#255'-'#170'j'#255'('#168'f'#255'X'#188#137#255'x'#197#157
+  +#255#31#128'N'#255#131#154#142#255#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0
+  +#0#0#0#4's:'#255#169#220#193#255'>'#177'v'#255':'#175's'#255'6'#174'p'#255'o'
+  +#197#152#255'q'#191#151#255#24'{I'#255#166#176#171#255#0#0#0#0#0#0#0#0#0#0#0
+  +#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#4's:'#255#169#220#193#255'E'#180'{'#255'G'
+  +#180'|'#255#130#204#166#255'g'#182#140#255#23'wE'#255#193#197#195#255#0#0#0#0
+  +#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#4's:'#255#165#218
+  +#191#255'W'#187#135#255#144#210#176#255'['#171#130#255'#wL'#255#212#213#212
+  +#255#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0
+  +#4's:'#255#169#220#193#255#155#213#183#255'L'#159's'#255'=}\'#255#0#0#0#0#0#0
+  ,#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0
+  +#4's:'#255#164#217#190#255'='#147'f'#255'_'#136's'#255#0#0#0#0#0#0#0#0#0#0#0
+  +#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#4
+  +'s:'#255'-'#136'Y'#255#133#156#144#255#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0
+  +#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#0#7'OnClick'#7#24'sb_play_d'
+  +'eactivate_click'#0#0#5'TEdit'#17'edt_activate_text'#22'AnchorSideLeft.Contr'
+  +'ol'#7#17'cb_activate_sound'#21'AnchorSideTop.Control'#7#17'cb_activate_soun'
+  +'d'#18'AnchorSideTop.Side'#7#9'asrBottom'#23'AnchorSideRight.Control'#7#17'c'
+  +'b_activate_sound'#20'AnchorSideRight.Side'#7#9'asrBottom'#4'Left'#3'q'#1#6
+  +'Height'#2#28#3'Top'#2'9'#5'Width'#3#186#0#7'Anchors'#11#5'akTop'#6'akLeft'#7
+  +'akRight'#0#14'ParentShowHint'#8#8'TabOrder'#2#5#4'Text'#6#25'{MRDescription'
+  +'} Activated'#0#0#9'TCheckBox'#25'cb_force_english_activate'#22'AnchorSideLe'
+  +'ft.Control'#7#17'edt_activate_text'#19'AnchorSideLeft.Side'#7#9'asrBottom'
+  +#21'AnchorSideTop.Control'#7#17'edt_activate_text'#18'AnchorSideTop.Side'#7#9
+  +'asrCenter'#4'Left'#3'-'#2#6'Height'#2#24#4'Hint'#6#141'Tries to set the lan'
+  +'guage of the windows speech synthesizer to English when speaking this. Won'
+  +'''t speak if there is no English voice installed'#3'Top'#2';'#5'Width'#2'o'
+  +#18'BorderSpacing.Left'#2#2#7'Caption'#6#13'Force English'#7'Checked'#9#8'On'
+  +'Change'#7' cb_force_english_activate_change'#14'ParentShowHint'#8#8'ShowHin'
+  +'t'#9#5'State'#7#9'cbChecked'#8'TabOrder'#2#6#0#0#5'TEdit'#19'edt_deactivate'
+  +'_text'#22'AnchorSideLeft.Control'#7#19'cb_deactivate_sound'#21'AnchorSideTo'
+  +'p.Control'#7#19'cb_deactivate_sound'#18'AnchorSideTop.Side'#7#9'asrBottom'
+  +#23'AnchorSideRight.Control'#7#19'cb_deactivate_sound'#20'AnchorSideRight.Si'
+  +'de'#7#9'asrBottom'#4'Left'#3'q'#1#6'Height'#2#28#3'Top'#3#137#0#5'Width'#3
+  +#186#0#7'Anchors'#11#5'akTop'#6'akLeft'#7'akRight'#0#14'ParentShowHint'#8#8
+  +'TabOrder'#2#7#4'Text'#6#27'{MRDescription} Deactivated'#0#0#9'TCheckBox'#27
+  +'cb_force_english_deactivate'#22'AnchorSideLeft.Control'#7#19'edt_deactivate'
+  +'_text'#19'AnchorSideLeft.Side'#7#9'asrBottom'#21'AnchorSideTop.Control'#7#19
+  +'edt_deactivate_text'#18'AnchorSideTop.Side'#7#9'asrCenter'#4'Left'#3'-'#2#6
+  +'Height'#2#24#4'Hint'#6#141'Tries to set the language of the windows speech '
+  +'synthesizer to English when speaking this. Won''t speak if there is no Engl'
+  +'ish voice installed'#3'Top'#3#139#0#5'Width'#2'o'#18'BorderSpacing.Left'#2#2
+  +#7'Caption'#6#13'Force English'#7'Checked'#9#14'ParentShowHint'#8#8'ShowHint'
+  +#9#5'State'#7#9'cbChecked'#8'TabOrder'#2#8#0#0#0#0#6'TPanel'#6'Panel2'#4'Lef'
+  +'t'#2#1#6'Height'#2'('#3'Top'#3#234#0#5'Width'#3#214#2#5'Align'#7#8'alBottom'
+  +#8'AutoSize'#9#12'ClientHeight'#2'('#11'ClientWidth'#3#214#2#8'TabOrder'#2#1
+  +#8'OnResize'#7#13'panel2_resize'#0#6'TLabel'#6'lbl_id'#4'Left'#3#208#2#6'Hei'
+  +'ght'#2#1#3'Top'#2'"'#5'Width'#2#1#9'Alignment'#7#14'taRightJustify'#7'Ancho'
+  +'rs'#11#5'akTop'#7'akRight'#0#11'ParentColor'#8#0#0#7'TButton'#5'btnOK'#22'A'
+  +'nchorSideLeft.Control'#7#6'Panel2'#19'AnchorSideLeft.Side'#7#9'asrCenter'#4
+  +'Left'#3'<'#1#6'Height'#2#30#3'Top'#2#5#5'Width'#2'^'#8'AutoSize'#9#17'Borde'
+  +'rSpacing.Top'#2#4#20'BorderSpacing.Bottom'#2#4#7'Caption'#6#2'OK'#20'Constr'
+  +'aints.MinWidth'#2'^'#7'OnClick'#7#10'btnOKClick'#8'TabOrder'#2#0#0#0#0#0#10
+  +'TPopupMenu'#13'pm_hotkeylist'#7'OnPopup'#7#19'pm_hotkeylist_popup'#4'Left'#2
+  +'s'#3'Top'#2'G'#0#9'TMenuItem'#8'miDelete'#7'Caption'#6#6'Delete'#7'OnClick'
+  +#7#15'mi_delete_click'#0#0#0#10'TPopupMenu'#12'pm_add_sound'#4'Left'#3#244#1
+  +#3'Top'#2'Z'#0#9'TMenuItem'#12'mi_add_sound'#7'Caption'#6#10'Add sounds'#7'O'
+  +'nClick'#7#18'mi_add_sound_click'#0#0#0#11'TOpenDialog'#7'od_wave'#10'Defaul'
+  +'tExt'#6#4'.WAV'#6'Filter'#6'$All files (*.*)|*.*|Wave files|*.WAV'#11'Filte'
+  +'rIndex'#2#2#7'Options'#11#18'ofAllowMultiSelect'#15'ofPathMustExist'#14'ofE'
+  +'nableSizing'#12'ofViewDetail'#0#4'Left'#3'@'#1#3'Top'#2'P'#0#0#0
+]);

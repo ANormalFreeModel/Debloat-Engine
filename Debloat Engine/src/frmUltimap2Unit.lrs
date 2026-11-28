@@ -1,0 +1,395 @@
+LazarusResources.Add('tfrm_ultimap2','FORMDATA',[
+  'TPF0'#13'tfrm_ultimap2'#12'frm_ultimap2'#4'Left'#3#1#3#6'Height'#3#24#3#3'To'
+  +'p'#3#172#0#5'Width'#3#227#2#8'AutoSize'#9#7'Caption'#6#9'Ultimap 2'#12'Clie'
+  +'ntHeight'#3#4#3#11'ClientWidth'#3#227#2#4'Menu'#7#9'MainMenu1'#7'OnClose'#7
+  +#9'FormClose'#12'OnCloseQuery'#7#14'FormCloseQuery'#8'OnCreate'#7#10'FormCre'
+  +'ate'#9'OnDestroy'#7#11'FormDestroy'#6'OnShow'#7#8'FormShow'#8'Position'#7#14
+  +'poScreenCenter'#10'LCLVersion'#6#7'2.2.2.0'#0#6'TPanel'#6'Panel5'#4'Left'#2
+  +#0#6'Height'#3'Q'#2#3'Top'#2#0#5'Width'#3#227#2#5'Align'#7#5'alTop'#8'AutoSi'
+  +'ze'#9#10'BevelOuter'#7#6'bvNone'#12'ClientHeight'#3'Q'#2#11'ClientWidth'#3
+  +#227#2#8'TabOrder'#2#0#7'OnClick'#7#12'panel5_click'#0#6'TLabel'#6'Label3'#24
+  +'AnchorSideBottom.Control'#7#6'Panel5'#21'AnchorSideBottom.Side'#7#9'asrBott'
+  +'om'#4'Left'#2#0#6'Height'#2#15#3'Top'#3'B'#2#5'Width'#2#6#7'Anchors'#11#6'a'
+  +'kLeft'#8'akBottom'#0#7'Caption'#6#1'0'#11'ParentColor'#8#0#0#6'TPanel'#6'Pa'
+  +'nel4'#22'AnchorSideLeft.Control'#7#6'Panel6'#19'AnchorSideLeft.Side'#7#9'as'
+  +'rBottom'#21'AnchorSideTop.Control'#7#6'Panel5'#23'AnchorSideRight.Control'#7
+  +#6'Panel5'#20'AnchorSideRight.Side'#7#9'asrBottom'#4'Left'#3'M'#1#6'Height'#3
+  +#197#0#3'Top'#2#0#5'Width'#3#150#1#7'Anchors'#11#5'akTop'#7'akRight'#0#8'Aut'
+  +'oSize'#9#18'BorderSpacing.Left'#2#10#10'BevelOuter'#7#6'bvNone'#12'ClientHe'
+  +'ight'#3#197#0#11'ClientWidth'#3#150#1#8'TabOrder'#2#0#0#9'TCheckBox'#24'cbf'
+  +'ilter_out_new_entries'#22'AnchorSideLeft.Control'#7#6'Panel4'#21'AnchorSide'
+  +'Top.Control'#7#17'btn_filter_module'#18'AnchorSideTop.Side'#7#9'asrBottom'#4
+  +'Left'#2#0#6'Height'#2#19#4'Hint'#6'vWhen this checkbox is ticked all newly '
+  +'added code entry points will be marked as entries that do not match the fil'
+  +'ters'#3'Top'#3#148#0#5'Width'#3#216#0#7'Caption'#6'&Mark all new addresses '
+  +'as filtered out'#8'OnChange'#7#31'cbfilter_out_new_entries_change'#14'Paren'
+  +'tShowHint'#8#8'ShowHint'#9#8'TabOrder'#2#0#0#0#7'TButton'#17'btn_filter_mod'
+  +'ule'#22'AnchorSideLeft.Control'#7#6'Panel4'#21'AnchorSideTop.Control'#7#21
+  +'btn_filter_call_count'#18'AnchorSideTop.Side'#7#9'asrBottom'#23'AnchorSideR'
+  +'ight.Control'#7#22'cb_filter_future_paths'#4'Left'#2#0#6'Height'#2#25#3'Top'
+  +#2'{'#5'Width'#3#7#1#7'Anchors'#11#5'akTop'#6'akLeft'#7'akRight'#0#8'AutoSiz'
+  +'e'#9#17'BorderSpacing.Top'#2#2#7'Caption'#6'/Filter out instructions not in'
+  +' a specific range'#7'OnClick'#7#23'btn_filter_module_click'#8'TabOrder'#2#1
+  +#0#0#7'TButton'#21'btn_filter_call_count'#3'Tag'#2#3#22'AnchorSideLeft.Contr'
+  +'ol'#7#6'Panel4'#21'AnchorSideTop.Control'#7#14'btn_not_called'#18'AnchorSid'
+  +'eTop.Side'#7#9'asrBottom'#23'AnchorSideRight.Control'#7#22'cb_filter_future'
+  +'_paths'#4'Left'#2#0#6'Height'#2#25#3'Top'#2'`'#5'Width'#3#7#1#7'Anchors'#11
+  +#5'akTop'#6'akLeft'#7'akRight'#0#8'AutoSize'#9#17'BorderSpacing.Top'#2#2#7'C'
+  +'aption'#6'.Filter out instructions where callcount is NOT'#7'OnClick'#7#27
+  +'btn_filter_call_count_click'#8'TabOrder'#2#2#0#0#5'TEdit'#14'edt_call_count'
+  +#22'AnchorSideLeft.Control'#7#21'btn_filter_call_count'#19'AnchorSideLeft.Si'
+  +'de'#7#9'asrBottom'#21'AnchorSideTop.Control'#7#21'btn_filter_call_count'#18
+  +'AnchorSideTop.Side'#7#9'asrCenter'#4'Left'#3#10#1#6'Height'#2#23#3'Top'#2'a'
+  +#5'Width'#2'('#18'BorderSpacing.Left'#2#3#8'TabOrder'#2#3#4'Text'#6#1'1'#0#0
+  +#7'TButton'#15'btn_reset_count'#22'AnchorSideLeft.Control'#7#14'edt_call_cou'
+  +'nt'#19'AnchorSideLeft.Side'#7#9'asrBottom'#21'AnchorSideTop.Control'#7#14'e'
+  +'dt_call_count'#18'AnchorSideTop.Side'#7#9'asrCenter'#4'Left'#3'5'#1#6'Heigh'
+  +'t'#2#25#3'Top'#2'`'#5'Width'#2'Z'#8'AutoSize'#9#18'BorderSpacing.Left'#2#3#7
+  +'Caption'#6#11'Reset Count'#7'OnClick'#7#21'btn_reset_count_click'#8'TabOrde'
+  +'r'#2#4#0#0#7'TButton'#14'btn_not_called'#3'Tag'#2#2#22'AnchorSideLeft.Contr'
+  +'ol'#7#6'Panel4'#21'AnchorSideTop.Control'#7#12'btn_executed'#18'AnchorSideT'
+  +'op.Side'#7#9'asrBottom'#23'AnchorSideRight.Control'#7#22'cb_filter_future_p'
+  +'aths'#4'Left'#2#0#6'Height'#2#25#3'Top'#2'E'#5'Width'#3#7#1#7'Anchors'#11#5
+  +'akTop'#6'akLeft'#7'akRight'#0#8'AutoSize'#9#17'BorderSpacing.Top'#2#2#7'Cap'
+  +'tion'#6'!Filter out everything except CALL'#7'OnClick'#7#20'btn_not_called_'
+  +'click'#8'TabOrder'#2#5#0#0#7'TButton'#12'btn_executed'#22'AnchorSideLeft.Co'
+  +'ntrol'#7#6'Panel4'#21'AnchorSideTop.Control'#7#16'btn_not_executed'#18'Anch'
+  +'orSideTop.Side'#7#9'asrBottom'#23'AnchorSideRight.Control'#7#22'cb_filter_f'
+  +'uture_paths'#4'Left'#2#0#6'Height'#2#25#3'Top'#2'*'#5'Width'#3#7#1#7'Anchor'
+  +'s'#11#5'akTop'#6'akLeft'#7'akRight'#0#8'AutoSize'#9#17'BorderSpacing.Top'#2
+  +#2#7'Caption'#6#22'Code has been executed'#7'OnClick'#7#18'btn_executed_clic'
+  +'k'#9'PopupMenu'#7#13'pm_set_hotkey'#8'TabOrder'#2#6#0#0#9'TCheckBox'#22'cb_'
+  +'filter_future_paths'#19'AnchorSideLeft.Side'#7#9'asrBottom'#21'AnchorSideTo'
+  +'p.Control'#7#12'btn_executed'#18'AnchorSideTop.Side'#7#9'asrCenter'#23'Anch'
+  +'orSideRight.Control'#7#6'Panel4'#20'AnchorSideRight.Side'#7#9'asrBottom'#4
+  +'Left'#3#10#1#6'Height'#2#19#4'Hint'#6'PWhen checked (default) will mark all'
+  ,' subsequent paths after this as filtered out'#3'Top'#2'-'#5'Width'#3#140#0#7
+  +'Anchors'#11#5'akTop'#7'akRight'#0#18'BorderSpacing.Left'#2#3#7'Caption'#6#21
+  +'Exclude new addresses'#7'Checked'#9#14'ParentShowHint'#8#8'ShowHint'#9#5'St'
+  +'ate'#7#9'cbChecked'#8'TabOrder'#2#7#0#0#7'TButton'#16'btn_not_executed'#3'T'
+  +'ag'#2#1#22'AnchorSideLeft.Control'#7#24'cbfilter_out_new_entries'#21'Anchor'
+  +'SideTop.Control'#7#20'lbl_lastfilterresult'#18'AnchorSideTop.Side'#7#9'asrB'
+  +'ottom'#23'AnchorSideRight.Control'#7#22'cb_filter_future_paths'#4'Left'#2#0
+  +#6'Height'#2#25#3'Top'#2#15#5'Width'#3#7#1#7'Anchors'#11#5'akTop'#6'akLeft'#7
+  +'akRight'#0#8'AutoSize'#9#7'Caption'#6#25'Code did not get executed'#7'OnCli'
+  +'ck'#7#22'btn_not_executed_click'#8'TabOrder'#2#8#0#0#6'TLabel'#20'lbl_lastf'
+  +'ilterresult'#22'AnchorSideLeft.Control'#7#6'Panel4'#21'AnchorSideTop.Contro'
+  +'l'#7#6'Panel4'#4'Left'#2#0#6'Height'#2#15#3'Top'#2#0#5'Width'#2'X'#7'Captio'
+  +'n'#6#20'Last filter results:'#11'ParentColor'#8#7'Visible'#8#0#0#7'TButton'
+  +#9'btn_reset'#21'AnchorSideTop.Control'#7#6'Panel4'#23'AnchorSideRight.Contr'
+  +'ol'#7#6'Panel4'#20'AnchorSideRight.Side'#7#9'asrBottom'#4'Left'#3'L'#1#6'He'
+  +'ight'#2#25#4'Hint'#6'tIf you lost track of what happened, use this. It will'
+  +' set execution count back to 0 of all the branches it has found'#3'Top'#2#3
+  +#5'Width'#2'J'#7'Anchors'#11#5'akTop'#7'akRight'#0#17'BorderSpacing.Top'#2#3
+  +#7'Caption'#6#5'Reset'#7'OnClick'#7#15'btn_reset_click'#14'ParentShowHint'#8
+  +#8'ShowHint'#9#8'TabOrder'#2#9#0#0#7'TButton'#17'btn_cancel_filter'#22'Ancho'
+  +'rSideLeft.Control'#7#17'btn_filter_module'#19'AnchorSideLeft.Side'#7#9'asrC'
+  +'enter'#21'AnchorSideTop.Control'#7#24'cbfilter_out_new_entries'#18'AnchorSi'
+  +'deTop.Side'#7#9'asrBottom'#4'Left'#2'<'#6'Height'#2#25#3'Top'#3#172#0#5'Wid'
+  +'th'#3#143#0#8'AutoSize'#9#17'BorderSpacing.Top'#2#5#7'Caption'#6#23'Cancel '
+  +'filter operation'#7'OnClick'#7#23'btn_cancel_filter_click'#8'TabOrder'#2#10
+  +#7'Visible'#8#0#0#0#6'TPanel'#6'Panel6'#22'AnchorSideLeft.Control'#7#6'Panel'
+  +'5'#21'AnchorSideTop.Control'#7#6'Panel5'#23'AnchorSideRight.Control'#7#6'Pa'
+  +'nel4'#4'Left'#2#0#6'Height'#3'Q'#2#3'Top'#2#0#5'Width'#3'C'#1#7'Anchors'#11
+  +#5'akTop'#6'akLeft'#7'akRight'#0#8'AutoSize'#9#10'BevelOuter'#7#6'bvNone'#12
+  +'ClientHeight'#3'Q'#2#11'ClientWidth'#3'C'#1#20'Constraints.MinWidth'#2'd'#8
+  +'TabOrder'#2#1#0#6'TLabel'#12'lbl_ip_count'#22'AnchorSideLeft.Control'#7#16
+  +'rb_log_to_folder'#21'AnchorSideTop.Control'#7#6'Panel1'#18'AnchorSideTop.Si'
+  +'de'#7#9'asrBottom'#4'Left'#2#5#6'Height'#2#15#3'Top'#3'B'#2#5'Width'#3#145#0
+  +#7'Caption'#6#30'Instruction Pointer List Size:'#11'ParentColor'#8#0#0#6'TPa'
+  +'nel'#6'Panel1'#22'AnchorSideLeft.Control'#7#16'btn_record_pause'#19'AnchorS'
+  +'ideLeft.Side'#7#9'asrBottom'#21'AnchorSideTop.Control'#7#8'gb_range'#18'Anc'
+  +'horSideTop.Side'#7#9'asrBottom'#23'AnchorSideRight.Control'#7#8'gb_range'#20
+  +'AnchorSideRight.Side'#7#9'asrBottom'#4'Left'#2's'#6'Height'#2'@'#3'Top'#3#0
+  +#2#5'Width'#2'@'#17'BorderSpacing.Top'#2#2#20'BorderSpacing.Bottom'#2#2#12'C'
+  +'lientHeight'#2'@'#11'ClientWidth'#2'@'#5'Color'#7#7'clGreen'#11'ParentColor'
+  +#8#8'TabOrder'#2#0#0#6'TLabel'#6'Label1'#22'AnchorSideLeft.Control'#7#6'Pane'
+  +'l1'#19'AnchorSideLeft.Side'#7#9'asrCenter'#21'AnchorSideTop.Control'#7#6'Pa'
+  +'nel1'#18'AnchorSideTop.Side'#7#9'asrCenter'#4'Left'#2#13#6'Height'#2#15#3'T'
+  +'op'#2#25#5'Width'#2'&'#9'Alignment'#7#8'taCenter'#7'Caption'#6#6'Paused'#11
+  +'ParentColor'#8#8'WordWrap'#9#0#0#0#7'TButton'#16'btn_record_pause'#3'Tag'#2
+  +#255#22'AnchorSideLeft.Control'#7#6'Panel6'#21'AnchorSideTop.Control'#7#6'Pa'
+  +'nel1'#18'AnchorSideTop.Side'#7#9'asrCenter'#23'AnchorSideRight.Control'#7#6
+  +'Panel1'#4'Left'#2#5#6'Height'#2#25#3'Top'#3#20#2#5'Width'#2'i'#8'AutoSize'#9
+  +#18'BorderSpacing.Left'#2#5#19'BorderSpacing.Right'#2#5#7'Caption'#6#14'Reco'
+  +'rd / Pause'#7'OnClick'#7#22'tb_record_pause_change'#9'PopupMenu'#7#13'pm_se'
+  +'t_hotkey'#8'TabOrder'#2#1#0#0#9'TGroupBox'#8'gb_range'#22'AnchorSideLeft.Co'
+  +'ntrol'#7#18'rb_runtime_parsing'#21'AnchorSideTop.Control'#7#11'de_text_out'
+  +#18'AnchorSideTop.Side'#7#9'asrBottom'#23'AnchorSideRight.Control'#7#6'Panel'
+  +'6'#20'AnchorSideRight.Side'#7#9'asrBottom'#4'Left'#2#5#6'Height'#3#148#0#3
+  +'Top'#3'j'#1#5'Width'#3#204#0#8'AutoSize'#9#7'Caption'#6' Ranges: (Empty for'
+  +' all) (Max 0) '#12'ClientHeight'#3#128#0#11'ClientWidth'#3#200#0#8'TabOrder'
+  +#2#2#0#8'TListBox'#8'lb_range'#22'AnchorSideLeft.Control'#7#8'gb_range'#21'A'
+  +'nchorSideTop.Control'#7#8'gb_range'#23'AnchorSideRight.Control'#7#8'gb_rang'
+  +'e'#20'AnchorSideRight.Side'#7#9'asrBottom'#24'AnchorSideBottom.Control'#7#13
+  +'btn_add_range'#4'Left'#2#0#6'Height'#2'P'#3'Top'#2#0#5'Width'#3#200#0#7'Anc'
+  +'hors'#11#5'akTop'#6'akLeft'#7'akRight'#8'akBottom'#0#20'BorderSpacing.Botto'
+  +'m'#2#2#10'ItemHeight'#2#0#11'MultiSelect'#9#10'OnDblClick'#7#19'btn_add_ran'
+  +'ge_click'#9'PopupMenu'#7#16'pm_range_options'#8'TabOrder'#2#0#0#0#7'TButton'
+  +#13'btn_add_range'#24'AnchorSideBottom.Control'#7#16'cb_no_interrupts'#4'Lef'
+  ,'t'#2#0#6'Height'#2#25#3'Top'#2'R'#5'Width'#2'Q'#7'Anchors'#11#6'akLeft'#8'a'
+  +'kBottom'#0#8'AutoSize'#9#20'BorderSpacing.Bottom'#2#2#7'Caption'#6#9'Add ra'
+  +'nge'#7'OnClick'#7#19'btn_add_range_click'#8'TabOrder'#2#1#0#0#9'TCheckBox'
+  +#16'cb_no_interrupts'#22'AnchorSideLeft.Control'#7#8'gb_range'#24'AnchorSide'
+  +'Bottom.Control'#7#8'gb_range'#21'AnchorSideBottom.Side'#7#9'asrBottom'#4'Le'
+  +'ft'#2#0#6'Height'#2#19#4'Hint'#12']'#1#0#0'In Windows 10, when a PMI trigge'
+  +'rs, it will BSOD with "PROFILER_CONFIGURATION_ILLEGAL" if you use ranges an'
+  +'d don''t have a kernelmode debugger attached'#13#10#13#10'Tip: Use a huge b'
+  +'uffer and autoprocess/flush the tracefiles'#13#10'Tip2: If DEENGVM is runni'
+  +'ng it will hide the fact that regions are used from windows, and this you c'
+  +'an just use interrupts like before'#3'Top'#2'm'#5'Width'#3#200#0#7'Anchors'
+  +#11#6'akLeft'#8'akBottom'#0#7'Caption'#6'#Do not trigger interrupts when ful'
+  +'l'#14'ParentShowHint'#8#8'ShowHint'#9#8'TabOrder'#2#2#0#0#0#12'TRadioButton'
+  +#18'rb_runtime_parsing'#22'AnchorSideLeft.Control'#7#16'rb_log_to_folder'#21
+  +'AnchorSideTop.Control'#7#13'cb_kernelmode'#18'AnchorSideTop.Side'#7#9'asrBo'
+  +'ttom'#4'Left'#2#5#6'Height'#2#19#4'Hint'#6'CConstantly process the data ins'
+  +'tead of waiting for the user''s input'#3'Top'#3#156#0#5'Width'#3#171#0#7'Ca'
+  +'ption'#6#28'Process data while recording'#8'OnChange'#7#23'rb_log_to_folder'
+  +'_change'#14'ParentShowHint'#8#8'ShowHint'#9#8'TabOrder'#2#3#0#0#14'TDirecto'
+  +'ryEdit'#16'de_target_folder'#22'AnchorSideLeft.Control'#7#16'rb_log_to_fold'
+  +'er'#21'AnchorSideTop.Control'#7#16'rb_log_to_folder'#18'AnchorSideTop.Side'
+  +#7#9'asrBottom'#23'AnchorSideRight.Control'#7#6'Panel6'#20'AnchorSideRight.S'
+  +'ide'#7#9'asrBottom'#4'Left'#2#21#6'Height'#2#23#4'Hint'#6#136'The folder to'
+  +' store the processor trace files. '#13#10'These files can be quite big (a f'
+  +'ew seconds can already be over 200MB of space or more)'#3'Top'#3#194#0#5'Wi'
+  +'dth'#3'.'#1#9'Directory'#6#14'd:\lotsofspace'#10'ShowHidden'#8#11'ButtonWid'
+  +'th'#2#23#9'NumGlyphs'#2#1#7'Anchors'#11#5'akTop'#6'akLeft'#7'akRight'#0#18
+  +'BorderSpacing.Left'#2#16#9'MaxLength'#2#0#14'ParentShowHint'#8#8'ShowHint'#9
+  +#8'TabOrder'#2#4#4'Text'#6#14'd:\lotsofspace'#0#0#12'TRadioButton'#16'rb_log'
+  +'_to_folder'#22'AnchorSideLeft.Control'#7#19'lbl_buffers_per_cpu'#21'AnchorS'
+  +'ideTop.Control'#7#18'rb_runtime_parsing'#18'AnchorSideTop.Side'#7#9'asrBott'
+  +'om'#23'AnchorSideRight.Control'#7#6'Panel6'#20'AnchorSideRight.Side'#7#9'as'
+  +'rBottom'#4'Left'#2#5#6'Height'#2#19#4'Hint'#6#145'CE will write the results'
+  +' to disk as quickly as possible but won''t process it until the recording i'
+  +'s stopped, or a filter function is being used.'#3'Top'#3#175#0#5'Width'#2'p'
+  +#7'Caption'#6#18'Process data later'#7'Checked'#9#8'OnChange'#7#23'rb_log_to'
+  +'_folder_change'#14'ParentShowHint'#8#8'ShowHint'#9#8'TabOrder'#2#5#7'TabSto'
+  +'p'#9#0#0#6'TLabel'#19'lbl_buffers_per_cpu'#21'AnchorSideTop.Control'#7#12'e'
+  +'dt_buf_size'#18'AnchorSideTop.Side'#7#9'asrCenter'#4'Left'#2#5#6'Height'#2
+  +#15#3'Top'#2'P'#5'Width'#2'N'#18'BorderSpacing.Left'#2#5#7'Caption'#6#14'Buf'
+  +'fer per CPU'#11'ParentColor'#8#0#0#5'TEdit'#12'edt_buf_size'#22'AnchorSideL'
+  +'eft.Control'#7#19'lbl_buffers_per_cpu'#19'AnchorSideLeft.Side'#7#9'asrBotto'
+  +'m'#21'AnchorSideTop.Control'#7'!cb_ipt_do_not_process_new_threads'#18'Ancho'
+  +'rSideTop.Side'#7#9'asrBottom'#4'Left'#2'V'#6'Height'#2#23#3'Top'#2'L'#5'Wid'
+  +'th'#2'8'#18'BorderSpacing.Left'#2#3#17'BorderSpacing.Top'#2#4#8'TabOrder'#2
+  +#6#4'Text'#6#5'16384'#0#0#6'TLabel'#6'lbl_kb'#22'AnchorSideLeft.Control'#7#12
+  +'edt_buf_size'#19'AnchorSideLeft.Side'#7#9'asrBottom'#21'AnchorSideTop.Contr'
+  +'ol'#7#12'edt_buf_size'#18'AnchorSideTop.Side'#7#9'asrCenter'#4'Left'#3#145#0
+  +#6'Height'#2#15#3'Top'#2'P'#5'Width'#2#14#18'BorderSpacing.Left'#2#3#7'Capti'
+  +'on'#6#2'KB'#11'ParentColor'#8#0#0#9'TCheckBox'#26'cb_dont_delete_trace_file'
+  +'s'#22'AnchorSideLeft.Control'#7#16'de_target_folder'#21'AnchorSideTop.Contr'
+  +'ol'#7' cb_pause_target_while_processing'#18'AnchorSideTop.Side'#7#9'asrBott'
+  +'om'#4'Left'#2#21#6'Height'#2#19#4'Hint'#6#226'Normally Debloat Engine will '
+  +'delete the trace files after they have been processed. But if you wish to s'
+  +'ave them for your own use, check this box'#13#10#13#10'These trace files ca'
+  +'n grow really big, so make sure you have enough diskspace'#3'Top'#3'-'#1#5
+  +'Width'#3#137#0#7'Caption'#6#24'Don''t delete trace files'#14'ParentShowHint'
+  +#8#8'ShowHint'#9#8'TabOrder'#2#7#0#0#9'TCheckBox'#20'cb_parse_to_textfile'#22
+  +'AnchorSideLeft.Control'#7#18'rb_runtime_parsing'#21'AnchorSideTop.Control'#7
+  +#26'cb_dont_delete_trace_files'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'
+  +#2#5#6'Height'#2#19#4'Hint'#12#4#1#0#0'When enabled will write the sequence '
+  +'of events as they happen as plain text to a file called cpu#trace.txt.'#13
+  +#10'This file contains the disassemble and some event data that happens alon'
+  +'g the way.'#13#10#13#10'It is recommended to use a very small range, and a '
+  ,'stop condition'#3'Top'#3'@'#1#5'Width'#3#130#0#7'Caption'#6#23'Parse trace '
+  +'to textfile'#8'OnChange'#7#27'cb_parse_to_textfile_change'#14'ParentShowHin'
+  +'t'#8#8'ShowHint'#9#8'TabOrder'#2#8#0#0#14'TDirectoryEdit'#11'de_text_out'#22
+  +'AnchorSideLeft.Control'#7#16'de_target_folder'#21'AnchorSideTop.Control'#7
+  +#20'cb_parse_to_textfile'#18'AnchorSideTop.Side'#7#9'asrBottom'#23'AnchorSid'
+  +'eRight.Control'#7#16'de_target_folder'#20'AnchorSideRight.Side'#7#9'asrBott'
+  +'om'#4'Left'#2#21#6'Height'#2#23#4'Hint'#6#150'The folder to store the trace'
+  +' output to'#13#10'It is recommended to use a small region with a stop condi'
+  +'tion, else this disk will be full before you know it'#3'Top'#3'S'#1#5'Width'
+  +#3'.'#1#9'Directory'#6#14'd:\lotsofspace'#10'ShowHidden'#8#11'ButtonWidth'#2
+  +#23#9'NumGlyphs'#2#1#7'Anchors'#11#5'akTop'#6'akLeft'#7'akRight'#0#9'MaxLeng'
+  +'th'#2#0#14'ParentShowHint'#8#8'ShowHint'#9#8'TabOrder'#2#9#7'Visible'#8#4'T'
+  +'ext'#6#14'd:\lotsofspace'#0#0#9'TCheckBox'#15'cb_auto_process'#22'AnchorSid'
+  +'eLeft.Control'#7#26'cb_dont_delete_trace_files'#21'AnchorSideTop.Control'#7
+  +#16'de_target_folder'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#21#6'H'
+  +'eight'#2#19#4'Hint'#12#191#1#0#0'When enabled this will check the filesize '
+  +'every few seconds, and will process the files when they have grown beyond t'
+  +'he given size.'#13#10#13#10'Note: Due to the way the processing is done, tr'
+  +'ace data will still be written to disk during the processing. If you genera'
+  +'te more data than can be processed at a time, the filesize will keep growin'
+  +'g. You can combine this with the "Pause target while processing" option so '
+  +'that it shouldn''t generate too much data'#3'Top'#3#217#0#5'Width'#3#136#0#7
+  +'Caption'#6#22'Autoprocess tracefiles'#14'ParentShowHint'#8#8'ShowHint'#9#8
+  +'TabOrder'#2#10#0#0#5'TEdit'#16'edt_max_filesize'#22'AnchorSideLeft.Control'
+  +#7#22'cb_when_filesize_above'#19'AnchorSideLeft.Side'#7#9'asrBottom'#21'Anch'
+  +'orSideTop.Control'#7#18'edt_flush_interval'#18'AnchorSideTop.Side'#7#9'asrB'
+  +'ottom'#4'Left'#3#159#0#6'Height'#2#23#3'Top'#3#3#1#5'Width'#2'0'#7'Enabled'
+  +#8#8'OnChange'#7#23'edt_max_filesize_change'#8'TabOrder'#2#11#4'Text'#6#4'20'
+  +'48'#0#0#6'TLabel'#6'Label2'#22'AnchorSideLeft.Control'#7#16'edt_max_filesiz'
+  +'e'#19'AnchorSideLeft.Side'#7#9'asrBottom'#21'AnchorSideTop.Control'#7#16'ed'
+  +'t_max_filesize'#18'AnchorSideTop.Side'#7#9'asrCenter'#4'Left'#3#212#0#6'Hei'
+  +'ght'#2#15#3'Top'#3#7#1#5'Width'#2#18#18'BorderSpacing.Left'#2#5#7'Caption'#6
+  +#2'MB'#11'ParentColor'#8#0#0#9'TCheckBox cb_pause_target_while_processing'#22
+  +'AnchorSideLeft.Control'#7#15'cb_auto_process'#21'AnchorSideTop.Control'#7#16
+  +'edt_max_filesize'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#21#6'Heig'
+  +'ht'#2#19#3'Top'#3#26#1#5'Width'#3#176#0#7'Caption'#6#29'Pause target while '
+  +'processing'#8'TabOrder'#2#12#0#0#9'TCheckBox'#22'cb_when_filesize_above'#22
+  +'AnchorSideLeft.Control'#7#17'cb_trace_interval'#21'AnchorSideTop.Control'#7
+  +#16'edt_max_filesize'#18'AnchorSideTop.Side'#7#9'asrCenter'#4'Left'#2'%'#6'H'
+  +'eight'#2#19#3'Top'#3#5#1#5'Width'#2'z'#7'Caption'#6#19'when filesize above'
+  +#8'OnChange'#7#29'cb_when_filesize_above_change'#8'TabOrder'#2#13#0#0#9'TChe'
+  +'ckBox'#17'cb_trace_interval'#22'AnchorSideLeft.Control'#7#15'cb_auto_proces'
+  +'s'#21'AnchorSideTop.Control'#7#18'edt_flush_interval'#4'Left'#2'%'#6'Height'
+  +#2#19#3'Top'#3#236#0#5'Width'#2'3'#18'BorderSpacing.Left'#2#16#7'Caption'#6#6
+  +'every '#8'OnChange'#7#24'cb_trace_interval_change'#8'TabOrder'#2#14#0#0#5'T'
+  +'Edit'#18'edt_flush_interval'#22'AnchorSideLeft.Control'#7#17'cb_trace_inter'
+  +'val'#19'AnchorSideLeft.Side'#7#9'asrBottom'#21'AnchorSideTop.Control'#7#15
+  +'cb_auto_process'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2'X'#6'Heigh'
+  +'t'#2#23#3'Top'#3#236#0#5'Width'#2'*'#7'Enabled'#8#8'OnChange'#7#25'edt_flus'
+  +'h_interval_change'#8'TabOrder'#2#15#4'Text'#6#2'10'#0#0#6'TLabel'#6'Label4'
+  +#22'AnchorSideLeft.Control'#7#18'edt_flush_interval'#19'AnchorSideLeft.Side'
+  +#7#9'asrBottom'#21'AnchorSideTop.Control'#7#18'edt_flush_interval'#18'Anchor'
+  +'SideTop.Side'#7#9'asrCenter'#4'Left'#3#132#0#6'Height'#2#15#3'Top'#3#240#0#5
+  +'Width'#2','#18'BorderSpacing.Left'#2#2#7'Caption'#6#7'Seconds'#11'ParentCol'
+  +'or'#8#0#0#9'TCheckBox'#22'cb_trace_all_processes'#22'AnchorSideLeft.Control'
+  +#7#6'Panel6'#21'AnchorSideTop.Control'#7#12'edt_buf_size'#18'AnchorSideTop.S'
+  +'ide'#7#9'asrBottom'#4'Left'#2#5#6'Height'#2#19#3'Top'#2'c'#5'Width'#2'u'#18
+  +'BorderSpacing.Left'#2#5#7'Caption'#6#19'Trace all processes'#8'OnChange'#7
+  +#29'cb_trace_all_processes_change'#8'TabOrder'#2#16#0#0#9'TCheckBox'#11'cb_u'
+  +'sermode'#22'AnchorSideLeft.Control'#7#22'cb_trace_all_processes'#21'AnchorS'
+  +'ideTop.Control'#7#22'cb_trace_all_processes'#18'AnchorSideTop.Side'#7#9'asr'
+  +'Bottom'#4'Left'#2#5#6'Height'#2#19#3'Top'#2'v'#5'Width'#2'J'#7'Caption'#6#8
+  +'Usermode'#7'Checked'#9#5'State'#7#9'cbChecked'#8'TabOrder'#2#17#0#0#9'TChec'
+  +'kBox'#13'cb_kernelmode'#22'AnchorSideLeft.Control'#7#11'cb_usermode'#21'Anc'
+  ,'horSideTop.Control'#7#11'cb_usermode'#18'AnchorSideTop.Side'#7#9'asrBottom'
+  +#4'Left'#2#5#6'Height'#2#19#3'Top'#3#137#0#5'Width'#2'T'#7'Caption'#6#10'Ker'
+  +'nelmode'#8'TabOrder'#2#18#0#0#9'TCheckBox'#20'cb_windows_based_ipt'#22'Anch'
+  +'orSideLeft.Control'#7#6'Panel6'#21'AnchorSideTop.Control'#7#6'Panel6'#4'Lef'
+  +'t'#2#5#6'Height'#2#19#3'Top'#2#5#5'Width'#3#187#0#18'BorderSpacing.Left'#2#5
+  +#17'BorderSpacing.Top'#2#5#7'Caption'#6#31'Use Built-in windows IPT suport'#8
+  +'OnChange'#7#27'cb_windows_based_ipt_change'#8'TabOrder'#2#19#0#0#6'TLabel'
+  +#26'lbl_buffer_size_per_thread'#22'AnchorSideLeft.Control'#7#20'cb_windows_b'
+  +'ased_ipt'#21'AnchorSideTop.Control'#7#22'cb_win_ipt_buffer_size'#18'AnchorS'
+  +'ideTop.Side'#7#9'asrCenter'#4'Left'#2#5#6'Height'#2#15#3'Top'#2#31#5'Width'
+  +#2'n'#7'Caption'#6#21'Buffersize per Thread'#11'ParentColor'#8#7'Visible'#8#0
+  +#0#9'TComboBox'#22'cb_win_ipt_buffer_size'#22'AnchorSideLeft.Control'#7#26'l'
+  +'bl_buffer_size_per_thread'#19'AnchorSideLeft.Side'#7#9'asrBottom'#21'Anchor'
+  +'SideTop.Control'#7#20'cb_windows_based_ipt'#18'AnchorSideTop.Side'#7#9'asrB'
+  +'ottom'#4'Left'#2'x'#6'Height'#2#23#3'Top'#2#27#5'Width'#2'H'#18'BorderSpaci'
+  +'ng.Left'#2#5#17'BorderSpacing.Top'#2#3#13'DropDownCount'#2#16#10'ItemHeight'
+  +#2#15#9'ItemIndex'#2#10#13'Items.Strings'#1#6#3'4KB'#6#3'8KB'#6#4'16KB'#6#4
+  +'32KB'#6#4'64KB'#6#5'128KB'#6#5'256KB'#6#5'512KB'#6#3'1MB'#6#3'2MB'#6#3'4MB'
+  +#6#3'8MB'#6#4'16MB'#6#4'32MB'#6#4'64MB'#6#5'128MB'#0#10'OnDropDown'#7' cb_wi'
+  +'n_ipt_buffer_size_drop_down'#5'Style'#7#14'csDropDownList'#8'TabOrder'#2#20
+  +#4'Text'#6#3'4MB'#7'Visible'#8#0#0#9'TCheckBox!cb_ipt_do_not_process_new_thr'
+  +'eads'#22'AnchorSideLeft.Control'#7#26'lbl_buffer_size_per_thread'#21'Anchor'
+  +'SideTop.Control'#7#22'cb_win_ipt_buffer_size'#18'AnchorSideTop.Side'#7#9'as'
+  +'rBottom'#4'Left'#2#5#6'Height'#2#19#3'Top'#2'5'#5'Width'#3#8#1#17'BorderSpa'
+  +'cing.Top'#2#3#7'Caption'#6'/Do not process new threads after initial launch'
+  +#7'Checked'#9#5'State'#7#9'cbChecked'#8'TabOrder'#2#21#7'Visible'#8#0#0#0#9
+  +'TGroupBox'#10'gb_threads'#22'AnchorSideLeft.Control'#7#6'Panel6'#19'AnchorS'
+  +'ideLeft.Side'#7#9'asrBottom'#21'AnchorSideTop.Control'#7#6'Panel4'#18'Ancho'
+  +'rSideTop.Side'#7#9'asrBottom'#23'AnchorSideRight.Control'#7#6'Panel5'#20'An'
+  +'chorSideRight.Side'#7#9'asrBottom'#24'AnchorSideBottom.Control'#7#6'Panel5'
+  +#21'AnchorSideBottom.Side'#7#9'asrBottom'#4'Left'#3'H'#1#6'Height'#3#130#1#3
+  +'Top'#3#202#0#5'Width'#3#150#1#7'Anchors'#11#5'akTop'#6'akLeft'#7'akRight'#8
+  +'akBottom'#0#18'BorderSpacing.Left'#2#5#17'BorderSpacing.Top'#2#5#19'BorderS'
+  +'pacing.Right'#2#5#20'BorderSpacing.Bottom'#2#5#7'Caption'#6#7'Threads'#12'C'
+  +'lientHeight'#3'n'#1#11'ClientWidth'#3#146#1#8'TabOrder'#2#2#7'Visible'#8#0#9
+  +'TListView'#10'lv_threads'#4'Left'#2#0#6'Height'#3'n'#1#3'Top'#2#0#5'Width'#3
+  +#146#1#5'Align'#7#8'alClient'#10'Checkboxes'#9#7'Columns'#14#1#7'Caption'#6#8
+  +'ThreadID'#5'Width'#2'>'#0#1#7'Caption'#6#13'Data received'#5'Width'#2'V'#0#1
+  +#7'Caption'#6#14'Buffers missed'#5'Width'#2'\'#0#1#7'Caption'#6#10'Processin'
+  +'g'#7'Visible'#8#0#0#9'PopupMenu'#7#13'pm_threadlist'#8'ReadOnly'#9#9'RowSel'
+  +'ect'#9#8'TabOrder'#2#0#9'ViewStyle'#7#8'vsReport'#10'OnDblClick'#7#20'lv_th'
+  +'reads_dbl_click'#13'OnItemChecked'#7#23'lv_threads_item_checked'#0#0#0#0#6
+  +'TPanel'#6'Panel2'#4'Left'#2#0#6'Height'#3#174#0#3'Top'#3'V'#2#5'Width'#3#227
+  +#2#5'Align'#7#8'alClient'#8'AutoSize'#9#10'BevelOuter'#7#6'bvNone'#7'Caption'
+  +#6#6'Panel2'#12'ClientHeight'#3#174#0#11'ClientWidth'#3#227#2#8'TabOrder'#2#1
+  +#0#9'TListView'#9'ListView1'#4'Left'#2#0#6'Height'#3#129#0#3'Top'#2#0#5'Widt'
+  +'h'#3#227#2#5'Align'#7#8'alClient'#7'Columns'#14#1#7'Caption'#6#7'Address'#5
+  +'Width'#3#150#0#0#1#7'Caption'#6#5'Count'#5'Width'#2'd'#0#1#7'Caption'#6#11
+  +'Invalidated'#5'Width'#2'd'#0#0#13'HideSelection'#8#11'MultiSelect'#9#9'Owne'
+  +'rData'#9#9'PopupMenu'#7#10'PopupMenu1'#8'ReadOnly'#9#9'RowSelect'#9#8'TabOr'
+  +'der'#2#0#9'ViewStyle'#7#8'vsReport'#6'OnData'#7#15'list_view1_data'#10'OnDb'
+  +'lClick'#7#17'ListView1DblClick'#0#0#6'TPanel'#6'Panel3'#4'Left'#2#0#6'Heigh'
+  +'t'#2'-'#3'Top'#3#129#0#5'Width'#3#227#2#5'Align'#7#8'alBottom'#8'AutoSize'#9
+  +#10'BevelOuter'#7#6'bvNone'#12'ClientHeight'#2'-'#11'ClientWidth'#3#227#2#8
+  +'TabOrder'#2#1#0#7'TButton'#16'btn_show_results'#22'AnchorSideLeft.Control'#7
+  +#6'Panel3'#19'AnchorSideLeft.Side'#7#9'asrCenter'#21'AnchorSideTop.Control'#7
+  +#6'Panel3'#18'AnchorSideTop.Side'#7#9'asrCenter'#4'Left'#3#2#1#6'Height'#2#25
+  +#3'Top'#2#10#5'Width'#3#222#0#8'AutoSize'#9#17'BorderSpacing.Top'#2#10#20'Bo'
+  +'rderSpacing.Bottom'#2#10#7'Caption'#6'''Show the current valid instruction '
+  +'list'#7'OnClick'#7#22'btn_show_results_click'#8'TabOrder'#2#0#0#0#0#0#9'TSp'
+  +'litter'#9'Splitter1'#6'Cursor'#7#8'crVSplit'#4'Left'#2#0#6'Height'#2#5#3'To'
+  +'p'#3'Q'#2#5'Width'#3#227#2#5'Align'#7#5'alTop'#12'ResizeAnchor'#7#5'akTop'#0
+  +#0#10'TPopupMenu'#16'pm_range_options'#6'Images'#7#14'um2_image_list'#7'OnPo'
+  +'pup'#7#22'pm_range_options_popup'#4'Left'#3#216#0#3'Top'#3#192#0#0#9'TMenuI'
+  ,'tem'#24'mi_range_delete_selected'#7'Caption'#6#15'Delete Selected'#7'Defaul'
+  +'t'#9#10'ImageIndex'#2#1#7'OnClick'#7#30'mi_range_delete_selected_click'#0#0
+  +#9'TMenuItem'#19'mi_range_delete_all'#7'Caption'#6#10'Clear List'#10'ImageIn'
+  +'dex'#2#2#7'OnClick'#7#25'mi_range_delete_all_click'#0#0#0#6'TTimer'#11't_ac'
+  +'tivator'#7'Enabled'#8#8'Interval'#3#244#1#7'OnTimer'#7#17't_activator_timer'
+  +#4'Left'#3#224#0#3'Top'#3#240#0#0#0#10'TPopupMenu'#10'PopupMenu1'#6'Images'#7
+  +#14'um2_image_list'#4'Left'#3#216#0#3'Top'#3#128#1#0#9'TMenuItem'#9'MenuItem'
+  +'1'#7'Caption'#6#27'Copy selection to clipboard'#10'ImageIndex'#2#0#7'OnClic'
+  +'k'#7#14'MenuItem1Click'#0#0#0#6'TTimer'#11't_processor'#7'Enabled'#8#8'Inte'
+  +'rval'#3#208#7#7'OnTimer'#7#17't_processor_timer'#4'Left'#3#184#1#3'Top'#3
+  +#184#1#0#0#10'TImageList'#14'um2_image_list'#4'Left'#3' '#1#3'Top'#3#184#1#6
+  +'Bitmap'#10''''#4#0#0'Lz'#4#0#0#0#16#0#0#0#16#0#0#0#17#4#0#0#0#0#0#0'x'#218
+  +#221'W]HSa'#24#142'"'#168#139'~'#232#186#186#141#160#11#167#4'Q'#6#18#137'7'
+  +#21#136'L'#156'X'#141#150'?'#8'"X'#176#186#218'0'#232#166#148'B'#162'%'#214
+  +'U'#8'"'#209#15#154'+'#29'Ys'#24#225'$'#203'e'#127#206#29#21#219#240'o'#184
+  +'r'#179#166'o'#223's'#244#179'og'#231#156'f'#235#166'>x'#224'='#239#251'>'
+  +#223#247'~'#207#251#30'8'#199'l6'#247#216#237#246#128#26#172'Vk'#192#225'p'
+  +#20#18#209':- '#143'tVmm'#237'|WWW'#214#159#242#151#150#150#168#176#176#240
+  +#243#159#242#177#170#171#171#195'z'#252#133#133#5#146'$IFGG'#7'UUU'#145#205
+  +'f['#133#217'l'#142#151#151#151#191#4#140'F'#227#227'`0'#184'My~<'#30#151#225
+  +'r'#185#168#187#187'['#179#150#169#169')*..'#238#136#197'b'#27#212#206'oii'
+  +#209#229'c'#249'|>'#212'u'#129#243#217'^'#228#247#251'e477'#255#150#143#197
+  +'z'#235#208#227#207#207#207#211#236#236'l'#18#194#225'p'#18'_'#220#23'\'#0'{'
+  +#206#205#205'%!'#18#137#164#196#135'N'#188'&'#17#129'@ '#129'_RR'#226'b'#246
+  +'{'#14#147#201'4'#10#254#204#204#204#170#166'"'#198#198#198#18#248'J0n'#14
+  +#248#168#149#245'9'#9#161'P(%>f'#1'}UC*'#252'T'#251#167#194#207'.(('#8'c'#230
+  +#245'PYYY'#175#247'^'#255#139#152#154#164'-'#165''''#169'y'#196'O'#187#149'1'
+  +#248#16'C'#142#22#31#241#204'=D'#185#135#200'/'#238#1#27'>'#196#144#163#197
+  +#23#243#248#30'j>'#189';('#243#215#194'U'#219'c'#173#220't'#249#233#212#159
+  +#174'~'#233#246'/'#221#249#249#31#224#245'F2'#173#214#225'[G'#143#14'|'#202
+  +#202#234#251#1#192#134#15'1-^8'#28#223'\S'#243#185#137#229#19'p'#224'@'#127
+  +'$?'#127#176#31#128#205#253#200'A'#174#146'k2'#189#235'A'#252#216#177#183#239
+  +#218#218#166#243'c'#177#165#141'<'#14#27'>'#196#144#131'\q'#15'~nE'#197#199
+  +'G'#145'H'#226#222'"'#174']'#27'?'''#214#193#239#203#207#213#226'..'#210#186
+  +#203#151#165'K'#200';x'#176#127':/o`'#24'6'#215#10'6'#234'S'#227#178#218'7'
+  +#156'??,'#215'w'#228#200#235'Q'#159#239#219'^'#228#226#153#235#12'}'#196#251
+  +#138#186#148#150'~x'#180'R'#223#160'$'#197'vr='#192#225'='#130#198'J'#238#196
+  +#196#194#14#166#147'gE/'#247#228#228#247#237'b'#28#28#222'_%'#127'd$'#186#139
+  +'k'#205'4'#189#207't'#217#164#220#159#243#149#245#191'y'#243'u'#31#187#231'8'
+  +#184#23'/'#250#29#204#191'^E'#147#213#250'E'#253#220#238#240'a'#166#239','
+  +#158#175'\'#25#181'Aw5ME'#253'x'#255#216'^'#210#254#253#222'('#179#23'o'#223
+  +#254'R'#166'5'#3#232'1'#191#27#159'gqn'#239#222#13#153#244#184#152'1q~'#214
+  +'8'#191'Cj'#243#155#238#251#243'7'#222'_'#142'`0'#180#245#250'ug'#133#197#210
+  +#214#154#155#219#242#10#128'}'#227'FW9bz'#220#155'7;-'#6#195#189#153#204#204
+  +#151#164#6#196#144#163#198'-+'#187's'#213'`'#240#8#185#221#244#240'a'#159#12
+  +#216#191#252#30'Bn'#242#185#158#132#179'22'#30'S4'#26#149#1';'#177#14#15#241
+  +':p''^'#243#137#19'N6SO4'#249#167'N9'#233#248'q'#231#234']'#192#133'.'#203
+  +#207#207'hp0@'#139'lh'#243#242#238'%'#241#179#179#31#176'o'#223#175',gD'#206
+  +#5#7'\h'#11#251#204#153'N'#249#187#174#181#213#203'b'#189'*'#231#247#202'1,'
+  +#139#165'S'#230#243#30#193'nhx%'#199#206#158'u'#173#212#231#166#186#186'e'
+  +#192#134#15'1,'#228#226#153#247#23'vS'#211#242#222'EEOI'#171#127#136'a!'#151
+  +#243'y'#253'v{'#143#28#179#217'^h'#242#17#195'B.'#175#31#179#6';'''#167']'
+  +#254'g'#144#164' '#211#234'I'#18#23'>'#196#144#131'\'#174#159#216#191#250#250
+  +#229#239#230#161#161'1:}'#218#201'tk'#151#1#27'>,'#228#136#253#19#231#199'`x'
+  +'N'#141#141'n'#249#159#19#11'g'#1#252'?'#20'1'#228#136#243#163#156'_'#131#161
+  +#151#140#198'v'#246#31#229#165#190#190#15'2`'#195#135#152#218#252#254#141#247
+  +'G|'#127#249'\'#165#242#254#254#4'I'#10'Z'#7#0#0#9'TMainMenu'#9'MainMenu1'#6
+  +'Images'#7#14'um2_image_list'#4'Left'#3'`'#1#3'Top'#3#184#1#0#9'TMenuItem'#9
+  +'MenuItem2'#7'Caption'#6#4'File'#0#9'TMenuItem'#9'MenuItem3'#7'Caption'#6#21
+  +'Open tracefile reader'#7'Visible'#8#0#0#9'TMenuItem'#9'MenuItem5'#7'Caption'
+  +#6#24'Debug: Process tracefile'#7'Visible'#8#7'OnClick'#7#16'menu_item5_clic'
+  +'k'#0#0#9'TMenuItem'#9'MenuItem4'#7'Caption'#6#5'Close'#10'ImageIndex'#2#3#7
+  +'OnClick'#7#14'MenuItem4Click'#0#0#0#0#11'TOpenDialog'#11'OpenDialog1'#4'Lef'
+  +'t'#3#248#0#0#0#10'TPopupMenu'#13'pm_set_hotkey'#6'Images'#7#14'um2_image_li'
+  ,'st'#7'OnPopup'#7#19'pm_set_hotkey_popup'#4'Left'#3#208#0#3'Top'#3#200#1#0#9
+  +'TMenuItem'#13'mi_set_hotkey'#7'Caption'#6#10'Set hotkey'#10'ImageIndex'#2#1
+  +#7'OnClick'#7#19'mi_set_hotkey_click'#0#0#9'TMenuItem'#16'mi_remove_hotkey'#7
+  +'Caption'#6#13'Remove hotkey'#10'ImageIndex'#2#0#7'OnClick'#7#22'mi_remove_h'
+  +'otkey_click'#0#0#0#6'TTimer'#20't_threadlist_updater'#8'Interval'#3#250#0#7
+  +'OnTimer'#7#26't_threadlist_updater_timer'#4'Left'#3#197#1#3'Top'#3#245#0#0#0
+  +#10'TPopupMenu'#13'pm_threadlist'#7'OnPopup'#7#19'pm_threadlist_popup'#4'Lef'
+  +'t'#3#201#1#3'Top'#3'@'#1#0#9'TMenuItem'#19'mi_get_range_config'#7'Caption'#6
+  +#15'Get rangeconfig'#7'OnClick'#7#25'mi_get_range_config_click'#0#0#0#0
+]);

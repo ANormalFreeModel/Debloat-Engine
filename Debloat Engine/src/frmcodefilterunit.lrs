@@ -1,0 +1,165 @@
+LazarusResources.Add('tfrm_code_filter','FORMDATA',[
+  'TPF0'#16'tfrm_code_filter'#15'frm_code_filter'#4'Left'#3'P'#2#6'Height'#3'd'
+  +#1#3'Top'#3#222#1#5'Width'#3#229#2#8'AutoSize'#9#7'Caption'#6#11'Code Filter'
+  +#12'ClientHeight'#3'd'#1#11'ClientWidth'#3#229#2#7'OnClose'#7#9'FormClose'#8
+  +'OnCreate'#7#10'FormCreate'#9'OnDestroy'#7#11'FormDestroy'#6'OnShow'#7#8'For'
+  +'mShow'#8'Position'#7#14'poScreenCenter'#10'LCLVersion'#6#7'2.2.2.0'#0#6'TLa'
+  +'bel'#6'Label1'#4'Left'#2#0#6'Height'#2'-'#3'Top'#2#0#5'Width'#3#229#2#5'Ali'
+  +'gn'#7#5'alTop'#7'Caption'#12#25#1#0#0'This will place software breakpoints('
+  +'0xcc) on many locations of interest (Usually CALLs) and then track which on'
+  +'es get executed and which ones do not.'#13#10'By specifying that some code '
+  +'has been executed and some not you can filter down the list till it''s only'
+  +' ones you''re interested in'#11'ParentColor'#8#8'WordWrap'#9#0#0#6'TPanel'#6
+  +'Panel1'#22'AnchorSideLeft.Control'#7#5'Owner'#21'AnchorSideTop.Control'#7#9
+  +'pnlStatus'#18'AnchorSideTop.Side'#7#9'asrBottom'#23'AnchorSideRight.Control'
+  +#7#5'Owner'#20'AnchorSideRight.Side'#7#9'asrBottom'#24'AnchorSideBottom.Cont'
+  +'rol'#7#5'Owner'#21'AnchorSideBottom.Side'#7#9'asrBottom'#4'Left'#2#0#6'Heig'
+  +'ht'#3#142#0#3'Top'#3#214#0#5'Width'#3#229#2#7'Anchors'#11#5'akTop'#6'akLeft'
+  +#7'akRight'#8'akBottom'#0#17'BorderSpacing.Top'#2#4#10'BevelOuter'#7#6'bvNon'
+  +'e'#7'Caption'#6#6'Panel1'#12'ClientHeight'#3#142#0#11'ClientWidth'#3#229#2#8
+  +'TabOrder'#2#0#0#6'TLabel'#16'lbl_address_list'#4'Left'#2#0#6'Height'#2#15#3
+  +'Top'#2#0#5'Width'#3#229#2#5'Align'#7#5'alTop'#7'Caption'#6#12'Address List'
+  +#11'ParentColor'#8#0#0#9'TListView'#10'lv_results'#4'Left'#2#0#6'Height'#2'`'
+  +#3'Top'#2#15#5'Width'#3#229#2#5'Align'#7#8'alClient'#7'Columns'#14#1#7'Capti'
+  +'on'#6#7'Address'#5'Width'#2'd'#0#1#8'AutoSize'#9#7'Caption'#6#8'Executed'#5
+  +'Width'#2'?'#0#0#13'HideSelection'#8#11'MultiSelect'#9#9'OwnerData'#9#9'Popu'
+  +'pMenu'#7#9'pmResults'#8'ReadOnly'#9#9'RowSelect'#9#8'TabOrder'#2#0#9'ViewSt'
+  +'yle'#7#8'vsReport'#6'OnData'#7#15'lv_results_data'#10'OnDblClick'#7#20'lv_r'
+  +'esults_dbl_click'#0#0#6'TPanel'#6'Panel4'#4'Left'#2#0#6'Height'#2#31#3'Top'
+  +#2'o'#5'Width'#3#229#2#5'Align'#7#8'alBottom'#8'AutoSize'#9#10'BevelOuter'#7
+  +#6'bvNone'#11'BorderWidth'#2#3#12'ClientHeight'#2#31#11'ClientWidth'#3#229#2
+  +#8'TabOrder'#2#1#0#7'TButton'#13'btn_show_list'#22'AnchorSideLeft.Control'#7
+  +#6'Panel4'#19'AnchorSideLeft.Side'#7#9'asrCenter'#4'Left'#3'I'#1#6'Height'#2
+  +#25#3'Top'#2#3#5'Width'#2'S'#8'AutoSize'#9#7'Caption'#6#12'Refresh list'#7'O'
+  +'nClick'#7#19'btn_show_list_click'#8'TabOrder'#2#0#0#0#0#0#6'TPanel'#6'Panel'
+  +'5'#22'AnchorSideLeft.Control'#7#5'Owner'#21'AnchorSideTop.Control'#7#6'Labe'
+  +'l1'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#8#6'Height'#2'x'#3'Top'
+  +#2'5'#5'Width'#3#129#1#8'AutoSize'#9#18'BorderSpacing.Left'#2#8#17'BorderSpa'
+  +'cing.Top'#2#8#10'BevelOuter'#7#6'bvNone'#12'ClientHeight'#2'x'#11'ClientWid'
+  +'th'#3#129#1#8'TabOrder'#2#1#0#9'TGroupBox'#9'GroupBox1'#22'AnchorSideLeft.C'
+  +'ontrol'#7#6'Panel3'#19'AnchorSideLeft.Side'#7#9'asrBottom'#20'AnchorSideRig'
+  +'ht.Side'#7#9'asrBottom'#4'Left'#3#255#0#6'Height'#2'x'#3'Top'#2#0#5'Width'#3
+  +#130#0#8'AutoSize'#9#18'BorderSpacing.Left'#2#8#7'Caption'#6#17'Load address'
+  +' list'#18'ChildSizing.Layout'#7#29'cclLeftToRightThenTopToBottom'#27'ChildS'
+  +'izing.ControlsPerLine'#2#1#12'ClientHeight'#2'd'#11'ClientWidth'#2'~'#8'Tab'
+  +'Order'#2#0#0#7'TButton'#29'btn_load_addresses_from_trace'#4'Left'#2#0#6'Hei'
+  +'ght'#2#25#4'Hint'#6';Load a previous trace and filters out the CALL''s from'
+  +' there'#3'Top'#2#0#5'Width'#2'~'#8'AutoSize'#9#7'Caption'#6#10'From Trace'#7
+  +'OnClick'#7'#btn_load_addresses_from_trace_click'#8'TabOrder'#2#0#0#0#7'TBut'
+  +'ton#btn_load_addresses_by_disassembling'#4'Left'#2#0#6'Height'#2#25#4'Hint'
+  +#6'xDisassembles the code and marks calls.  This can be inaccurate and might'
+  +' end up writing 0xcc''s at random/wrong locations'#3'Top'#2#25#5'Width'#2'~'
+  +#8'AutoSize'#9#7'Caption'#6#17'From Disassembler'#7'OnClick'#7')btn_load_add'
+  +'resses_by_disassembling_click'#14'ParentShowHint'#8#8'ShowHint'#9#8'TabOrde'
+  +'r'#2#1#0#0#7'TButton'#20'btn_from_unwind_info'#4'Left'#2#0#6'Height'#2#25#3
+  +'Top'#2'2'#5'Width'#2'~'#7'Caption'#6#16'From Unwind Info'#7'OnClick'#7#26'b'
+  +'tn_from_unwind_info_click'#8'TabOrder'#2#3#0#0#7'TButton'#28'btn_load_addre'
+  +'sses_from_file'#4'Left'#2#0#6'Height'#2#25#4'Hint'#6'jLoads a file containi'
+  +'ng a list of addresses (e.g from a previous filter session or from the bran'
+  +'ch mapper)'#3'Top'#2'K'#5'Width'#2'~'#8'AutoSize'#9#7'Caption'#6#9'From Fil'
+  +'e'#7'OnClick'#7'"btn_load_addresses_from_file_click'#14'ParentShowHint'#8#8
+  +'ShowHint'#9#8'TabOrder'#2#2#0#0#0#6'TPanel'#6'Panel3'#22'AnchorSideLeft.Con'
+  +'trol'#7#6'Panel5'#21'AnchorSideTop.Control'#7#6'Panel5'#4'Left'#2#0#6'Heigh'
+  +'t'#2'd'#3'Top'#2#0#5'Width'#3#247#0#8'AutoSize'#9#10'BevelOuter'#7#6'bvNone'
+  +#12'ClientHeight'#2'd'#11'ClientWidth'#3#247#0#8'TabOrder'#2#1#7'OnClick'#7
+  +#12'panel3_click'#0#7'TButton'#9'btn_start'#22'AnchorSideLeft.Control'#7#6'P'
+  ,'anel2'#21'AnchorSideTop.Control'#7#6'Panel2'#18'AnchorSideTop.Side'#7#9'asr'
+  +'Bottom'#4'Left'#2#0#6'Height'#2#25#3'Top'#2'K'#5'Width'#2'K'#8'AutoSize'#9
+  +#17'BorderSpacing.Top'#2#8#7'Caption'#6#5'Start'#20'Constraints.MinWidth'#2
+  +'K'#7'Enabled'#8#7'OnClick'#7#15'btn_start_click'#8'TabOrder'#2#0#0#0#7'TBut'
+  +'ton'#8'btn_stop'#22'AnchorSideLeft.Control'#7#9'btn_start'#19'AnchorSideLef'
+  +'t.Side'#7#9'asrBottom'#21'AnchorSideTop.Control'#7#9'btn_start'#4'Left'#2'O'
+  +#6'Height'#2#25#3'Top'#2'K'#5'Width'#2'K'#8'AutoSize'#9#18'BorderSpacing.Lef'
+  +'t'#2#4#7'Caption'#6#4'Stop'#20'Constraints.MinWidth'#2'K'#7'Enabled'#8#7'On'
+  +'Click'#7#14'btn_stop_click'#8'TabOrder'#2#1#0#0#7'TButton'#9'btnCancel'#22
+  +'AnchorSideLeft.Control'#7#8'btn_stop'#19'AnchorSideLeft.Side'#7#9'asrBottom'
+  +#21'AnchorSideTop.Control'#7#8'btn_stop'#4'Left'#3#158#0#6'Height'#2#25#4'Hi'
+  +'nt'#6#29'Cancels the current operation'#3'Top'#2'K'#5'Width'#2'K'#18'Border'
+  +'Spacing.Left'#2#4#7'Caption'#6#6'Cancel'#7'Enabled'#8#7'OnClick'#7#16'btn_c'
+  +'ancel_click'#14'ParentShowHint'#8#8'ShowHint'#9#8'TabOrder'#2#2#7'Visible'#8
+  +#0#0#6'TPanel'#6'Panel2'#21'AnchorSideTop.Control'#7#6'Label3'#18'AnchorSide'
+  +'Top.Side'#7#9'asrBottom'#4'Left'#2#0#6'Height'#2'4'#3'Top'#2#15#5'Width'#3
+  +#147#0#8'AutoSize'#9#10'BevelOuter'#7#6'bvNone'#27'ChildSizing.VerticalSpaci'
+  +'ng'#2#2#18'ChildSizing.Layout'#7#29'cclLeftToRightThenTopToBottom'#27'Child'
+  +'Sizing.ControlsPerLine'#2#1#12'ClientHeight'#2'4'#11'ClientWidth'#3#147#0#8
+  +'TabOrder'#2#3#7'OnClick'#7#12'panel2_click'#0#7'TButton%btn_filter_out_non_'
+  +'executed_addresses'#4'Left'#2#0#6'Height'#2#25#4'Hint'#6#142'Removes all ad'
+  +'dresses from the list that have not been executed, and resets the breakpoin'
+  +'ts on the remaining addresses if the filter is active'#3'Top'#2#0#5'Width'#3
+  +#147#0#7'Caption'#6#17'Has been executed'#7'Enabled'#8#7'OnClick'#7#12'filte'
+  +'r_click'#14'ParentShowHint'#8#8'ShowHint'#9#8'TabOrder'#2#0#0#0#7'TButton!b'
+  +'tn_filter_out_executed_addresses'#3'Tag'#2#1#4'Left'#2#0#6'Height'#2#25#4'H'
+  +'int'#6#138'Removes all addresses from the list that have been executed, and'
+  +' resets the breakpoints on the remaining addresses if the filter is active'
+  +#3'Top'#2#27#5'Width'#3#147#0#7'Caption'#6#21'Has not been executed'#7'Enabl'
+  +'ed'#8#7'OnClick'#7#12'filter_click'#14'ParentShowHint'#8#8'ShowHint'#9#8'Ta'
+  +'bOrder'#2#1#0#0#0#6'TLabel'#6'Label3'#18'AnchorSideTop.Side'#7#9'asrBottom'
+  +#4'Left'#2#0#6'Height'#2#15#3'Top'#2#0#5'Width'#3#239#0#7'Caption'#6'/Addres'
+  +'ses executed since last filter operation:'#11'ParentColor'#8#0#0#6'TLabel'
+  +#17'lbl_execute_count'#22'AnchorSideLeft.Control'#7#6'Label3'#19'AnchorSideL'
+  +'eft.Side'#7#9'asrBottom'#21'AnchorSideTop.Control'#7#6'Label3'#4'Left'#3#241
+  +#0#6'Height'#2#15#3'Top'#2#0#5'Width'#2#6#18'BorderSpacing.Left'#2#2#7'Capti'
+  +'on'#6#1'0'#11'ParentColor'#8#0#0#0#0#6'TPanel'#9'pnlStatus'#22'AnchorSideLe'
+  +'ft.Control'#7#5'Owner'#21'AnchorSideTop.Control'#7#6'Panel5'#18'AnchorSideT'
+  +'op.Side'#7#9'asrBottom'#23'AnchorSideRight.Control'#7#5'Owner'#20'AnchorSid'
+  +'eRight.Side'#7#9'asrBottom'#4'Left'#2#0#6'Height'#2'%'#3'Top'#3#173#0#5'Wid'
+  +'th'#3#229#2#7'Anchors'#11#5'akTop'#6'akLeft'#7'akRight'#0#8'AutoSize'#9#10
+  +'BevelOuter'#7#6'bvNone'#12'ClientHeight'#2'%'#11'ClientWidth'#3#229#2#8'Tab'
+  +'Order'#2#2#7'Visible'#8#0#6'TLabel'#9'lblStatus'#22'AnchorSideLeft.Control'
+  +#7#9'pnlStatus'#21'AnchorSideTop.Control'#7#9'pnlStatus'#4'Left'#2#0#6'Heigh'
+  +'t'#2#15#3'Top'#2#0#5'Width'#2'\'#7'Caption'#6#15'Doing something'#11'Parent'
+  +'Color'#8#0#0#12'TProgressBar'#11'pb_progress'#22'AnchorSideLeft.Control'#7#9
+  +'pnlStatus'#21'AnchorSideTop.Control'#7#9'lblStatus'#18'AnchorSideTop.Side'#7
+  +#9'asrBottom'#23'AnchorSideRight.Control'#7#9'pnlStatus'#20'AnchorSideRight.'
+  +'Side'#7#9'asrBottom'#4'Left'#2#0#6'Height'#2#20#3'Top'#2#17#5'Width'#3#229#2
+  +#7'Anchors'#11#5'akTop'#6'akLeft'#7'akRight'#0#17'BorderSpacing.Top'#2#2#8'T'
+  +'abOrder'#2#0#0#0#0#7'TButton'#24'frm_launch_branch_mapper'#22'AnchorSideLef'
+  +'t.Control'#7#6'Panel5'#19'AnchorSideLeft.Side'#7#9'asrBottom'#21'AnchorSide'
+  +'Top.Control'#7#6'Panel5'#4'Left'#3#145#1#6'Height'#2#25#4'Hint'#12#20#1#0#0
+  +'Starts a single stepping (branch only) trace and records all unique IP''s e'
+  +'ncountered.  You can use the results from this with the "From File" address'
+  +' list'#13#10'Make sure that the code you''re interested in is executed at l'
+  +'east once'#13#10#13#10'<WARNING: SLOW and recommended as last resort>'#3'To'
+  +'p'#2'5'#5'Width'#3#149#0#8'AutoSize'#9#18'BorderSpacing.Left'#2#8#19'Border'
+  +'Spacing.Right'#2#16#7'Caption'#6#20'Launch branch mapper'#7'OnClick'#7#30'f'
+  +'rm_launch_branch_mapper_click'#14'ParentShowHint'#8#8'ShowHint'#9#8'TabOrde'
+  +'r'#2#3#0#0#6'TTimer'#6'Timer1'#8'Interval'#2'd'#7'OnTimer'#7#11'Timer1Timer'
+  +#4'Left'#3#208#0#3'Top'#2'H'#0#0#11'TOpenDialog'#10'OpenDialog'#4'Left'#3#24
+  +#2#3'Top'#2'`'#0#0#10'TPopupMenu'#9'pmResults'#6'Images'#7#13'cf_image_list'
+  +#7'OnPopup'#7#16'pm_results_popup'#4'Left'#2'p'#3'Top'#3#240#0#0#9'TMenuItem'
+  ,#20'mi_save_address_list'#7'Caption'#6#16'Save addresslist'#10'ImageIndex'#2
+  +#2#7'OnClick'#7#26'mi_save_address_list_click'#0#0#9'TMenuItem'#9'MenuItem4'
+  +#7'Caption'#6#1'-'#0#0#9'TMenuItem'#13'mi_clear_list'#7'Caption'#6#10'Clear '
+  +'list'#10'ImageIndex'#2#1#7'OnClick'#7#19'mi_clear_list_click'#0#0#9'TMenuIt'
+  +'em'#24'mi_delete_selected_items'#7'Caption'#6#25'Delete selected addresses'
+  +#10'ImageIndex'#2#0#8'ShortCut'#2'.'#7'OnClick'#7#30'mi_delete_selected_item'
+  +'s_click'#0#0#0#11'TSaveDialog'#10'SaveDialog'#4'Left'#3#200#0#3'Top'#3#248#0
+  +#0#0#10'TImageList'#13'cf_image_list'#4'Left'#3#149#1#3'Top'#3#2#1#6'Bitmap'
+  +#10'u'#2#0#0'Lz'#3#0#0#0#16#0#0#0#16#0#0#0'_'#2#0#0#0#0#0#0'x'#218#221#147'M'
+  +'HTQ'#20#199#31'E'#144#129#16'-'#163#132'V!'#184'R'#4'1'#218#136#161#11'7C'
+  +#184#152'E'#203#17#219#137#141#136#139'H'#8'\$'#161#228'f'#6#27'"'#24'f3'#248
+  +#137'c'#217'H'#137#175#22'J3'#233#164'F'#31'3'#195#248#137#140#210#131'I'#156
+  +'>'#166#211#253#171''''#238'<'#222#147'y'#190' t'#241#135#251#238'9'#191's'
+  +#207#253#223#243#136'H'#161#19#162#173'4'#21#187'nQ '#153#160#18'}'#12'{'#136
+  +'!'#199#140'G'#188#252'*'#209#141'k'#148#144'k`'#141'='#196#144'c'#198#203'y'
+  +'\'#195'h'#239#176';'#232#243#173#176'F5'#172#178'vy;'#253#219#245#207#238
+  +#251#217#157#159#147#160'H$S'#222#222#30#247#214#214#206#127#174#168'x'#251
+  +#19#194#26'{'#136#153'q'#154#246#171#168#181#245#203'c'#145'OPUU4'#227'p,D!'
+  +#172'y'#31'9'#200#213#179'N'#231#210'k'#196#27#26#222'/'#141#141'm;'#178#217
+  +#223'g8'#142'5'#246#16'C'#14'r'#229#26'|ns'#243#167#209'L&'#191#182#172#222
+  +#222#213';r'#31'|_>'#215#140#205#229'H'#233#234'J'#221'G^uut'#187#174'n>'#142
+  +'5{'#133'5'#250'3bE'#239#167#221#238#248'^'#127'55s'#203#139#139';'#165#200
+  +#197'7'#251#12#127#228#251#202#190#184'\'#31'G'#15#250'[H'#165#178#151#216#15
+  +'0'#252'F'#240'X'#207#174#175#127#191' |zs'#224#151#154'N'#255'8/'#199#193
+  +#240#251#234#249'dr'#247'2{-<'#29#18#190#156#213#215'g^'#223#127','#246#173
+  +'L'#220's'#21'lGG'#194'#'#246'O'#25'x'#242#183#127#217'?U'#213#174#11#127#191
+  +#226#187#187'{'#249#30'|7'#242'T'#246#143#223'O'#212'JUVFv'#197':'#231#243'm'
+  +'4'#153#205#0#222#152#239#198#243','#207#173#223#191#233'<'#140#197#140#201
+  +#243'cq~?'#24#205#175#221#255#199#206#255#251#228#169'B^'#143'B'#143#30#238
+  +'+'#244#204'C/U5O'#227#225'0'#5#130'Az'#241'j'#152#144'?3'#219#226#182#194
+  +#223#237#236'$E'#17#177#137#224#30'/'#215'8*'#207'5'#10#225#189'>'#31#221'll'
+  +#164#231#147#3'y<'#171#191'_'#161#190#158'}'#13#14#181'Qxj'#196'P'#161#137#7
+  +#134#252'q'#151'?p'#142#130#3#23'-'#9#12#243#239#230'n'#139#167#140'Y'#18#24
+  +#153'_Y'#153#22#255'c'#168' !W'#207#255#239#243'5m'#150#214#214#212#130#132
+  +#220#127#201#15#14'_'#161#169#233'zK'#2#3#246#15'BiM'#187#0#0#0
+]);

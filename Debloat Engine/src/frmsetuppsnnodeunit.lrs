@@ -1,0 +1,191 @@
+LazarusResources.Add('tfrm_setup_psn_node','FORMDATA',[
+  'TPF0'#19'tfrm_setup_psn_node'#18'frm_setup_psn_node'#4'Left'#3#130#1#6'Heigh'
+  +'t'#3#175#1#3'Top'#3#133#0#5'Width'#3'j'#1#8'AutoSize'#9#11'BorderIcons'#11
+  +#12'biSystemMenu'#0#11'BorderStyle'#7#8'bsSingle'#7'Caption'#6#30'Setup poin'
+  +'terscan network node'#12'ClientHeight'#3#175#1#11'ClientWidth'#3'j'#1#8'OnC'
+  +'reate'#7#10'FormCreate'#6'OnShow'#7#8'FormShow'#8'Position'#7#14'poScreenCe'
+  +'nter'#10'LCLVersion'#6#7'2.2.2.0'#0#9'TCheckBox'#20'cb_max_found_results'#22
+  +'AnchorSideLeft.Control'#7#24'cb_connect_to_other_node'#21'AnchorSideTop.Con'
+  +'trol'#7#14'edt_connect_ip'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2
+  +#14#6'Height'#2#19#4'Hint'#12';'#1#0#0'This will terminate all the children '
+  +'and disconnect from the parent after having found at least the given amount'
+  +' of results'#13#10'It''s slightly innacurate as the check is only done ever'
+  +'y 10 seconds or so'#13#10#13#10'Note: This only has effect when there is at'
+  +' least one parent in the queue. Otherwise it''s not going to disconnect'#3
+  +'Top'#3#29#1#5'Width'#3#10#1#17'BorderSpacing.Top'#2#3#19'BorderSpacing.Righ'
+  +'t'#2#3#7'Caption'#6'.Stop scans after finding max amount of results'#14'Par'
+  +'entShowHint'#8#8'ShowHint'#9#8'TabOrder'#2#0#0#0#5'TEdit'#23'edt_max_result'
+  +'s_to_find'#22'AnchorSideLeft.Control'#7#20'cb_max_found_results'#21'AnchorS'
+  +'ideTop.Control'#7#20'cb_max_found_results'#18'AnchorSideTop.Side'#7#9'asrBo'
+  +'ttom'#4'Left'#2#14#6'Height'#2#23#3'Top'#3'0'#1#5'Width'#2'P'#8'TabOrder'#2
+  +#1#0#0#9'TCheckBox'#19'cb_max_time_to_scan'#22'AnchorSideLeft.Control'#7#23
+  +'edt_max_results_to_find'#21'AnchorSideTop.Control'#7#23'edt_max_results_to_'
+  +'find'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#14#6'Height'#2#19#4'H'
+  +'int'#6#229'This will terminate all the children and disconnect from the par'
+  +'ent after scanning for the given amount of time.'#13#10#13#10'Note: This on'
+  +'ly has effect when there is at least one parent in the queue. Otherwise it'
+  +'''s not going to disconnect'#3'Top'#3'G'#1#5'Width'#3#173#0#7'Caption'#6#30
+  +'Stop scans after specific time'#14'ParentShowHint'#8#8'ShowHint'#9#8'TabOrd'
+  +'er'#2#2#0#0#5'TEdit'#20'edt_max_time_to_scan'#22'AnchorSideLeft.Control'#7
+  +#19'cb_max_time_to_scan'#21'AnchorSideTop.Control'#7#19'cb_max_time_to_scan'
+  +#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#14#6'Height'#2#23#3'Top'#3
+  +'Z'#1#5'Width'#2'P'#8'TabOrder'#2#3#0#0#6'TLabel'#6'Label4'#22'AnchorSideLef'
+  +'t.Control'#7#20'edt_max_time_to_scan'#19'AnchorSideLeft.Side'#7#9'asrBottom'
+  +#21'AnchorSideTop.Control'#7#20'edt_max_time_to_scan'#18'AnchorSideTop.Side'
+  +#7#9'asrCenter'#4'Left'#2'a'#6'Height'#2#15#3'Top'#3'^'#1#5'Width'#2','#18'B'
+  +'orderSpacing.Left'#2#3#7'Caption'#6#7'Seconds'#11'ParentColor'#8#0#0#6'TLab'
+  +'el'#6'Label3'#22'AnchorSideLeft.Control'#7#23'edt_max_results_to_find'#19'A'
+  +'nchorSideLeft.Side'#7#9'asrBottom'#21'AnchorSideTop.Control'#7#23'edt_max_r'
+  +'esults_to_find'#18'AnchorSideTop.Side'#7#9'asrCenter'#4'Left'#2'a'#6'Height'
+  +#2#15#3'Top'#3'4'#1#5'Width'#2'k'#18'BorderSpacing.Left'#2#3#7'Caption'#6#19
+  +'Found pointer paths'#11'ParentColor'#8#0#0#9'TComboBox'#11'cb_priority'#22
+  +'AnchorSideLeft.Control'#7#12'lbl_priority'#21'AnchorSideTop.Control'#7#12'l'
+  +'bl_priority'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2'h'#6'Height'#2
+  +#23#3'Top'#2#15#5'Width'#3#140#0#10'ItemHeight'#2#15#9'ItemIndex'#2#2#13'Ite'
+  +'ms.Strings'#1#6#4'Idle'#6#6'Lowest'#6#5'Lower'#6#6'Normal'#6#6'Higher'#6#7
+  +'Highest'#6#12'TimeCritical'#0#5'Style'#7#14'csDropDownList'#8'TabOrder'#2#4
+  +#4'Text'#6#5'Lower'#0#0#6'TLabel'#12'lbl_priority'#22'AnchorSideLeft.Control'
+  +#7#6'Panel2'#19'AnchorSideLeft.Side'#7#9'asrBottom'#21'AnchorSideTop.Control'
+  +#7#5'Owner'#4'Left'#2'h'#6'Height'#2#15#3'Top'#2#0#5'Width'#2'&'#18'BorderSp'
+  +'acing.Left'#2#10#7'Caption'#6#8'Priority'#11'ParentColor'#8#0#0#6'TLabel'#15
+  +'lbl_public_name'#22'AnchorSideLeft.Control'#7#6'Panel2'#21'AnchorSideTop.Co'
+  +'ntrol'#7#6'Panel2'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#14#6'Hei'
+  +'ght'#2#15#3'Top'#2'&'#5'Width'#2'B'#7'Caption'#6#11'Public name'#11'ParentC'
+  +'olor'#8#0#0#5'TEdit'#14'edt_publicname'#22'AnchorSideLeft.Control'#7#15'lbl'
+  +'_public_name'#21'AnchorSideTop.Control'#7#15'lbl_public_name'#18'AnchorSide'
+  +'Top.Side'#7#9'asrBottom'#23'AnchorSideRight.Control'#7#11'cb_priority'#20'A'
+  +'nchorSideRight.Side'#7#9'asrBottom'#4'Left'#2#14#6'Height'#2#23#3'Top'#2'5'
+  +#5'Width'#3#230#0#7'Anchors'#11#5'akTop'#6'akLeft'#7'akRight'#0#8'TabOrder'#2
+  +#5#0#0#6'TLabel'#15'lbl_listen_port'#22'AnchorSideLeft.Control'#7#14'edt_pub'
+  +'licname'#21'AnchorSideTop.Control'#7#14'edt_publicname'#18'AnchorSideTop.Si'
+  +'de'#7#9'asrBottom'#4'Left'#2#14#6'Height'#2#15#3'Top'#2'L'#5'Width'#2'8'#7
+  +'Caption'#6#11'Listen port'#11'ParentColor'#8#0#0#5'TEdit'#7'edtPort'#22'Anc'
+  +'horSideLeft.Control'#7#15'lbl_listen_port'#21'AnchorSideTop.Control'#7#15'l'
+  +'bl_listen_port'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#14#6'Height'
+  +#2#23#3'Top'#2'['#5'Width'#3#144#0#8'TabOrder'#2#6#4'Text'#6#5'52737'#0#0#5
+  ,'TEdit'#19'edt_parent_password'#22'AnchorSideLeft.Control'#7#19'lbl_password'
+  +'_parent'#19'AnchorSideLeft.Side'#7#9'asrBottom'#21'AnchorSideTop.Control'#7
+  +#16'cb_allow_parents'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2'R'#6'H'
+  +'eight'#2#23#3'Top'#3#133#0#5'Width'#3#143#0#18'BorderSpacing.Left'#2#8#8'Ec'
+  +'hoMode'#7#10'emPassword'#8'OnChange'#7#27'edt_connect_password_change'#12'P'
+  +'asswordChar'#6#1'*'#8'TabOrder'#2#7#0#0#9'TCheckBox'#24'cb_connect_to_other'
+  +'_node'#22'AnchorSideLeft.Control'#7#17'cb_allow_children'#21'AnchorSideTop.'
+  +'Control'#7#22'cb_auto_trust_children'#18'AnchorSideTop.Side'#7#9'asrBottom'
+  +#4'Left'#2#14#6'Height'#2#19#4'Hint'#6'1Connect to another system as it''s p'
+  +'arent or child'#3'Top'#3#225#0#5'Width'#3#154#0#17'BorderSpacing.Top'#2#8#7
+  +'Caption'#6#24'Connect to other node as'#8'OnChange'#7#31'cb_connect_to_othe'
+  +'r_node_change'#14'ParentShowHint'#8#8'ShowHint'#9#8'TabOrder'#2#8#0#0#9'TCh'
+  +'eckBox'#22'cb_auto_trust_children'#22'AnchorSideLeft.Control'#7#18'lbl_pass'
+  +'word_child'#21'AnchorSideTop.Control'#7#18'edt_child_password'#18'AnchorSid'
+  +'eTop.Side'#7#9'asrBottom'#4'Left'#2#24#6'Height'#2#19#4'Hint'#12#8#3#0#0'No'
+  +'rmally when a worker terminates before the scan is done it will send all it'
+  +'''s paths to it''s connected node and then close, but if the system would c'
+  +'rash it wouldn''t be able to send it''s queues to the node, causing in a lo'
+  +'ss of possible paths to examine'#13#10#13#10'When unchecked the owning cont'
+  +'roller/scanner will only send it one pointerpath queue element at a time an'
+  +'d remembers that queue element until the worker reports that it has 0 queue'
+  +' elements, meaning it successfully completed the work item.'#13#10'Also not'
+  +'e that under normal circumstaces the node will accept new paths from the wo'
+  +'rker, but in the case of non stable workers this is not done and the worker'
+  +' has to do all the sub paths it generated itself'#13#10#13#10'In the node s'
+  +'creen you will be able to change the state of a worker'#3'Top'#3#198#0#5'Wi'
+  +'dth'#3#24#1#19'BorderSpacing.Right'#2#3#7'Caption'#6'3Automatically trust s'
+  +'tability of all new childnodes'#7'Checked'#9#14'ParentShowHint'#8#8'ShowHin'
+  +'t'#9#5'State'#7#9'cbChecked'#8'TabOrder'#2#9#0#0#5'TEdit'#18'edt_child_pass'
+  +'word'#22'AnchorSideLeft.Control'#7#19'lbl_password_parent'#19'AnchorSideLef'
+  +'t.Side'#7#9'asrBottom'#21'AnchorSideTop.Control'#7#17'cb_allow_children'#18
+  +'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2'R'#6'Height'#2#23#3'Top'#3#175
+  +#0#5'Width'#3#143#0#18'BorderSpacing.Left'#2#8#8'EchoMode'#7#10'emPassword'#9
+  +'MaxLength'#2#16#12'PasswordChar'#6#1'*'#8'TabOrder'#2#10#0#0#9'TCheckBox'#17
+  +'cb_allow_children'#22'AnchorSideLeft.Control'#7#16'cb_allow_parents'#21'Anc'
+  +'horSideTop.Control'#7#19'edt_parent_password'#18'AnchorSideTop.Side'#7#9'as'
+  +'rBottom'#4'Left'#2#14#6'Height'#2#19#3'Top'#3#156#0#5'Width'#3#190#0#7'Capt'
+  +'ion'#6#31'Allow children to connect to me'#7'Checked'#9#5'State'#7#9'cbChec'
+  +'ked'#8'TabOrder'#2#11#0#0#5'TEdit'#16'edt_connect_port'#22'AnchorSideLeft.C'
+  +'ontrol'#7#14'edt_connect_ip'#19'AnchorSideLeft.Side'#7#9'asrBottom'#21'Anch'
+  +'orSideTop.Control'#7#14'edt_connect_ip'#4'Left'#3#174#0#6'Height'#2#23#3'To'
+  +'p'#3#3#1#5'Width'#2'E'#18'BorderSpacing.Left'#2#5#7'Enabled'#8#8'TabOrder'#2
+  +#12#4'Text'#6#5'52737'#0#0#6'TLabel'#7'lblPort'#22'AnchorSideLeft.Control'#7
+  +#16'edt_connect_port'#21'AnchorSideTop.Control'#7#24'cb_connect_to_other_nod'
+  +'e'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#3#174#0#6'Height'#2#15#3'T'
+  +'op'#3#244#0#5'Width'#2#22#7'Caption'#6#4'Port'#7'Enabled'#8#11'ParentColor'
+  +#8#0#0#5'TEdit'#20'edt_connect_password'#22'AnchorSideLeft.Control'#7#16'edt'
+  +'_connect_port'#19'AnchorSideLeft.Side'#7#9'asrBottom'#21'AnchorSideTop.Cont'
+  +'rol'#7#14'edt_connect_ip'#4'Left'#3#248#0#6'Height'#2#23#3'Top'#3#3#1#5'Wid'
+  +'th'#2'm'#18'BorderSpacing.Left'#2#5#19'BorderSpacing.Right'#2#8#8'EchoMode'
+  +#7#10'emPassword'#7'Enabled'#8#8'OnChange'#7#27'edt_connect_password_change'
+  +#12'PasswordChar'#6#1'*'#8'TabOrder'#2#13#0#0#5'TEdit'#14'edt_connect_ip'#22
+  +'AnchorSideLeft.Control'#7#6'lbl_ip'#21'AnchorSideTop.Control'#7#6'lbl_ip'#18
+  +'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#24#6'Height'#2#23#3'Top'#3#3#1
+  +#5'Width'#3#145#0#7'Enabled'#8#8'TabOrder'#2#14#4'Text'#6#9'127.0.0.1'#0#0#6
+  +'TLabel'#6'lbl_ip'#22'AnchorSideLeft.Control'#7#18'lbl_password_child'#21'An'
+  +'chorSideTop.Control'#7#24'cb_connect_to_other_node'#18'AnchorSideTop.Side'#7
+  +#9'asrBottom'#4'Left'#2#24#6'Height'#2#15#3'Top'#3#244#0#5'Width'#2#10#7'Cap'
+  +'tion'#6#2'IP'#7'Enabled'#8#11'ParentColor'#8#0#0#9'TCheckBox'#16'cb_allow_p'
+  +'arents'#22'AnchorSideLeft.Control'#7#7'edtPort'#21'AnchorSideTop.Control'#7
+  +#7'edtPort'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#14#6'Height'#2#19
+  +#3'Top'#2'r'#5'Width'#3#186#0#7'Caption'#6#30'Allow parents to connect to me'
+  +#7'Checked'#9#5'State'#7#9'cbChecked'#8'TabOrder'#2#15#0#0#6'TLabel'#19'lbl_'
+  +'password_parent'#22'AnchorSideLeft.Control'#7#16'cb_allow_parents'#21'Ancho'
+  ,'rSideTop.Control'#7#19'edt_parent_password'#18'AnchorSideTop.Side'#7#9'asrC'
+  +'enter'#4'Left'#2#24#6'Height'#2#15#3'Top'#3#137#0#5'Width'#2'2'#18'BorderSp'
+  +'acing.Left'#2#10#7'Caption'#6#8'Password'#11'ParentColor'#8#0#0#6'TLabel'#18
+  +'lbl_password_child'#22'AnchorSideLeft.Control'#7#19'lbl_password_parent'#21
+  +'AnchorSideTop.Control'#7#18'edt_child_password'#18'AnchorSideTop.Side'#7#9
+  +'asrCenter'#4'Left'#2#24#6'Height'#2#15#3'Top'#3#179#0#5'Width'#2'2'#7'Capti'
+  +'on'#6#8'Password'#11'ParentColor'#8#0#0#6'TLabel'#12'lbl_password'#22'Ancho'
+  +'rSideLeft.Control'#7#20'edt_connect_password'#21'AnchorSideTop.Control'#7#24
+  +'cb_connect_to_other_node'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#3
+  +#248#0#6'Height'#2#15#3'Top'#3#244#0#5'Width'#2'2'#7'Caption'#6#8'Password'#7
+  +'Enabled'#8#11'ParentColor'#8#0#0#12'TRadioButton'#20'rb_connect_as_parent'
+  +#22'AnchorSideLeft.Control'#7#24'cb_connect_to_other_node'#19'AnchorSideLeft'
+  +'.Side'#7#9'asrBottom'#21'AnchorSideTop.Control'#7#24'cb_connect_to_other_no'
+  +'de'#4'Left'#3#173#0#6'Height'#2#19#3'Top'#3#225#0#5'Width'#2'6'#18'BorderSp'
+  +'acing.Left'#2#5#7'Caption'#6#6'parent'#7'Enabled'#8#8'TabOrder'#2#16#0#0#12
+  +'TRadioButton'#19'rb_connect_as_child'#22'AnchorSideLeft.Control'#7#20'rb_co'
+  +'nnect_as_parent'#19'AnchorSideLeft.Side'#7#9'asrBottom'#21'AnchorSideTop.Co'
+  +'ntrol'#7#24'cb_connect_to_other_node'#4'Left'#3#230#0#6'Height'#2#19#3'Top'
+  +#3#225#0#5'Width'#2'.'#18'BorderSpacing.Left'#2#3#7'Caption'#6#5'child'#7'Ch'
+  +'ecked'#9#7'Enabled'#8#8'TabOrder'#2#17#7'TabStop'#9#0#0#7'TButton'#7'Button'
+  +'1'#22'AnchorSideLeft.Control'#7#18'edt_child_password'#19'AnchorSideLeft.Si'
+  +'de'#7#9'asrBottom'#21'AnchorSideTop.Control'#7#18'edt_child_password'#18'An'
+  +'chorSideTop.Side'#7#9'asrCenter'#4'Left'#3#228#0#6'Height'#2#25#3'Top'#3#174
+  +#0#5'Width'#2#127#8'AutoSize'#9#18'BorderSpacing.Left'#2#3#19'BorderSpacing.'
+  +'Right'#2#8#7'Caption'#6#21'Setup trusted IP list'#8'TabOrder'#2#18#7'Visibl'
+  +'e'#8#0#0#9'TCheckBox'#19'cb_allow_temp_files'#22'AnchorSideLeft.Control'#7
+  +#20'edt_max_time_to_scan'#21'AnchorSideTop.Control'#7#20'edt_max_time_to_sca'
+  +'n'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#14#6'Height'#2#19#4'Hint'
+  +#12#27#1#0#0'When checked it will save the scandata files it receives into t'
+  +'emporary files on the harddisk'#13#10'If it''s unchecked these files will s'
+  +'tay in memory in their original file format as well as their extracted form'
+  +'at'#13#10#13#10'This can be useful when on a system with no disk access but'
+  +' lots of RAM'#3'Top'#3'q'#1#5'Width'#3#134#0#7'Caption'#6#21'Allow temp fil'
+  +'e usage'#7'Checked'#9#14'ParentShowHint'#8#8'ShowHint'#9#5'State'#7#9'cbChe'
+  +'cked'#8'TabOrder'#2#19#0#0#6'TPanel'#6'Panel1'#22'AnchorSideLeft.Control'#7
+  +#5'Owner'#19'AnchorSideLeft.Side'#7#9'asrCenter'#21'AnchorSideTop.Control'#7
+  +#19'cb_allow_temp_files'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2'g'#6
+  +'Height'#2''''#3'Top'#3#132#1#5'Width'#3#157#0#8'AutoSize'#9#10'BevelOuter'#7
+  +#6'bvNone'#12'ClientHeight'#2''''#11'ClientWidth'#3#157#0#8'TabOrder'#2#20#0
+  +#7'TButton'#5'btnOK'#22'AnchorSideLeft.Control'#7#6'Panel1'#21'AnchorSideTop'
+  +'.Control'#7#6'Panel1'#21'AnchorSideBottom.Side'#7#9'asrBottom'#4'Left'#2#0#6
+  +'Height'#2#25#3'Top'#2#8#5'Width'#2'K'#8'AutoSize'#9#17'BorderSpacing.Top'#2
+  +#8#20'BorderSpacing.Bottom'#2#6#7'Caption'#6#6'Launch'#20'Constraints.MinWid'
+  +'th'#2'K'#7'Default'#9#7'OnClick'#7#10'btnOKClick'#8'TabOrder'#2#0#0#0#7'TBu'
+  +'tton'#9'btnCancel'#22'AnchorSideLeft.Control'#7#5'btnOK'#19'AnchorSideLeft.'
+  +'Side'#7#9'asrBottom'#21'AnchorSideTop.Control'#7#5'btnOK'#21'AnchorSideBott'
+  +'om.Side'#7#9'asrBottom'#4'Left'#2'R'#6'Height'#2#25#3'Top'#2#8#5'Width'#2'K'
+  +#8'AutoSize'#9#18'BorderSpacing.Left'#2#7#20'BorderSpacing.Bottom'#2#6#6'Can'
+  +'cel'#9#7'Caption'#6#6'Cancel'#20'Constraints.MinWidth'#2'K'#11'ModalResult'
+  +#2#2#8'TabOrder'#2#1#0#0#0#6'TPanel'#6'Panel2'#22'AnchorSideLeft.Control'#7#5
+  +'Owner'#21'AnchorSideTop.Control'#7#5'Owner'#4'Left'#2#14#6'Height'#2'&'#3'T'
+  +'op'#2#0#5'Width'#2'P'#8'AutoSize'#9#18'BorderSpacing.Left'#2#14#10'BevelOut'
+  +'er'#7#6'bvNone'#12'ClientHeight'#2'&'#11'ClientWidth'#2'P'#8'TabOrder'#2#21
+  +#0#6'TLabel'#16'lbl_thread_count'#22'AnchorSideLeft.Control'#7#6'Panel2'#21
+  +'AnchorSideTop.Control'#7#6'Panel2'#4'Left'#2#0#6'Height'#2#15#3'Top'#2#0#5
+  +'Width'#2'C'#7'Caption'#6#11'Threadcount'#11'ParentColor'#8#0#0#5'TEdit'#16
+  +'edt_thread_count'#22'AnchorSideLeft.Control'#7#16'lbl_thread_count'#21'Anch'
+  +'orSideTop.Control'#7#16'lbl_thread_count'#18'AnchorSideTop.Side'#7#9'asrBot'
+  +'tom'#4'Left'#2#0#6'Height'#2#23#4'Hint'#6'.The number of threads to scan.'
+  +#13#10'Hint: Can be 0'#3'Top'#2#15#5'Width'#2'P'#14'ParentShowHint'#8#8'Show'
+  +'Hint'#9#8'TabOrder'#2#0#4'Text'#6#1'0'#0#0#0#0
+]);

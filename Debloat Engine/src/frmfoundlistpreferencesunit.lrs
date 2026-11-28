@@ -1,0 +1,135 @@
+LazarusResources.Add('tfrm_foundlist_preferences','FORMDATA',[
+  'TPF0'#26'tfrm_foundlist_preferences'#23'frmFoundlistPreferences'#4'Left'#3'5'
+  +#4#6'Height'#3'/'#1#3'Top'#3'H'#1#5'Width'#3#253#1#8'AutoSize'#9#11'BorderSt'
+  +'yle'#7#8'bsSingle'#7'Caption'#6#20'Foundlist Customizer'#12'ClientHeight'#3
+  +'/'#1#11'ClientWidth'#3#253#1#8'OnCreate'#7#10'FormCreate'#6'OnShow'#7#8'For'
+  +'mShow'#8'Position'#7#17'poOwnerFormCenter'#10'LCLVersion'#6#7'2.0.6.0'#0#6
+  +'TPanel'#11'pnl_example'#22'AnchorSideLeft.Control'#7#5'Owner'#21'AnchorSide'
+  +'Top.Control'#7#6'Label2'#18'AnchorSideTop.Side'#7#9'asrBottom'#24'AnchorSid'
+  +'eBottom.Control'#7#5'Owner'#21'AnchorSideBottom.Side'#7#9'asrBottom'#4'Left'
+  +#2#0#6'Height'#3' '#1#3'Top'#2#15#5'Width'#3#160#0#7'Anchors'#11#5'akTop'#6
+  +'akLeft'#8'akBottom'#0#8'AutoSize'#9#10'BevelOuter'#7#6'bvNone'#7'Caption'#6
+  +#10'pnlExample'#12'ClientHeight'#3' '#1#11'ClientWidth'#3#160#0#8'TabOrder'#2
+  +#0#0#9'TListView'#9'ListView1'#22'AnchorSideLeft.Control'#7#11'pnl_example'
+  +#21'AnchorSideTop.Control'#7#11'pnl_example'#24'AnchorSideBottom.Control'#7
+  +#11'pnl_example'#21'AnchorSideBottom.Side'#7#9'asrBottom'#4'Left'#2#0#6'Heig'
+  +'ht'#3' '#1#3'Top'#2#0#5'Width'#3#160#0#7'Anchors'#11#5'akTop'#6'akLeft'#8'a'
+  +'kBottom'#0#7'Columns'#14#1#8'AutoSize'#9#7'Caption'#6#7'Address'#5'Width'#2
+  +'7'#0#1#8'AutoSize'#9#7'Caption'#6#5'Value'#5'Width'#2'['#0#0#13'HideSelecti'
+  +'on'#8#13'Items.LazData'#10'f'#0#0#0'f'#0#0#0#2#0#0#0#255#255#255#255#255#255
+  +#255#255#255#255#255#255#1#0#0#0#6#0#0#0'Static'#12#0#0#0'Normal value'#255
+  +#255#255#255#255#255#255#255#255#255#255#255#1#0#0#0#7#0#0#0'Dynamic'#13#0#0
+  +#0'Changed value'#255#255#255#255#255#255#255#255#9'RowSelect'#9#8'TabOrder'
+  +#2#0#9'ViewStyle'#7#8'vsReport'#16'OnCustomDrawItem'#7#27'list_view1_custom_'
+  +'draw_item'#19'OnCustomDrawSubItem'#7#31'list_view1_custom_draw_sub_item'#0#0
+  +#0#6'TPanel'#6'Panel1'#22'AnchorSideLeft.Control'#7#6'Panel2'#19'AnchorSideL'
+  +'eft.Side'#7#9'asrCenter'#21'AnchorSideTop.Control'#7#24'cb_show_static_as_s'
+  +'tatic'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#3#189#0#6'Height'#2#25
+  +#3'Top'#3#242#0#5'Width'#3#154#0#8'AutoSize'#9#17'BorderSpacing.Top'#2#20#20
+  +'BorderSpacing.Bottom'#2#8#10'BevelOuter'#7#6'bvNone'#12'ClientHeight'#2#25
+  +#11'ClientWidth'#3#154#0#8'TabOrder'#2#1#0#7'TButton'#5'btnOK'#22'AnchorSide'
+  +'Left.Control'#7#6'Panel1'#21'AnchorSideTop.Control'#7#6'Panel1'#4'Left'#2#0
+  +#6'Height'#2#25#3'Top'#2#0#5'Width'#2'K'#8'AutoSize'#9#7'Caption'#6#2'OK'#20
+  +'Constraints.MinWidth'#2'K'#7'Default'#9#11'ModalResult'#2#1#8'TabOrder'#2#0
+  +#0#0#7'TButton'#9'btnCancel'#22'AnchorSideLeft.Control'#7#5'btnOK'#19'Anchor'
+  +'SideLeft.Side'#7#9'asrBottom'#21'AnchorSideTop.Control'#7#6'Panel1'#4'Left'
+  +#2'O'#6'Height'#2#25#3'Top'#2#0#5'Width'#2'K'#8'AutoSize'#9#18'BorderSpacing'
+  +'.Left'#2#4#6'Cancel'#9#7'Caption'#6#6'Cancel'#20'Constraints.MinWidth'#2'K'
+  +#11'ModalResult'#2#2#8'TabOrder'#2#1#0#0#0#6'TPanel'#6'Panel2'#22'AnchorSide'
+  +'Left.Control'#7#11'pnl_example'#19'AnchorSideLeft.Side'#7#9'asrBottom'#21'A'
+  +'nchorSideTop.Control'#7#8'btn_font'#18'AnchorSideTop.Side'#7#9'asrBottom'#4
+  +'Left'#3#164#0#6'Height'#2'P'#3'Top'#2'('#5'Width'#3#204#0#8'AutoSize'#9#18
+  +'BorderSpacing.Left'#2#4#19'BorderSpacing.Right'#2#8#10'BevelOuter'#7#6'bvNo'
+  +'ne'#12'ClientHeight'#2'P'#11'ClientWidth'#3#204#0#8'TabOrder'#2#2#0#6'TPane'
+  +'l'#10'pnl_normal'#22'AnchorSideLeft.Control'#7#6'Panel2'#21'AnchorSideTop.C'
+  +'ontrol'#7#6'Panel2'#4'Left'#2#0#6'Height'#2'&'#3'Top'#2#0#5'Width'#2'`'#8'A'
+  +'utoSize'#9#10'BevelOuter'#7#6'bvNone'#12'ClientHeight'#2'&'#11'ClientWidth'
+  +#2'`'#8'TabOrder'#2#0#0#6'TLabel'#6'Label4'#22'AnchorSideLeft.Control'#7#10
+  +'pnl_normal'#21'AnchorSideTop.Control'#7#10'pnl_normal'#4'Left'#2#0#6'Height'
+  +#2#15#3'Top'#2#0#5'Width'#2'G'#7'Caption'#6#12'Normal value'#11'ParentColor'
+  +#8#0#0#9'TColorBox'#9'cb_normal'#22'AnchorSideLeft.Control'#7#10'pnl_normal'
+  +#21'AnchorSideTop.Control'#7#6'Label4'#18'AnchorSideTop.Side'#7#9'asrBottom'
+  +#4'Left'#2#0#6'Height'#2#22#3'Top'#2#16#5'Width'#2'`'#5'Style'#11#16'cbStand'
+  +'ardColors'#16'cbExtendedColors'#14'cbSystemColors'#13'cbCustomColor'#13'cbP'
+  +'rettyNames'#0#8'AutoSize'#8#17'BorderSpacing.Top'#2#1#10'ItemHeight'#2#16#8
+  +'OnChange'#7#13'DisplayChange'#8'TabOrder'#2#0#0#0#0#6'TPanel'#11'pnl_change'
+  +'d'#22'AnchorSideLeft.Control'#7#10'pnl_normal'#19'AnchorSideLeft.Side'#7#9
+  +'asrBottom'#21'AnchorSideTop.Control'#7#10'pnl_normal'#4'Left'#2'd'#6'Height'
+  +#2'&'#3'Top'#2#0#5'Width'#2'd'#8'AutoSize'#9#18'BorderSpacing.Left'#2#4#10'B'
+  +'evelOuter'#7#6'bvNone'#12'ClientHeight'#2'&'#11'ClientWidth'#2'd'#8'TabOrde'
+  +'r'#2#1#0#6'TLabel'#6'Label5'#22'AnchorSideLeft.Control'#7#11'pnl_changed'#21
+  +'AnchorSideTop.Control'#7#11'pnl_changed'#4'Left'#2#0#6'Height'#2#15#3'Top'#2
+  +#0#5'Width'#2'O'#7'Caption'#6#13'Changed value'#11'ParentColor'#8#0#0#9'TCol'
+  +'orBox'#10'cb_changed'#22'AnchorSideLeft.Control'#7#11'pnl_changed'#21'Ancho'
+  +'rSideTop.Control'#7#6'Label5'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'
+  +#2#0#6'Height'#2#22#3'Top'#2#16#5'Width'#2'd'#5'Style'#11#16'cbStandardColor'
+  ,'s'#16'cbExtendedColors'#14'cbSystemColors'#13'cbCustomColor'#13'cbPrettyNam'
+  +'es'#0#8'AutoSize'#8#17'BorderSpacing.Top'#2#1#10'ItemHeight'#2#16#8'OnChang'
+  +'e'#7#13'DisplayChange'#8'TabOrder'#2#0#0#0#0#6'TPanel'#10'pnl_static'#22'An'
+  +'chorSideLeft.Control'#7#6'Panel2'#21'AnchorSideTop.Control'#7#10'pnl_normal'
+  +#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#0#6'Height'#2'&'#3'Top'#2'*'
+  +#5'Width'#2'd'#8'AutoSize'#9#17'BorderSpacing.Top'#2#4#10'BevelOuter'#7#6'bv'
+  +'None'#12'ClientHeight'#2'&'#11'ClientWidth'#2'd'#8'TabOrder'#2#2#0#6'TLabel'
+  +#6'Label1'#22'AnchorSideLeft.Control'#7#10'pnl_static'#21'AnchorSideTop.Cont'
+  +'rol'#7#10'pnl_static'#4'Left'#2#0#6'Height'#2#15#3'Top'#2#0#5'Width'#2#29#7
+  +'Caption'#6#6'Static'#11'ParentColor'#8#0#0#9'TColorBox'#9'cb_static'#22'Anc'
+  +'horSideLeft.Control'#7#10'pnl_static'#21'AnchorSideTop.Control'#7#6'Label1'
+  +#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#0#6'Height'#2#22#3'Top'#2#16
+  +#5'Width'#2'd'#5'Style'#11#16'cbStandardColors'#16'cbExtendedColors'#14'cbSy'
+  +'stemColors'#13'cbCustomColor'#13'cbPrettyNames'#0#8'AutoSize'#8#17'BorderSp'
+  +'acing.Top'#2#1#10'ItemHeight'#2#16#8'OnChange'#7#13'DisplayChange'#8'TabOrd'
+  +'er'#2#0#0#0#0#6'TPanel'#11'pnl_dynamic'#22'AnchorSideLeft.Control'#7#10'pnl'
+  +'_static'#19'AnchorSideLeft.Side'#7#9'asrBottom'#21'AnchorSideTop.Control'#7
+  +#10'pnl_static'#4'Left'#2'h'#6'Height'#2'&'#3'Top'#2'*'#5'Width'#2'd'#8'Auto'
+  +'Size'#9#18'BorderSpacing.Left'#2#4#10'BevelOuter'#7#6'bvNone'#12'ClientHeig'
+  +'ht'#2'&'#11'ClientWidth'#2'd'#8'TabOrder'#2#3#0#6'TLabel'#6'Label3'#22'Anch'
+  +'orSideLeft.Control'#7#11'pnl_dynamic'#21'AnchorSideTop.Control'#7#11'pnl_dy'
+  +'namic'#4'Left'#2#0#6'Height'#2#15#3'Top'#2#0#5'Width'#2'/'#7'Caption'#6#7'D'
+  +'ynamic'#11'ParentColor'#8#0#0#9'TColorBox'#10'cb_dynamic'#22'AnchorSideLeft'
+  +'.Control'#7#11'pnl_dynamic'#21'AnchorSideTop.Control'#7#6'Label3'#18'Anchor'
+  +'SideTop.Side'#7#9'asrBottom'#4'Left'#2#0#6'Height'#2#22#3'Top'#2#16#5'Width'
+  +#2'd'#5'Style'#11#16'cbStandardColors'#16'cbExtendedColors'#14'cbSystemColor'
+  +'s'#13'cbCustomColor'#13'cbPrettyNames'#0#8'AutoSize'#8#17'BorderSpacing.Top'
+  +#2#1#10'ItemHeight'#2#16#8'OnChange'#7#13'DisplayChange'#8'TabOrder'#2#0#0#0
+  +#0#0#6'TLabel'#6'Label2'#22'AnchorSideLeft.Control'#7#11'pnl_example'#19'Anc'
+  +'horSideLeft.Side'#7#9'asrCenter'#21'AnchorSideTop.Control'#7#5'Owner'#4'Lef'
+  +'t'#2':'#6'Height'#2#15#3'Top'#2#0#5'Width'#2'-'#7'Caption'#6#7'Example'#11
+  +'ParentColor'#8#0#0#6'TLabel'#6'Label6'#22'AnchorSideLeft.Control'#7#6'Panel'
+  +'2'#21'AnchorSideTop.Control'#7#6'Panel2'#18'AnchorSideTop.Side'#7#9'asrBott'
+  +'om'#4'Left'#3#164#0#6'Height'#2#15#3'Top'#2'|'#5'Width'#2'^'#17'BorderSpaci'
+  +'ng.Top'#2#4#7'Caption'#6#16'Background color'#11'ParentColor'#8#0#0#9'TColo'
+  +'rBox'#13'cb_background'#22'AnchorSideLeft.Control'#7#6'Panel2'#21'AnchorSid'
+  +'eTop.Control'#7#6'Label6'#18'AnchorSideTop.Side'#7#9'asrBottom'#23'AnchorSi'
+  +'deRight.Control'#7#6'Panel2'#20'AnchorSideRight.Side'#7#9'asrBottom'#4'Left'
+  +#3#164#0#6'Height'#2#22#3'Top'#3#140#0#5'Width'#3#204#0#5'Style'#11#16'cbSta'
+  +'ndardColors'#16'cbExtendedColors'#14'cbSystemColors'#13'cbCustomColor'#13'c'
+  +'bPrettyNames'#0#7'Anchors'#11#5'akTop'#6'akLeft'#7'akRight'#0#17'BorderSpac'
+  +'ing.Top'#2#1#10'ItemHeight'#2#16#8'OnChange'#7#13'DisplayChange'#8'TabOrder'
+  +#2#3#0#0#7'TButton'#8'btn_font'#22'AnchorSideLeft.Control'#7#6'Panel2'#19'An'
+  +'chorSideLeft.Side'#7#9'asrCenter'#21'AnchorSideTop.Control'#7#11'pnl_exampl'
+  +'e'#4'Left'#3#229#0#6'Height'#2#25#3'Top'#2#15#5'Width'#2'K'#8'AutoSize'#9#7
+  +'Caption'#6#4'Font'#20'Constraints.MinWidth'#2'K'#7'OnClick'#7#14'btn_font_c'
+  +'lick'#8'TabOrder'#2#4#0#0#9'TCheckBox'#24'cb_show_static_as_static'#22'Anch'
+  +'orSideLeft.Control'#7#13'cb_background'#21'AnchorSideTop.Control'#7#13'cb_c'
+  +'ompare_to'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#3#164#0#6'Height'#2
+  +#19#3'Top'#3#203#0#5'Width'#3#16#1#17'BorderSpacing.Top'#2#3#7'Caption'#6'1S'
+  +'how static addresses using their static notation'#7'Checked'#9#5'State'#7#9
+  +'cbChecked'#8'TabOrder'#2#5#0#0#9'TCheckBox'#21'cb_use_this_font_size'#22'An'
+  +'chorSideLeft.Control'#7#8'btn_font'#19'AnchorSideLeft.Side'#7#9'asrBottom'
+  +#21'AnchorSideTop.Control'#7#8'btn_font'#18'AnchorSideTop.Side'#7#9'asrCente'
+  +'r'#4'Left'#3'5'#1#6'Height'#2#19#3'Top'#2#18#5'Width'#2'n'#18'BorderSpacing'
+  +'.Left'#2#5#7'Caption'#6#18'override font size'#8'TabOrder'#2#6#0#0#6'TLabel'
+  +#6'Label7'#22'AnchorSideLeft.Control'#7#13'cb_background'#21'AnchorSideTop.C'
+  +'ontrol'#7#13'cb_background'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#3
+  +#164#0#6'Height'#2#15#3'Top'#3#162#0#5'Width'#3#139#0#7'Caption'#6#25'''Comp'
+  +'are To'' header color'#11'ParentColor'#8#0#0#9'TColorBox'#13'cb_compare_to'
+  +#22'AnchorSideLeft.Control'#7#6'Label7'#21'AnchorSideTop.Control'#7#6'Label7'
+  +#18'AnchorSideTop.Side'#7#9'asrBottom'#23'AnchorSideRight.Control'#7#6'Panel'
+  +'2'#20'AnchorSideRight.Side'#7#9'asrBottom'#4'Left'#3#164#0#6'Height'#2#22#3
+  +'Top'#3#178#0#5'Width'#3#204#0#5'Style'#11#16'cbStandardColors'#16'cbExtende'
+  ,'dColors'#14'cbSystemColors'#13'cbCustomColor'#13'cbPrettyNames'#0#7'Anchors'
+  +#11#5'akTop'#6'akLeft'#7'akRight'#0#8'AutoSize'#8#17'BorderSpacing.Top'#2#1
+  +#10'ItemHeight'#2#16#8'OnChange'#7#13'DisplayChange'#8'TabOrder'#2#7#0#0#11
+  +'TFontDialog'#12'font_dialog1'#11'MinFontSize'#2#0#11'MaxFontSize'#2#0#7'Opt'
+  +'ions'#11#12'fdNoStyleSel'#0#4'Left'#3#144#1#3'Top'#2#8#0#0#0
+]);

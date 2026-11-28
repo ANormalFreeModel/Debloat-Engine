@@ -1,0 +1,134 @@
+unit Unit6;
+
+{$MODE Delphi}
+
+interface
+
+uses
+  LCLIntf, Messages, SysUtils, Classes, Graphics, Controls, Forms,
+  Dialogs, StdCtrls, Buttons, LResources, betterControls;
+
+type
+  t_form6 = class(TForm)
+    Memo1: TMemo;
+    Button2: TButton;
+    Button1: TButton;
+    Label1: TLabel;
+    SpeedButton1: TSpeedButton;
+    procedure button2_click(Sender: TObject);
+    procedure Button1Click(Sender: TObject);
+    procedure FormCreate(Sender: TObject);
+    procedure FormClose(Sender: TObject; var Action: TCloseAction);
+    procedure FormCloseQuery(Sender: TObject; var CanClose: boolean);
+    procedure SpeedButton1Click(Sender: TObject);
+  private
+    i: ^integer;
+  public
+  end;
+
+var
+  Form6: t_form6;
+
+implementation
+
+uses Unit4, Unit7, frmHelpUnit, cetranslator;
+
+resourcestring
+  rs_well_done_you_screwed_up_the_tutorial = 'Well done, you screwed up the tutorial!!!!';
+  rs_step5_code_finder_pw = 'Step 5: Code finder (PW=%s)';
+  rs_try_again6 =
+    'This may look difficult, but it shouldn''t be. Basically find health, right click health, find what overwrites it, change health, click replace, change health, ' + 'done.  But don''t feel down if you don''t get it. At least you know the basics of memory scanning...  Are you sure you want to quit?';
+  rs_loser = 'BOO';
+
+  rs_tutorial_step5 =
+    'Sometimes the location of a value is stored at changes, when you restart the game, or even while you''re playing. In '
+    +
+    'that case you can use 2 things to still make a table that works.' + #13#10 +
+    'In this step I''ll try to describe how to use the Code Finder function.' + #13#10 +
+    '' + #13#10 +
+    'The value down here will be at a different location each time you start the tutorial, so a normal entry in the address '
+    +
+    'list wouldn''t work.' + #13#10 +
+    'First try to find the address. (You''ve got to this point so I assume you know how to do that.)'
+    +
+    #13#10 + 'When you''ve found the address, right-click the address in Debloat Engine and choose "Find out what writes to this ' + 'address". A window will pop up with an empty list.' + #13#10 + 'Then click on the Change value button in this tutorial, and go back to Debloat Engine. If everything went right, there ' + 'should be an address with assembler code there now.' + #13#10 + 'Click it and choose the Replace option to replace it with code that does nothing. That will also add the code address ' + 'to the code list in the Advanced Options window. (Which gets saved if you save your table.)' + #13#10 + '' + #13#10 + 'Click on Stop, so the game will start running normal again, and click on Close to close the window.' + #13#10 + 'Now, click on Change value, and if everything went right the Next button should become enabled.' + #13#10 + '' + #13#10 + 'Note: When you''re freezing the address with a high enough speed it may happen that Next becomes visible anyhow.';
+
+procedure t_form6.button2_click(Sender: TObject);
+begin
+  hide;
+  form7 := t_form7.Create(self);
+  form7.left := left;
+  form7.top := top;
+  form7.Width := Width;
+  form7.Height := Height;
+  form7.Show;
+end;
+
+procedure t_form6.Button1Click(Sender: TObject);
+var
+  j, k, l: integer;
+begin
+
+  j := i^;
+  k := random(1000);
+  l := 0;
+  while k = j do
+  begin
+    k := random(1000);
+    Inc(l);
+    if l = 100 then
+      raise Exception.Create(rs_well_done_you_screwed_up_the_tutorial);
+  end;
+
+  i^ := k;
+  if i^ = j then button2.Enabled := True;
+
+  label1.Caption := IntToStr(i^);
+
+  {$O+}
+  j := 0;
+  k := 0;
+  {$O-}
+end;
+
+procedure t_form6.FormCreate(Sender: TObject);
+var
+  k: integer;
+begin
+  k := 1 + random(10);
+  while k > 0 do
+  begin
+    getmem(i, 4);
+    Dec(k);
+  end;
+  i^ := 100;
+
+  Caption := altnamer(Caption);
+  memo1.Lines.Text := altnamer(rs_tutorial_step5);
+  memo1.Lines.Insert(0, Format(rs_step5_code_finder_pw, [IntToStr(888899)]));
+  memo1.SelStart := 0;
+  font.size := 12;
+  frmHelp.attach(self, '5');
+end;
+
+procedure t_form6.FormClose(Sender: TObject; var Action: TCloseAction);
+begin
+  application.Terminate;
+end;
+
+procedure t_form6.FormCloseQuery(Sender: TObject; var CanClose: boolean);
+begin
+  canclose := MessageDlg(rs_try_again6, mtConfirmation, [mbYes, mbNo], 0) = mrYes;
+end;
+
+procedure t_form6.SpeedButton1Click(Sender: TObject);
+begin
+  ShowMessage(rs_loser);
+  button2.Click;
+end;
+
+initialization
+  {$i Unit6.lrs}
+  {$i Unit6.lrs}
+
+end.

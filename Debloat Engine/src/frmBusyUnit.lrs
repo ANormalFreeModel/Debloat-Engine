@@ -1,0 +1,13 @@
+LazarusResources.Add('tfrm_busy','FORMDATA',[
+  'TPF0'#9'tfrm_busy'#8'frm_busy'#4'Left'#3''''#2#6'Height'#2'"'#3'Top'#3'q'#1#5
+  +'Width'#3'v'#1#8'AutoSize'#9#11'BorderIcons'#11#0#11'BorderStyle'#7#8'bsSing'
+  +'le'#7'Caption'#6#24'Debloat Engine Scan Busy'#12'ClientHeight'#2'"'#11'Clie'
+  +'ntWidth'#3'v'#1#9'FormStyle'#7#11'fsStayOnTop'#12'OnCloseQuery'#7#14'FormCl'
+  +'oseQuery'#6'OnShow'#7#8'FormShow'#8'Position'#7#14'poScreenCenter'#10'LCLVe'
+  +'rsion'#6#7'2.0.0.4'#0#6'TLabel'#6'Label1'#22'AnchorSideLeft.Control'#7#5'Ow'
+  +'ner'#21'AnchorSideTop.Control'#7#5'Owner'#4'Left'#2#0#6'Height'#2#15#3'Top'
+  +#2#0#5'Width'#3#24#1#9'Alignment'#7#8'taCenter'#7'Caption'#6'7The previous s'
+  +'can is still being processed. Please wait'#11'ParentColor'#8#0#0#6'TTimer'#6
+  +'Timer1'#7'Enabled'#8#8'Interval'#2'2'#7'OnTimer'#7#11'Timer1Timer'#4'left'#2
+  +'x'#0#0#0
+]);

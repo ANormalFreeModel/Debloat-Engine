@@ -1,0 +1,481 @@
+object frmRescanPointer: tfrm_rescan_pointer
+  Left = 1440
+  Height = 342
+  Top = 556
+  Width = 377
+  AutoSize = True
+  BorderStyle = bsDialog
+  Caption = 'Rescan pointerlist'
+  ClientHeight = 342
+  ClientWidth = 377
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  OnShow = FormShow
+  Position = poScreenCenter
+  LCLVersion = '2.0.0.4'
+  object pnl_buttons: TPanel
+    AnchorSideLeft.Control = Owner
+    AnchorSideLeft.Side = asrCenter
+    AnchorSideTop.Control = Panel1
+    AnchorSideTop.Side = asrBottom
+    Left = 110
+    Height = 25
+    Top = 306
+    Width = 157
+    AutoSize = True
+    BorderSpacing.Top = 4
+    BorderSpacing.Bottom = 4
+    BevelOuter = bvNone
+    ClientHeight = 25
+    ClientWidth = 157
+    TabOrder = 0
+    object Button2: TButton
+      AnchorSideLeft.Control = Button1
+      AnchorSideLeft.Side = asrBottom
+      AnchorSideTop.Control = Button1
+      Left = 82
+      Height = 25
+      Top = 0
+      Width = 75
+      AutoSize = True
+      BorderSpacing.Left = 7
+      Cancel = True
+      Caption = 'Cancel'
+      Constraints.MinWidth = 75
+      ModalResult = 2
+      OnClick = button2_click
+      TabOrder = 1
+    end
+    object Button1: TButton
+      AnchorSideLeft.Control = pnl_buttons
+      AnchorSideTop.Control = pnl_buttons
+      Left = 0
+      Height = 25
+      Top = 0
+      Width = 75
+      AutoSize = True
+      Caption = 'OK'
+      Constraints.MinWidth = 75
+      Default = True
+      OnClick = Button1Click
+      TabOrder = 0
+    end
+  end
+  object Panel1: TPanel
+    AnchorSideLeft.Control = Owner
+    AnchorSideTop.Control = Owner
+    Left = 0
+    Height = 302
+    Top = 0
+    Width = 344
+    AutoSize = True
+    BevelOuter = bvNone
+    ClientHeight = 302
+    ClientWidth = 344
+    TabOrder = 1
+    object edt_address: TEdit
+      AnchorSideLeft.Control = Panel2
+      AnchorSideTop.Control = Panel2
+      AnchorSideTop.Side = asrBottom
+      Left = 8
+      Height = 23
+      Top = 20
+      Width = 176
+      BorderSpacing.Right = 8
+      CharCase = ecUppercase
+      TabOrder = 0
+    end
+    object cb_value_type: TComboBox
+      AnchorSideLeft.Control = edt_address
+      AnchorSideLeft.Side = asrBottom
+      AnchorSideTop.Control = edt_address
+      AnchorSideTop.Side = asrCenter
+      Left = 192
+      Height = 23
+      Top = 20
+      Width = 132
+      BorderSpacing.Right = 8
+      ItemHeight = 15
+      ItemIndex = 0
+      Items.Strings = (
+        '4 Byte'
+        'Float'
+        'Double'
+      )
+      Style = csDropDownList
+      TabOrder = 1
+      Text = '4 Byte'
+    end
+    object Panel2: TPanel
+      AnchorSideLeft.Control = Panel1
+      AnchorSideTop.Control = Panel1
+      Left = 8
+      Height = 19
+      Top = 1
+      Width = 197
+      AutoSize = True
+      BorderSpacing.Left = 8
+      BorderSpacing.Top = 1
+      BorderSpacing.Right = 4
+      BevelOuter = bvNone
+      ClientHeight = 19
+      ClientWidth = 197
+      TabOrder = 2
+      object rb_find_address: TRadioButton
+        AnchorSideLeft.Control = Panel2
+        AnchorSideTop.Control = Panel2
+        Left = 0
+        Height = 19
+        Top = 0
+        Width = 103
+        Caption = 'Address to find:'
+        Checked = True
+        OnClick = rb_find_address_click
+        TabOrder = 0
+        TabStop = True
+      end
+      object rb_find_value: TRadioButton
+        AnchorSideLeft.Control = rb_find_address
+        AnchorSideLeft.Side = asrBottom
+        AnchorSideTop.Control = Panel2
+        Left = 107
+        Height = 19
+        Top = 0
+        Width = 90
+        BorderSpacing.Left = 4
+        Caption = 'Value to find:'
+        OnClick = rb_find_address_click
+        TabOrder = 1
+      end
+    end
+    object cb_delay: TCheckBox
+      AnchorSideLeft.Control = edt_address
+      AnchorSideTop.Control = edt_delay
+      AnchorSideTop.Side = asrCenter
+      Left = 8
+      Height = 19
+      Top = 102
+      Width = 104
+      Caption = 'Delay rescan for'
+      TabOrder = 3
+    end
+    object edt_delay: TEdit
+      AnchorSideLeft.Control = cb_delay
+      AnchorSideLeft.Side = asrBottom
+      AnchorSideTop.Control = cb_filter_out_accessible
+      AnchorSideTop.Side = asrBottom
+      Left = 115
+      Height = 23
+      Top = 100
+      Width = 32
+      BorderSpacing.Left = 3
+      TabOrder = 4
+      Text = '0'
+    end
+    object Label1: TLabel
+      AnchorSideLeft.Control = edt_delay
+      AnchorSideLeft.Side = asrBottom
+      AnchorSideTop.Control = edt_delay
+      AnchorSideTop.Side = asrCenter
+      Left = 150
+      Height = 15
+      Top = 104
+      Width = 43
+      BorderSpacing.Left = 3
+      Caption = 'seconds'
+      ParentColor = False
+    end
+    object cb_base_pointer_must_be_in_range: TCheckBox
+      AnchorSideLeft.Control = edt_address
+      AnchorSideTop.Control = edt_rescan_function
+      AnchorSideTop.Side = asrBottom
+      Left = 8
+      Height = 19
+      Top = 165
+      Width = 177
+      Caption = 'Base pointer must be in range'
+      OnChange = cb_base_pointer_must_be_in_range_change
+      TabOrder = 5
+    end
+    object edt_base_start: TEdit
+      AnchorSideLeft.Control = cb_base_pointer_must_be_in_range
+      AnchorSideTop.Control = cb_base_pointer_must_be_in_range
+      AnchorSideTop.Side = asrBottom
+      Left = 24
+      Height = 23
+      Top = 184
+      Width = 112
+      BorderSpacing.Left = 16
+      CharCase = ecUppercase
+      Enabled = False
+      TabOrder = 6
+      Text = '0000000000000000'
+    end
+    object cb_must_start_with_specific_offsets: TCheckBox
+      AnchorSideLeft.Control = edt_address
+      AnchorSideTop.Control = pnl_range_offset
+      AnchorSideTop.Side = asrBottom
+      Left = 8
+      Height = 19
+      Top = 264
+      Width = 137
+      Caption = 'Must start with offsets'
+      OnChange = cb_must_start_with_specific_offsets_change
+      TabOrder = 7
+    end
+    object edt_base_end: TEdit
+      AnchorSideLeft.Control = lbl_and
+      AnchorSideLeft.Side = asrBottom
+      AnchorSideTop.Control = lbl_and
+      AnchorSideTop.Side = asrCenter
+      Left = 162
+      Height = 23
+      Top = 184
+      Width = 112
+      BorderSpacing.Left = 3
+      CharCase = ecUppercase
+      Enabled = False
+      TabOrder = 8
+      Text = 'FFFFFFFFFFFFFFFF'
+    end
+    object lbl_and: TLabel
+      AnchorSideLeft.Control = edt_base_start
+      AnchorSideLeft.Side = asrBottom
+      AnchorSideTop.Control = edt_base_start
+      AnchorSideTop.Side = asrCenter
+      Left = 139
+      Height = 15
+      Top = 188
+      Width = 20
+      BorderSpacing.Left = 3
+      Caption = 'and'
+      Enabled = False
+      ParentColor = False
+    end
+    object cb_must_end_with_specific_offsets: TCheckBox
+      AnchorSideLeft.Control = edt_address
+      AnchorSideTop.Control = cb_must_start_with_specific_offsets
+      AnchorSideTop.Side = asrBottom
+      Left = 8
+      Height = 19
+      Top = 283
+      Width = 134
+      Caption = 'Must end with offsets'
+      OnChange = cb_must_end_with_specific_offsets_change
+      TabOrder = 9
+    end
+    object cb_repeat: TCheckBox
+      AnchorSideLeft.Control = edt_address
+      AnchorSideTop.Control = edt_delay
+      AnchorSideTop.Side = asrBottom
+      Left = 8
+      Height = 19
+      Top = 123
+      Width = 166
+      Caption = 'Repeat rescan until stopped'
+      TabOrder = 10
+    end
+    object cb_no_value_check: TCheckBox
+      AnchorSideLeft.Control = edt_address
+      AnchorSideTop.Control = cb_use_saved_pointermap
+      AnchorSideTop.Side = asrBottom
+      Left = 8
+      Height = 19
+      Top = 62
+      Width = 177
+      Caption = 'Only filter out invalid pointers'
+      OnChange = cb_no_value_check_change
+      TabOrder = 11
+    end
+    object cb_filter_out_accessible: TCheckBox
+      AnchorSideLeft.Control = edt_address
+      AnchorSideTop.Control = cb_no_value_check
+      AnchorSideTop.Side = asrBottom
+      Left = 8
+      Height = 19
+      Top = 81
+      Width = 195
+      Caption = 'Only filter out accessible pointers'
+      OnChange = cb_filter_out_accessible_change
+      TabOrder = 17
+    end
+    object cb_lua_filter: TCheckBox
+      AnchorSideLeft.Control = edt_address
+      AnchorSideTop.Control = edt_rescan_function
+      AnchorSideTop.Side = asrCenter
+      Left = 8
+      Height = 19
+      Hint = 'When checked this will call the given function for every pointer being evaluated. Return true if it''s valid, false if not'#13#10'base is the base address (integer)'#13#10'offset is a table with offsets'#13#10'target is the address the pointer points to. Can be nil'
+      Top = 144
+      Width = 117
+      Caption = 'Lua filter. function'
+      OnChange = cb_lua_filter_change
+      ParentShowHint = False
+      ShowHint = True
+      TabOrder = 12
+    end
+    object edt_rescan_function: TEdit
+      AnchorSideLeft.Control = cb_lua_filter
+      AnchorSideLeft.Side = asrBottom
+      AnchorSideTop.Control = cb_repeat
+      AnchorSideTop.Side = asrBottom
+      Left = 127
+      Height = 23
+      Top = 142
+      Width = 72
+      BorderSpacing.Left = 2
+      Enabled = False
+      TabOrder = 13
+      Text = 'RescanFilter'
+    end
+    object lbl_lua_params: TLabel
+      AnchorSideLeft.Control = edt_rescan_function
+      AnchorSideLeft.Side = asrBottom
+      AnchorSideTop.Control = edt_rescan_function
+      AnchorSideTop.Side = asrCenter
+      Left = 202
+      Height = 15
+      Top = 146
+      Width = 137
+      BorderSpacing.Left = 3
+      BorderSpacing.Right = 5
+      Caption = '(base, offsets, target):bool'
+      ParentColor = False
+    end
+    object cb_use_saved_pointermap: TCheckBox
+      AnchorSideLeft.Control = edt_address
+      AnchorSideTop.Control = edt_address
+      AnchorSideTop.Side = asrBottom
+      Left = 8
+      Height = 19
+      Hint = 'Normally this should not be used. Saved pointermaps are best suited for the initial scan.'#13#10'One case where it could be useful is where you have a pointerfile that is too big to send to someone else, but the scandata file is not. In that case, ask the other person for the scandata and do the scan on your system against the current pointerfile'
+      Top = 43
+      Width = 137
+      Caption = 'Use saved pointermap'
+      OnChange = cb_use_saved_pointermap_change
+      ParentShowHint = False
+      ShowHint = True
+      TabOrder = 14
+    end
+    object cb_change_base_pointer_offset: TCheckBox
+      AnchorSideLeft.Control = edt_address
+      AnchorSideTop.Control = edt_base_start
+      AnchorSideTop.Side = asrBottom
+      Left = 8
+      Height = 19
+      Top = 207
+      Width = 264
+      Caption = 'Change base pointer address by specific offset'
+      OnChange = cb_change_base_pointer_offset_change
+      TabOrder = 15
+      Visible = False
+    end
+    object pnl_range_offset: TPanel
+      AnchorSideLeft.Control = cb_change_base_pointer_offset
+      AnchorSideTop.Control = cb_change_base_pointer_offset
+      AnchorSideTop.Side = asrBottom
+      Left = 8
+      Height = 38
+      Top = 226
+      Width = 284
+      AutoSize = True
+      BevelOuter = bvNone
+      ClientHeight = 38
+      ClientWidth = 284
+      Enabled = False
+      TabOrder = 16
+      Visible = False
+      object Panel3: TPanel
+        AnchorSideLeft.Control = pnl_range_offset
+        AnchorSideTop.Control = pnl_range_offset
+        Left = 16
+        Height = 30
+        Top = 0
+        Width = 112
+        AutoSize = True
+        BorderSpacing.Left = 16
+        BevelOuter = bvNone
+        ClientHeight = 30
+        ClientWidth = 112
+        TabOrder = 0
+        object Label3: TLabel
+          AnchorSideLeft.Control = Panel3
+          AnchorSideTop.Control = Panel3
+          AnchorSideRight.Control = Panel3
+          AnchorSideRight.Side = asrBottom
+          Left = 0
+          Height = 15
+          Top = 0
+          Width = 112
+          Anchors = [akTop, akLeft, akRight]
+          Caption = 'Original base address'
+          ParentColor = False
+        end
+        object lbl_original_base: TLabel
+          AnchorSideLeft.Control = Panel3
+          AnchorSideTop.Control = Label3
+          AnchorSideTop.Side = asrBottom
+          AnchorSideRight.Control = Panel3
+          AnchorSideRight.Side = asrBottom
+          Left = 0
+          Height = 15
+          Top = 15
+          Width = 112
+          Alignment = taCenter
+          Anchors = [akTop, akLeft, akRight]
+          Caption = '<address>'
+          ParentColor = False
+        end
+      end
+      object Label2: TLabel
+        AnchorSideLeft.Control = Panel3
+        AnchorSideLeft.Side = asrBottom
+        AnchorSideTop.Control = Panel3
+        AnchorSideRight.Side = asrBottom
+        Left = 136
+        Height = 15
+        Top = 0
+        Width = 94
+        Alignment = taCenter
+        BorderSpacing.Left = 8
+        Caption = 'New base address'
+        ParentColor = False
+      end
+      object edt_new_base: TEdit
+        AnchorSideLeft.Control = Label2
+        AnchorSideTop.Control = Label2
+        AnchorSideTop.Side = asrBottom
+        AnchorSideRight.Control = Label2
+        AnchorSideRight.Side = asrBottom
+        Left = 136
+        Height = 23
+        Top = 15
+        Width = 112
+        OnChange = edt_new_base_change
+        TabOrder = 1
+        Text = '12345678'
+      end
+      object lbl_offset: TLabel
+        AnchorSideLeft.Control = edt_new_base
+        AnchorSideLeft.Side = asrBottom
+        AnchorSideTop.Control = edt_new_base
+        AnchorSideTop.Side = asrCenter
+        AnchorSideRight.Control = pnl_range_offset
+        AnchorSideRight.Side = asrBottom
+        Left = 248
+        Height = 15
+        Top = 19
+        Width = 36
+        Caption = '=XXXX'
+        ParentColor = False
+      end
+    end
+  end
+  object od_load_pointermap: TOpenDialog
+    DefaultExt = '.scandata'
+    Filter = 'All files (*.*)|*.*|scandata files (*.scandata)|*.scandata'
+    FilterIndex = 2
+    left = 260
+    top = 44
+  end
+end

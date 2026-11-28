@@ -1,0 +1,50 @@
+LazarusResources.Add('tfrm_structure_linker','FORMDATA',[
+  'TPF0'#21'tfrm_structure_linker'#18'frmStructureLinker'#4'Left'#3#212#1#6'Hei'
+  +'ght'#3#244#0#3'Top'#3#14#1#5'Width'#3#201#1#8'AutoSize'#9#11'BorderStyle'#7
+  +#8'bsSingle'#7'Caption'#6#16'Structure linker'#12'ClientHeight'#3#244#0#11'C'
+  +'lientWidth'#3#201#1#8'OnCreate'#7#10'FormCreate'#6'OnShow'#7#8'FormShow'#10
+  +'LCLVersion'#6#7'1.6.0.4'#0#11'TStringGrid'#20'sg_structure_address'#4'Left'
+  +#2#0#6'Height'#3#158#0#3'Top'#2'7'#5'Width'#3#201#1#5'Align'#7#8'alClient'#8
+  +'ColCount'#2#2#7'Columns'#14#1#8'ReadOnly'#9#13'Title.Caption'#6#9'Structure'
+  +#5'Width'#3','#1#0#1#13'Title.Caption'#6#7'Address'#5'Width'#3#150#0#0#0#21
+  +'Constraints.MinHeight'#3#150#0#9'FixedCols'#2#0#7'Options'#11#15'goFixedVer'
+  +'tLine'#15'goFixedHorzLine'#10'goVertLine'#10'goHorzLine'#13'goRangeSelect'
+  +#11'goColSizing'#9'goEditing'#18'goAlwaysShowEditor'#14'goSmoothScroll'#0#8
+  +'RowCount'#2#1#8'TabOrder'#2#0#0#0#6'TPanel'#6'Panel1'#4'Left'#2#0#6'Height'
+  +#2#31#3'Top'#3#213#0#5'Width'#3#201#1#5'Align'#7#8'alBottom'#8'AutoSize'#9#10
+  +'BevelOuter'#7#6'bvNone'#12'ClientHeight'#2#31#11'ClientWidth'#3#201#1#8'Tab'
+  +'Order'#2#1#8'OnResize'#7#13'panel1_resize'#0#6'TPanel'#6'Panel3'#22'AnchorS'
+  +'ideLeft.Control'#7#6'Panel1'#19'AnchorSideLeft.Side'#7#9'asrCenter'#21'Anch'
+  +'orSideTop.Control'#7#6'Panel1'#4'Left'#3#150#0#6'Height'#2#25#3'Top'#2#3#5
+  +'Width'#3#157#0#8'AutoSize'#9#17'BorderSpacing.Top'#2#3#20'BorderSpacing.Bot'
+  +'tom'#2#3#10'BevelOuter'#7#6'bvNone'#12'ClientHeight'#2#25#11'ClientWidth'#3
+  +#157#0#8'TabOrder'#2#0#0#7'TButton'#9'btnCancel'#22'AnchorSideLeft.Control'#7
+  +#8'btn_link'#19'AnchorSideLeft.Side'#7#9'asrBottom'#21'AnchorSideTop.Control'
+  +#7#8'btn_link'#4'Left'#2'R'#6'Height'#2#25#3'Top'#2#0#5'Width'#2'K'#8'AutoSi'
+  +'ze'#9#18'BorderSpacing.Left'#2#7#6'Cancel'#9#7'Caption'#6#6'Cancel'#20'Cons'
+  +'traints.MinWidth'#2'K'#11'ModalResult'#2#2#8'TabOrder'#2#0#0#0#7'TButton'#8
+  +'btn_link'#22'AnchorSideLeft.Control'#7#6'Panel3'#21'AnchorSideTop.Control'#7
+  +#6'Panel3'#4'Left'#2#0#6'Height'#2#25#3'Top'#2#0#5'Width'#2'K'#8'AutoSize'#9
+  +#7'Caption'#6#4'Link'#20'Constraints.MinWidth'#2'K'#7'Default'#9#7'OnClick'#7
+  +#14'btn_link_click'#8'TabOrder'#2#1#0#0#0#0#6'TPanel'#6'Panel2'#4'Left'#2#0#6
+  +'Height'#2'7'#3'Top'#2#0#5'Width'#3#201#1#5'Align'#7#5'alTop'#8'AutoSize'#9
+  +#10'BevelOuter'#7#6'bvNone'#12'ClientHeight'#2'7'#11'ClientWidth'#3#201#1#8
+  +'TabOrder'#2#2#0#6'TLabel'#6'Label1'#22'AnchorSideLeft.Control'#7#6'Panel2'
+  +#21'AnchorSideTop.Control'#7#6'Panel2'#4'Left'#2#2#6'Height'#2#15#3'Top'#2#2
+  +#5'Width'#3#195#1#18'BorderSpacing.Left'#2#2#17'BorderSpacing.Top'#2#2#7'Cap'
+  +'tion'#6'VFill in the known addresses of these structures (Can be blank if u'
+  +'nknown or unrelated)'#11'ParentColor'#8#0#0#9'TCheckBox'#19'cb_no_exact_mat'
+  +'ches'#22'AnchorSideLeft.Control'#7#6'Label1'#21'AnchorSideTop.Control'#7#6
+  +'Label1'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#2#6'Height'#2#19#3
+  +'Top'#2#17#5'Width'#3'M'#1#7'Caption'#6'AFill in pointers that point into a '
+  +'structure instead of the start'#7'Checked'#9#5'State'#7#9'cbChecked'#8'TabO'
+  +'rder'#2#0#0#0#9'TCheckBox'#13'cb_fill_local'#22'AnchorSideLeft.Control'#7#19
+  +'cb_no_exact_matches'#21'AnchorSideTop.Control'#7#19'cb_no_exact_matches'#18
+  +'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2#2#6'Height'#2#19#3'Top'#2'$'#5
+  +'Width'#3#140#0#7'Caption'#6#26'Fill in ''Local'' structures'#8'TabOrder'#2#1
+  +#0#0#9'TCheckBox'#17'cb_override_local'#22'AnchorSideLeft.Control'#7#13'cb_f'
+  +'ill_local'#19'AnchorSideLeft.Side'#7#9'asrBottom'#21'AnchorSideTop.Control'
+  +#7#13'cb_fill_local'#4'Left'#3#150#0#6'Height'#2#19#3'Top'#2'$'#5'Width'#3
+  +#231#0#18'BorderSpacing.Left'#2#8#7'Caption'#6'''Override ''Local'' structur'
+  +'es when needed'#8'TabOrder'#2#2#0#0#0#0
+]);

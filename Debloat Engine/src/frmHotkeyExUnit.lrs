@@ -1,0 +1,33 @@
+LazarusResources.Add('tfrm_hotkey_ex','FORMDATA',[
+  'TPF0'#14'tfrm_hotkey_ex'#11'frmHotkeyEx'#4'Left'#3'q'#1#6'Height'#2'O'#3'Top'
+  +#3'2'#1#5'Width'#3'b'#1#8'AutoSize'#9#11'BorderStyle'#7#8'bsDialog'#7'Captio'
+  +'n'#6#10'Set Hotkey'#12'ClientHeight'#2'O'#11'ClientWidth'#3'b'#1#8'Position'
+  +#7#14'poScreenCenter'#10'LCLVersion'#6#7'2.0.7.0'#0#5'TEdit'#10'edt_hotkey'
+  +#22'AnchorSideLeft.Control'#7#6'Label1'#21'AnchorSideTop.Control'#7#6'Label1'
+  +#18'AnchorSideTop.Side'#7#9'asrBottom'#23'AnchorSideRight.Control'#7#6'Label'
+  +'1'#20'AnchorSideRight.Side'#7#9'asrBottom'#4'Left'#2#8#6'Height'#2#22#3'Top'
+  +#2#16#5'Width'#3#2#1#7'Anchors'#11#5'akTop'#6'akLeft'#7'akRight'#0#9'OnKeyDo'
+  +'wn'#7#19'edt_hotkey_key_down'#8'ReadOnly'#9#8'TabOrder'#2#0#0#0#6'TLabel'#6
+  +'Label1'#22'AnchorSideLeft.Control'#7#5'Owner'#21'AnchorSideTop.Control'#7#5
+  +'Owner'#4'Left'#2#8#6'Height'#2#16#3'Top'#2#0#5'Width'#3#2#1#18'BorderSpacin'
+  +'g.Left'#2#8#7'Caption'#6')Press the key combination you want to use'#11'Par'
+  +'entColor'#8#0#0#7'TButton'#7'Button3'#22'AnchorSideLeft.Control'#7#10'edt_h'
+  +'otkey'#19'AnchorSideLeft.Side'#7#9'asrBottom'#21'AnchorSideTop.Control'#7#10
+  +'edt_hotkey'#18'AnchorSideTop.Side'#7#9'asrCenter'#4'Left'#3#13#1#6'Height'#2
+  +#20#3'Top'#2#17#5'Width'#2'<'#8'AutoSize'#9#18'BorderSpacing.Left'#2#3#19'Bo'
+  +'rderSpacing.Right'#2#8#7'Caption'#6#5'Clear'#7'OnClick'#7#12'Button3Click'#8
+  +'TabOrder'#2#1#0#0#6'TPanel'#6'Panel1'#22'AnchorSideLeft.Control'#7#5'Owner'
+  +#19'AnchorSideLeft.Side'#7#9'asrCenter'#21'AnchorSideTop.Control'#7#10'edt_h'
+  +'otkey'#18'AnchorSideTop.Side'#7#9'asrBottom'#4'Left'#2'c'#6'Height'#2#20#3
+  +'Top'#2','#5'Width'#3#156#0#8'AutoSize'#9#17'BorderSpacing.Top'#2#6#20'Borde'
+  +'rSpacing.Bottom'#2#6#10'BevelOuter'#7#6'bvNone'#12'ClientHeight'#2#20#11'Cl'
+  +'ientWidth'#3#156#0#8'TabOrder'#2#2#0#7'TButton'#7'Button1'#22'AnchorSideLef'
+  +'t.Control'#7#6'Panel1'#21'AnchorSideTop.Control'#7#6'Panel1'#4'Left'#2#0#6
+  +'Height'#2#20#3'Top'#2#0#5'Width'#2'K'#8'AutoSize'#9#7'Caption'#6#2'OK'#20'C'
+  +'onstraints.MinWidth'#2'K'#11'ModalResult'#2#1#8'TabOrder'#2#0#0#0#7'TButton'
+  +#7'Button2'#22'AnchorSideLeft.Control'#7#7'Button1'#19'AnchorSideLeft.Side'#7
+  +#9'asrBottom'#21'AnchorSideTop.Control'#7#7'Button1'#4'Left'#2'Q'#6'Height'#2
+  +#20#3'Top'#2#0#5'Width'#2'K'#8'AutoSize'#9#18'BorderSpacing.Left'#2#6#7'Capt'
+  +'ion'#6#6'Cancel'#20'Constraints.MinWidth'#2'K'#11'ModalResult'#2#2#8'TabOrd'
+  +'er'#2#1#0#0#0#0
+]);

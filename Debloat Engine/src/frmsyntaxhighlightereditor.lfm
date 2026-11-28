@@ -1,0 +1,221 @@
+object frm_highlighter_editor: tfrm_highlighter_editor
+  Left = 396
+  Height = 227
+  Top = 113
+  Width = 286
+  AutoSize = True
+  BorderStyle = bsSingle
+  Caption = 'Highlighter configurator'
+  ClientHeight = 227
+  ClientWidth = 286
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  OnShow = FormShow
+  Position = poOwnerFormCenter
+  LCLVersion = '2.0.6.0'
+  object pnl_attribs: TPanel
+    AnchorSideLeft.Control = Owner
+    AnchorSideTop.Control = Owner
+    AnchorSideBottom.Control = Owner
+    AnchorSideBottom.Side = asrBottom
+    Left = 0
+    Height = 224
+    Top = 0
+    Width = 100
+    Anchors = [akTop, akLeft, akBottom]
+    BorderSpacing.Bottom = 3
+    BevelOuter = bvNone
+    ChildSizing.HorizontalSpacing = 3
+    ChildSizing.Layout = cclLeftToRightThenTopToBottom
+    ChildSizing.ControlsPerLine = 1
+    Color = clWindow
+    ParentColor = False
+    TabOrder = 0
+  end
+  object Panel2: TPanel
+    AnchorSideLeft.Control = pnl_attribs
+    AnchorSideLeft.Side = asrBottom
+    AnchorSideTop.Control = Owner
+    Left = 108
+    Height = 223
+    Top = 0
+    Width = 158
+    AutoSize = True
+    BorderSpacing.Left = 8
+    BorderSpacing.Right = 8
+    BevelOuter = bvNone
+    ClientHeight = 223
+    ClientWidth = 158
+    TabOrder = 1
+    object Label2: TLabel
+      AnchorSideLeft.Control = Panel2
+      AnchorSideTop.Control = cb_foreground_color
+      AnchorSideTop.Side = asrBottom
+      Left = 0
+      Height = 15
+      Top = 44
+      Width = 96
+      BorderSpacing.Top = 3
+      Caption = 'Background Color'
+      ParentColor = False
+    end
+    object Label3: TLabel
+      AnchorSideLeft.Control = cb_background_color
+      AnchorSideTop.Control = Panel2
+      Left = 0
+      Height = 15
+      Top = 2
+      Width = 94
+      BorderSpacing.Top = 2
+      Caption = 'Foreground Color'
+      ParentColor = False
+    end
+    object Label4: TLabel
+      AnchorSideLeft.Control = cb_foreground_color
+      AnchorSideTop.Control = cb_background_color
+      AnchorSideTop.Side = asrBottom
+      Left = 0
+      Height = 15
+      Top = 85
+      Width = 25
+      BorderSpacing.Top = 2
+      Caption = 'Style'
+      ParentColor = False
+    end
+    object cb_bold: TCheckBox
+      AnchorSideLeft.Control = Label4
+      AnchorSideTop.Control = Label4
+      AnchorSideTop.Side = asrBottom
+      Left = 0
+      Height = 19
+      Top = 102
+      Width = 45
+      BorderSpacing.Top = 2
+      Caption = 'Bold'
+      Font.Style = [fsBold]
+      OnChange = cb_bold_change
+      ParentFont = False
+      TabOrder = 0
+    end
+    object cb_italic: TCheckBox
+      AnchorSideLeft.Control = Label4
+      AnchorSideTop.Control = cb_bold
+      AnchorSideTop.Side = asrBottom
+      Left = 0
+      Height = 19
+      Top = 121
+      Width = 45
+      Caption = 'Italic'
+      Font.Style = [fsItalic]
+      OnChange = cb_italic_change
+      ParentFont = False
+      TabOrder = 1
+    end
+    object cb_underline: TCheckBox
+      AnchorSideLeft.Control = Label4
+      AnchorSideTop.Control = cb_italic
+      AnchorSideTop.Side = asrBottom
+      Left = 0
+      Height = 19
+      Top = 140
+      Width = 71
+      Caption = 'Underline'
+      Font.Style = [fsUnderline]
+      OnChange = cb_underline_change
+      ParentFont = False
+      TabOrder = 2
+    end
+    object cb_background_color: TColorBox
+      AnchorSideLeft.Control = Panel2
+      AnchorSideTop.Control = Label2
+      AnchorSideTop.Side = asrBottom
+      Left = 0
+      Height = 22
+      Top = 61
+      Width = 152
+      DefaultColorColor = clWhite
+      Style = [cbStandardColors, cbExtendedColors, cbSystemColors, cbIncludeNone, cbIncludeDefault, cbCustomColor, cbPrettyNames]
+      BorderSpacing.Top = 2
+      ItemHeight = 16
+      OnChange = cb_background_color_select
+      TabOrder = 3
+    end
+    object cb_foreground_color: TColorBox
+      AnchorSideLeft.Control = Label3
+      AnchorSideTop.Control = Label3
+      AnchorSideTop.Side = asrBottom
+      AnchorSideRight.Control = cb_background_color
+      AnchorSideRight.Side = asrBottom
+      Left = 0
+      Height = 22
+      Top = 19
+      Width = 152
+      Style = [cbStandardColors, cbExtendedColors, cbSystemColors, cbIncludeNone, cbIncludeDefault, cbCustomColor, cbPrettyNames]
+      Anchors = [akTop, akLeft, akRight]
+      BorderSpacing.Top = 2
+      ItemHeight = 16
+      OnChange = cb_foreground_color_select
+      TabOrder = 4
+    end
+    object cb_strikeout: TCheckBox
+      AnchorSideLeft.Control = Label4
+      AnchorSideTop.Control = cb_underline
+      AnchorSideTop.Side = asrBottom
+      Left = 0
+      Height = 19
+      Top = 159
+      Width = 67
+      Caption = 'Strikeout'
+      Font.Style = [fsStrikeOut]
+      OnChange = cb_strikeout_change
+      ParentFont = False
+      TabOrder = 5
+    end
+    object Panel3: TPanel
+      AnchorSideLeft.Control = Panel2
+      AnchorSideTop.Control = cb_strikeout
+      AnchorSideTop.Side = asrBottom
+      Left = 0
+      Height = 25
+      Top = 186
+      Width = 158
+      AutoSize = True
+      BorderSpacing.Top = 8
+      BorderSpacing.Bottom = 12
+      BevelOuter = bvNone
+      ClientHeight = 25
+      ClientWidth = 158
+      TabOrder = 6
+      object Button1: TButton
+        AnchorSideLeft.Control = Panel3
+        AnchorSideTop.Control = Panel3
+        Left = 0
+        Height = 25
+        Top = 0
+        Width = 75
+        AutoSize = True
+        Caption = 'OK'
+        Constraints.MinWidth = 75
+        Default = True
+        OnClick = Button1Click
+        TabOrder = 0
+      end
+      object Button2: TButton
+        AnchorSideLeft.Control = Button1
+        AnchorSideLeft.Side = asrBottom
+        AnchorSideTop.Control = Panel3
+        Left = 83
+        Height = 25
+        Top = 0
+        Width = 75
+        AutoSize = True
+        BorderSpacing.Left = 8
+        Cancel = True
+        Caption = 'Cancel'
+        Constraints.MinWidth = 75
+        ModalResult = 2
+        TabOrder = 1
+      end
+    end
+  end
+end
