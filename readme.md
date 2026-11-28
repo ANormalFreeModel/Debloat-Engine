@@ -140,6 +140,8 @@ Original Cheat Engine repository -> https://github.com/cheat-engine/cheat-engine
 
 **Credits to KD mapper**
 
+If you Encounter any bugs dm me at discord @ANormalFreeModel
+
 KD mapper repository -> https://github.com/TheCruZ/kdmapper
 
 **Credits to UPX Packer**
